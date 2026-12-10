@@ -1,0 +1,19 @@
+family	bound	pi1	yield_correction_pct	gt1_correction_pct	sgt8_correction_pct
+Alu	depth-only bound, plateau 15+	0.922077	3.87447	5.88578	11.6089
+Alu	its 95% interval, low	0.89906	5.00634	7.57478	14.4751
+Alu	its 95% interval, high	0.944613	2.76273	4.18199	8.59715
+Alu	g-adjusted bound	0.927446	3.60999	5.48456	10.9115
+Alu	depth-only bound, plateau 10+	0.96189	1.90657	2.84209	6.12008
+Alu	pi(1) = 0.8	0.8	9.88898	14.4538	25.3029
+L1	depth-only bound, plateau 15+	0.972889	1.14471	1.66817	1.21169
+L1	its 95% interval, low	0.937523	2.61243	3.60283	3.00002
+L1	its 95% interval, high	1	0	0	0
+L1	g-adjusted bound	0.984615	0.651946	0.976086	0.670291
+L1	depth-only bound, plateau 10+	0.97641	0.997099	1.4652	1.04636
+L1	pi(1) = 0.8	0.8	8.16464	10.8538	11.7201
+SVA	depth-only bound, plateau 15+	0.945645	2.04417	1.71189	1.08891
+SVA	its 95% interval, low	0.89946	3.75395	3.76981	2.2974
+SVA	its 95% interval, high	0.992715	0.276785	-0.00761658	0.134668
+SVA	g-adjusted bound	0.960669	1.48351	1.06786	0.761471
+SVA	depth-only bound, plateau 10+	0.97056	1.11276	0.667416	0.55943
+SVA	pi(1) = 0.8	0.8	7.4151	8.21259	6.13823

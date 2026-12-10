@@ -1,0 +1,1297 @@
+parent	child	other_parent	site_class	parent_genotype	family	origin	n_sites	n_child_missing	n_denominator	n_child_carries	transmission_rate	ci_lo	ci_hi
+HG00418	HG00420	HG00419	parent_private	het	Alu	ont_only	8	0	8	6	0.75	0.3491442055871758	0.9681459737500557
+HG00418	HG00420	HG00419	parent_private	het	Alu	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	het	Alu	all	8	0	8	6	0.75	0.3491442055871758	0.9681459737500557
+HG00418	HG00420	HG00419	parent_private	het	L1	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG00418	HG00420	HG00419	parent_private	het	L1	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	het	L1	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG00418	HG00420	HG00419	parent_private	het	SVA	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	het	SVA	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	het	SVA	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	het	all	ont_only	10	0	10	7	0.7	0.3475471499400027	0.9332604888222655
+HG00418	HG00420	HG00419	parent_private	het	all	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	het	all	all	10	0	10	7	0.7	0.3475471499400027	0.9332604888222655
+HG00418	HG00420	HG00419	parent_doubleton	het	Alu	ont_only	10	0	10	3	0.3	0.06673951117773447	0.6524528500599973
+HG00418	HG00420	HG00419	parent_doubleton	het	Alu	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	het	Alu	all	10	0	10	3	0.3	0.06673951117773447	0.6524528500599973
+HG00418	HG00420	HG00419	parent_doubleton	het	L1	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	het	L1	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	het	L1	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	het	SVA	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	het	SVA	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	het	SVA	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	het	all	ont_only	10	0	10	3	0.3	0.06673951117773447	0.6524528500599973
+HG00418	HG00420	HG00419	parent_doubleton	het	all	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	het	all	all	10	0	10	3	0.3	0.06673951117773447	0.6524528500599973
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	10	0	10	3	0.3	0.06673951117773447	0.6524528500599973
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	394	5	389	194	0.4987146529562982	0.4479160751073409	0.5495329309711133
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	404	5	399	197	0.49373433583959897	0.4436289541372757	0.5439333138863848
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	56	0	56	29	0.5178571428571429	0.3803158020650812	0.6534451318307242
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	57	0	57	29	0.5087719298245614	0.37289785727955693	0.6437035128055746
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	2	0	2	0	0.0	0.0	0.841886116991581
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	31	0	31	14	0.45161290322580644	0.2731649860037351	0.6396576728391827
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	33	0	33	14	0.42424242424242425	0.2547618227346959	0.6078469838121148
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	13	0	13	3	0.23076923076923078	0.05038107349115153	0.5381315392340409
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	481	5	476	237	0.49789915966386555	0.4520652524443058	0.5437593173582457
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	494	5	489	240	0.49079754601226994	0.445637698306693	0.5360692893175631
+HG00418	HG00420	HG00419	parent_private	hom	Alu	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	hom	Alu	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	hom	Alu	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	hom	L1	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	hom	L1	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	hom	L1	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	hom	SVA	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	hom	SVA	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	hom	all	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	hom	all	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	hom	all	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	Alu	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	L1	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	SVA	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	all	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	hom	all	all	0	0	0	0			
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	4	0	4	0	0.0	0.0	0.6023646356164746
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	67	0	67	67	1.0	0.9464303458729032	1.0
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	71	0	71	67	0.9436619718309859	0.8619885567791707	0.9844383649587586
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	8	0	8	7	0.875	0.47349032912479344	0.9968402764687481
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	8	0	8	7	0.875	0.47349032912479344	0.9968402764687481
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	14	0	14	12	0.8571428571428571	0.5718708390903011	0.9822054845168084
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	14	0	14	12	0.8571428571428571	0.5718708390903011	0.9822054845168084
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	4	0	4	0	0.0	0.0	0.6023646356164746
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	89	0	89	86	0.9662921348314607	0.9046384343936804	0.9929939431663289
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	93	0	93	86	0.9247311827956989	0.8510496294943201	0.9692030483250137
+HG00418	HG00420	HG00419	parent_private	any	Alu	ont_only	8	0	8	6	0.75	0.3491442055871758	0.9681459737500557
+HG00418	HG00420	HG00419	parent_private	any	Alu	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	any	Alu	all	8	0	8	6	0.75	0.3491442055871758	0.9681459737500557
+HG00418	HG00420	HG00419	parent_private	any	L1	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG00418	HG00420	HG00419	parent_private	any	L1	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	any	L1	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG00418	HG00420	HG00419	parent_private	any	SVA	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	any	SVA	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	any	SVA	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	any	all	ont_only	10	0	10	7	0.7	0.3475471499400027	0.9332604888222655
+HG00418	HG00420	HG00419	parent_private	any	all	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_private	any	all	all	10	0	10	7	0.7	0.3475471499400027	0.9332604888222655
+HG00418	HG00420	HG00419	parent_doubleton	any	Alu	ont_only	10	0	10	3	0.3	0.06673951117773447	0.6524528500599973
+HG00418	HG00420	HG00419	parent_doubleton	any	Alu	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	any	Alu	all	10	0	10	3	0.3	0.06673951117773447	0.6524528500599973
+HG00418	HG00420	HG00419	parent_doubleton	any	L1	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	any	L1	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	any	L1	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	any	SVA	ont_only	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	any	SVA	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	any	SVA	all	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	any	all	ont_only	10	0	10	3	0.3	0.06673951117773447	0.6524528500599973
+HG00418	HG00420	HG00419	parent_doubleton	any	all	panel_seeded	0	0	0	0			
+HG00418	HG00420	HG00419	parent_doubleton	any	all	all	10	0	10	3	0.3	0.06673951117773447	0.6524528500599973
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	14	0	14	3	0.21428571428571427	0.046579287889867274	0.5079756770484718
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	461	5	456	261	0.5723684210526315	0.5255168379781623	0.6182753122831788
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	475	5	470	264	0.5617021276595745	0.5155109572098535	0.6071121823888441
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	64	0	64	36	0.5625	0.43275890006645973	0.686265246451504
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	65	0	65	36	0.5538461538461539	0.4253190646598256	0.6773057382251546
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	2	0	2	0	0.0	0.0	0.841886116991581
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	45	0	45	26	0.5777777777777777	0.42150328448812835	0.7234329717538803
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	47	0	47	26	0.5531914893617021	0.40115722956535715	0.6982784760239994
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	17	0	17	3	0.17647058823529413	0.037985068070626	0.43431787284428397
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	570	5	565	323	0.5716814159292035	0.5297083434978722	0.6129011438579441
+HG00418	HG00420	HG00419	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	587	5	582	326	0.5601374570446735	0.5187323795731498	0.600929224755244
+HG00419	HG00420	HG00418	parent_private	het	Alu	ont_only	7	0	7	3	0.42857142857142855	0.09898827844250786	0.8159484323599169
+HG00419	HG00420	HG00418	parent_private	het	Alu	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	het	Alu	all	7	0	7	3	0.42857142857142855	0.09898827844250786	0.8159484323599169
+HG00419	HG00420	HG00418	parent_private	het	L1	ont_only	5	0	5	2	0.4	0.052744950526316906	0.8533672003653268
+HG00419	HG00420	HG00418	parent_private	het	L1	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	het	L1	all	5	0	5	2	0.4	0.052744950526316906	0.8533672003653268
+HG00419	HG00420	HG00418	parent_private	het	SVA	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG00419	HG00420	HG00418	parent_private	het	SVA	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	het	SVA	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG00419	HG00420	HG00418	parent_private	het	all	ont_only	14	0	14	6	0.42857142857142855	0.1766110899821179	0.7113905999616925
+HG00419	HG00420	HG00418	parent_private	het	all	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	het	all	all	14	0	14	6	0.42857142857142855	0.1766110899821179	0.7113905999616925
+HG00419	HG00420	HG00418	parent_doubleton	het	Alu	ont_only	1	0	1	0	0.0	0.0	0.975
+HG00419	HG00420	HG00418	parent_doubleton	het	Alu	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	het	Alu	all	1	0	1	0	0.0	0.0	0.975
+HG00419	HG00420	HG00418	parent_doubleton	het	L1	ont_only	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+HG00419	HG00420	HG00418	parent_doubleton	het	L1	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	het	L1	all	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+HG00419	HG00420	HG00418	parent_doubleton	het	SVA	ont_only	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	het	SVA	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	het	SVA	all	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	het	all	ont_only	4	0	4	1	0.25	0.006309463209709866	0.8058795503167565
+HG00419	HG00420	HG00418	parent_doubleton	het	all	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	het	all	all	4	0	4	1	0.25	0.006309463209709866	0.8058795503167565
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	7	0	7	5	0.7142857142857143	0.2904208637373427	0.9633074338239145
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	370	6	364	158	0.4340659340659341	0.38249465873004146	0.4867183778879613
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	377	6	371	163	0.4393530997304582	0.388164199935494	0.4915174274992435
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	61	1	60	30	0.5	0.3680620319424369	0.631937968057563
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	63	1	62	31	0.5	0.370243724672915	0.629756275327085
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	33	1	32	11	0.34375	0.18571909171656614	0.5319310362802687
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	34	1	33	12	0.36363636363636365	0.20400307445511998	0.5487546447826517
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	10	0	10	7	0.7	0.3475471499400027	0.9332604888222655
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	464	8	456	199	0.43640350877192985	0.3903294431684059	0.48330769748040026
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	474	8	466	206	0.44206008583690987	0.39638879426115525	0.4884712157822823
+HG00419	HG00420	HG00418	parent_private	hom	Alu	ont_only	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	hom	Alu	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	hom	Alu	all	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	hom	L1	ont_only	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	hom	L1	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	hom	L1	all	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	hom	SVA	ont_only	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	hom	SVA	all	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	hom	all	ont_only	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	hom	all	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	hom	all	all	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	Alu	all	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	L1	all	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	SVA	all	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	all	ont_only	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	hom	all	all	0	0	0	0			
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	2	0	2	2	1.0	0.15811388300841897	1.0
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	78	0	78	76	0.9743589743589743	0.9104266728536723	0.996879527517066
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	80	0	80	78	0.975	0.9125928440694078	0.9969579138351904
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	0	0	0	0			
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	8	0	8	8	1.0	0.6305833524471807	1.0
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	8	0	8	8	1.0	0.6305833524471807	1.0
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	12	0	12	10	0.8333333333333334	0.5158622513140328	0.9791374745399076
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	13	0	13	11	0.8461538461538461	0.5455289443234422	0.9807933280174715
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	3	0	3	3	1.0	0.2924017738212866	1.0
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	98	0	98	94	0.9591836734693877	0.8987821811112335	0.9887686824398149
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	101	0	101	97	0.9603960396039604	0.9016949813799406	0.9891055162831897
+HG00419	HG00420	HG00418	parent_private	any	Alu	ont_only	7	0	7	3	0.42857142857142855	0.09898827844250786	0.8159484323599169
+HG00419	HG00420	HG00418	parent_private	any	Alu	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	any	Alu	all	7	0	7	3	0.42857142857142855	0.09898827844250786	0.8159484323599169
+HG00419	HG00420	HG00418	parent_private	any	L1	ont_only	5	0	5	2	0.4	0.052744950526316906	0.8533672003653268
+HG00419	HG00420	HG00418	parent_private	any	L1	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	any	L1	all	5	0	5	2	0.4	0.052744950526316906	0.8533672003653268
+HG00419	HG00420	HG00418	parent_private	any	SVA	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG00419	HG00420	HG00418	parent_private	any	SVA	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	any	SVA	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG00419	HG00420	HG00418	parent_private	any	all	ont_only	14	0	14	6	0.42857142857142855	0.1766110899821179	0.7113905999616925
+HG00419	HG00420	HG00418	parent_private	any	all	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_private	any	all	all	14	0	14	6	0.42857142857142855	0.1766110899821179	0.7113905999616925
+HG00419	HG00420	HG00418	parent_doubleton	any	Alu	ont_only	1	0	1	0	0.0	0.0	0.975
+HG00419	HG00420	HG00418	parent_doubleton	any	Alu	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	any	Alu	all	1	0	1	0	0.0	0.0	0.975
+HG00419	HG00420	HG00418	parent_doubleton	any	L1	ont_only	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+HG00419	HG00420	HG00418	parent_doubleton	any	L1	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	any	L1	all	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+HG00419	HG00420	HG00418	parent_doubleton	any	SVA	ont_only	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	any	SVA	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	any	SVA	all	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	any	all	ont_only	4	0	4	1	0.25	0.006309463209709866	0.8058795503167565
+HG00419	HG00420	HG00418	parent_doubleton	any	all	panel_seeded	0	0	0	0			
+HG00419	HG00420	HG00418	parent_doubleton	any	all	all	4	0	4	1	0.25	0.006309463209709866	0.8058795503167565
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	9	0	9	7	0.7777777777777778	0.39990642628368783	0.9718550265221018
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	448	6	442	234	0.5294117647058824	0.4816845416205445	0.5767428469457498
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	457	6	451	241	0.5343680709534369	0.48712634747134015	0.5811562351901076
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	69	1	68	38	0.5588235294117647	0.433178076850381	0.679179935326291
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	71	1	70	39	0.5571428571428572	0.4334071696434523	0.6758894503281418
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	2	0	2	2	1.0	0.15811388300841897	1.0
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	45	1	44	21	0.4772727272727273	0.3246142163970831	0.6331024834071655
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	47	1	46	23	0.5	0.34903815242370567	0.6509618475762944
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	13	0	13	10	0.7692307692307693	0.461868460765959	0.9496189265088485
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	562	8	554	293	0.5288808664259927	0.48635285904018444	0.5710993263764459
+HG00419	HG00420	HG00418	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	575	8	567	303	0.5343915343915344	0.4923635498827327	0.5760594439943791
+HG01256	HG01258	HG01257	parent_private	het	Alu	ont_only	3	0	3	0	0.0	0.0	0.7075982261787133
+HG01256	HG01258	HG01257	parent_private	het	Alu	panel_seeded	1	0	1	1	1.0	0.025	1.0
+HG01256	HG01258	HG01257	parent_private	het	Alu	all	4	0	4	1	0.25	0.006309463209709866	0.8058795503167565
+HG01256	HG01258	HG01257	parent_private	het	L1	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	het	L1	panel_seeded	1	0	1	1	1.0	0.025	1.0
+HG01256	HG01258	HG01257	parent_private	het	L1	all	1	0	1	1	1.0	0.025	1.0
+HG01256	HG01258	HG01257	parent_private	het	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01256	HG01258	HG01257	parent_private	het	SVA	panel_seeded	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	het	SVA	all	1	0	1	0	0.0	0.0	0.975
+HG01256	HG01258	HG01257	parent_private	het	all	ont_only	4	0	4	0	0.0	0.0	0.6023646356164746
+HG01256	HG01258	HG01257	parent_private	het	all	panel_seeded	2	0	2	2	1.0	0.15811388300841897	1.0
+HG01256	HG01258	HG01257	parent_private	het	all	all	6	0	6	2	0.3333333333333333	0.043271868292741676	0.7772219044964879
+HG01256	HG01258	HG01257	parent_doubleton	het	Alu	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01256	HG01258	HG01257	parent_doubleton	het	Alu	panel_seeded	4	0	4	4	1.0	0.3976353643835253	1.0
+HG01256	HG01258	HG01257	parent_doubleton	het	Alu	all	5	0	5	4	0.8	0.2835820638819105	0.9949492366205319
+HG01256	HG01258	HG01257	parent_doubleton	het	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01256	HG01258	HG01257	parent_doubleton	het	L1	panel_seeded	1	0	1	1	1.0	0.025	1.0
+HG01256	HG01258	HG01257	parent_doubleton	het	L1	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG01256	HG01258	HG01257	parent_doubleton	het	SVA	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	het	SVA	panel_seeded	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	het	SVA	all	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	het	all	ont_only	2	0	2	0	0.0	0.0	0.841886116991581
+HG01256	HG01258	HG01257	parent_doubleton	het	all	panel_seeded	5	0	5	5	1.0	0.4781762498950185	1.0
+HG01256	HG01258	HG01257	parent_doubleton	het	all	all	7	0	7	5	0.7142857142857143	0.2904208637373427	0.9633074338239145
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	6	0	6	0	0.0	0.0	0.45925812643990044
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	462	0	462	220	0.47619047619047616	0.42984609883336206	0.5228414909389552
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	468	0	468	220	0.4700854700854701	0.42411180789650615	0.5164394054337342
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	3	0	3	0	0.0	0.0	0.7075982261787133
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	75	0	75	39	0.52	0.4015076223153899	0.6368647457209783
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	78	0	78	39	0.5	0.3845663375697819	0.615433662430218
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	44	1	43	12	0.27906976744186046	0.15328923289415963	0.4366869614659061
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	45	1	44	12	0.2727272727272727	0.14957684376530814	0.4278964124555005
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	10	0	10	0	0.0	0.0	0.3084971078187607
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	581	1	580	271	0.4672413793103448	0.42603151989451726	0.5087864449777761
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	591	1	590	271	0.45932203389830506	0.41855389424272393	0.5004992974186768
+HG01256	HG01258	HG01257	parent_private	hom	Alu	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	hom	Alu	panel_seeded	1	0	1	1	1.0	0.025	1.0
+HG01256	HG01258	HG01257	parent_private	hom	Alu	all	1	0	1	1	1.0	0.025	1.0
+HG01256	HG01258	HG01257	parent_private	hom	L1	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	hom	L1	panel_seeded	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	hom	L1	all	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	hom	SVA	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	hom	SVA	all	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	hom	all	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	hom	all	panel_seeded	1	0	1	1	1.0	0.025	1.0
+HG01256	HG01258	HG01257	parent_private	hom	all	all	1	0	1	1	1.0	0.025	1.0
+HG01256	HG01258	HG01257	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	hom	Alu	all	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	hom	L1	all	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	hom	SVA	all	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	hom	all	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	hom	all	all	0	0	0	0			
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	76	0	76	73	0.9605263157894737	0.8889466808740366	0.9917844078194055
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	78	0	78	74	0.9487179487179487	0.873872369821711	0.9858525691055138
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	7	0	7	7	1.0	0.5903836027749966	1.0
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	8	0	8	7	0.875	0.47349032912479344	0.9968402764687481
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	11	0	11	9	0.8181818181818182	0.4822441476398273	0.9771688017000404
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	11	0	11	9	0.8181818181818182	0.4822441476398273	0.9771688017000404
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	94	0	94	89	0.9468085106382979	0.8802212027226479	0.9825055945918003
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	97	0	97	90	0.9278350515463918	0.856951544231931	0.9704948345426404
+HG01256	HG01258	HG01257	parent_private	any	Alu	ont_only	3	0	3	0	0.0	0.0	0.7075982261787133
+HG01256	HG01258	HG01257	parent_private	any	Alu	panel_seeded	2	0	2	2	1.0	0.15811388300841897	1.0
+HG01256	HG01258	HG01257	parent_private	any	Alu	all	5	0	5	2	0.4	0.052744950526316906	0.8533672003653268
+HG01256	HG01258	HG01257	parent_private	any	L1	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	any	L1	panel_seeded	1	0	1	1	1.0	0.025	1.0
+HG01256	HG01258	HG01257	parent_private	any	L1	all	1	0	1	1	1.0	0.025	1.0
+HG01256	HG01258	HG01257	parent_private	any	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01256	HG01258	HG01257	parent_private	any	SVA	panel_seeded	0	0	0	0			
+HG01256	HG01258	HG01257	parent_private	any	SVA	all	1	0	1	0	0.0	0.0	0.975
+HG01256	HG01258	HG01257	parent_private	any	all	ont_only	4	0	4	0	0.0	0.0	0.6023646356164746
+HG01256	HG01258	HG01257	parent_private	any	all	panel_seeded	3	0	3	3	1.0	0.2924017738212866	1.0
+HG01256	HG01258	HG01257	parent_private	any	all	all	7	0	7	3	0.42857142857142855	0.09898827844250786	0.8159484323599169
+HG01256	HG01258	HG01257	parent_doubleton	any	Alu	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01256	HG01258	HG01257	parent_doubleton	any	Alu	panel_seeded	4	0	4	4	1.0	0.3976353643835253	1.0
+HG01256	HG01258	HG01257	parent_doubleton	any	Alu	all	5	0	5	4	0.8	0.2835820638819105	0.9949492366205319
+HG01256	HG01258	HG01257	parent_doubleton	any	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01256	HG01258	HG01257	parent_doubleton	any	L1	panel_seeded	1	0	1	1	1.0	0.025	1.0
+HG01256	HG01258	HG01257	parent_doubleton	any	L1	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG01256	HG01258	HG01257	parent_doubleton	any	SVA	ont_only	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	any	SVA	panel_seeded	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	any	SVA	all	0	0	0	0			
+HG01256	HG01258	HG01257	parent_doubleton	any	all	ont_only	2	0	2	0	0.0	0.0	0.841886116991581
+HG01256	HG01258	HG01257	parent_doubleton	any	all	panel_seeded	5	0	5	5	1.0	0.4781762498950185	1.0
+HG01256	HG01258	HG01257	parent_doubleton	any	all	all	7	0	7	5	0.7142857142857143	0.2904208637373427	0.9633074338239145
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	8	0	8	1	0.125	0.0031597235312519063	0.5265096708752065
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	538	0	538	293	0.5446096654275093	0.501451611578726	0.5872751783082193
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	546	0	546	294	0.5384615384615384	0.49561862563659065	0.5808860952676029
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	4	0	4	0	0.0	0.0	0.6023646356164746
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	82	0	82	46	0.5609756097560976	0.4469664184367154	0.6704497925744979
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	86	0	86	46	0.5348837209302325	0.4240759312991478	0.6432202097729898
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	55	1	54	21	0.3888888888888889	0.25919827223308073	0.5312122486789042
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	56	1	55	21	0.38181818181818183	0.2540916483225453	0.5227377450394978
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	13	0	13	1	0.07692307692307693	0.0019456284973467482	0.3602974352678775
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	675	1	674	360	0.5341246290801187	0.4956438640756395	0.5723053846422235
+HG01256	HG01258	HG01257	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	688	1	687	361	0.5254730713245997	0.48736402533028417	0.5633624551334373
+HG01257	HG01258	HG01256	parent_private	het	Alu	ont_only	2	0	2	0	0.0	0.0	0.841886116991581
+HG01257	HG01258	HG01256	parent_private	het	Alu	panel_seeded	8	0	8	8	1.0	0.6305833524471807	1.0
+HG01257	HG01258	HG01256	parent_private	het	Alu	all	10	0	10	8	0.8	0.4439045376923585	0.9747892736731666
+HG01257	HG01258	HG01256	parent_private	het	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01257	HG01258	HG01256	parent_private	het	L1	panel_seeded	2	0	2	2	1.0	0.15811388300841897	1.0
+HG01257	HG01258	HG01256	parent_private	het	L1	all	3	0	3	2	0.6666666666666666	0.09429932405024609	0.9915962413403874
+HG01257	HG01258	HG01256	parent_private	het	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01257	HG01258	HG01256	parent_private	het	SVA	panel_seeded	1	0	1	1	1.0	0.025	1.0
+HG01257	HG01258	HG01256	parent_private	het	SVA	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG01257	HG01258	HG01256	parent_private	het	all	ont_only	4	0	4	0	0.0	0.0	0.6023646356164746
+HG01257	HG01258	HG01256	parent_private	het	all	panel_seeded	11	0	11	11	1.0	0.7150858470818455	1.0
+HG01257	HG01258	HG01256	parent_private	het	all	all	15	0	15	11	0.7333333333333333	0.4489967589630295	0.9221284537089564
+HG01257	HG01258	HG01256	parent_doubleton	het	Alu	ont_only	3	0	3	0	0.0	0.0	0.7075982261787133
+HG01257	HG01258	HG01256	parent_doubleton	het	Alu	panel_seeded	4	0	4	4	1.0	0.3976353643835253	1.0
+HG01257	HG01258	HG01256	parent_doubleton	het	Alu	all	7	0	7	4	0.5714285714285714	0.184051567640083	0.9010117215574921
+HG01257	HG01258	HG01256	parent_doubleton	het	L1	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	het	L1	panel_seeded	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	het	L1	all	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	het	SVA	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	het	SVA	panel_seeded	1	0	1	1	1.0	0.025	1.0
+HG01257	HG01258	HG01256	parent_doubleton	het	SVA	all	1	0	1	1	1.0	0.025	1.0
+HG01257	HG01258	HG01256	parent_doubleton	het	all	ont_only	3	0	3	0	0.0	0.0	0.7075982261787133
+HG01257	HG01258	HG01256	parent_doubleton	het	all	panel_seeded	5	0	5	5	1.0	0.4781762498950185	1.0
+HG01257	HG01258	HG01256	parent_doubleton	het	all	all	8	0	8	5	0.625	0.2448632163665516	0.9147665858627465
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	12	0	12	2	0.16666666666666666	0.020862525460092384	0.48413774868596704
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	442	3	439	200	0.45558086560364464	0.40829123757712193	0.5034729436001354
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	454	3	451	202	0.44789356984478934	0.4013638176689362	0.4951110402640675
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	5	0	5	0	0.0	0.0	0.5218237501049814
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	67	0	67	32	0.47761194029850745	0.354014877932207	0.6032515951296267
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	72	0	72	32	0.4444444444444444	0.3272492156349949	0.5663535545133642
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	46	0	46	17	0.3695652173913043	0.23206571879994423	0.5245154825908369
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	47	0	47	17	0.3617021276595745	0.22671426829878621	0.5148021538982486
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	18	0	18	2	0.1111111111111111	0.013751215664364491	0.3471204386086721
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	555	3	552	249	0.45108695652173914	0.4090286885147758	0.49367144400417656
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	573	3	570	251	0.44035087719298244	0.3991207267000834	0.4822023037977328
+HG01257	HG01258	HG01256	parent_private	hom	Alu	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_private	hom	Alu	panel_seeded	0	0	0	0			
+HG01257	HG01258	HG01256	parent_private	hom	Alu	all	0	0	0	0			
+HG01257	HG01258	HG01256	parent_private	hom	L1	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_private	hom	L1	panel_seeded	0	0	0	0			
+HG01257	HG01258	HG01256	parent_private	hom	L1	all	0	0	0	0			
+HG01257	HG01258	HG01256	parent_private	hom	SVA	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+HG01257	HG01258	HG01256	parent_private	hom	SVA	all	0	0	0	0			
+HG01257	HG01258	HG01256	parent_private	hom	all	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_private	hom	all	panel_seeded	0	0	0	0			
+HG01257	HG01258	HG01256	parent_private	hom	all	all	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	Alu	all	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	L1	all	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	SVA	all	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	all	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	hom	all	all	0	0	0	0			
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	82	0	82	79	0.9634146341463414	0.8967849783818305	0.9923907226979055
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	84	0	84	80	0.9523809523809523	0.8825430286281704	0.9868749277295028
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	18	0	18	17	0.9444444444444444	0.7270564003266314	0.9985944438326306
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	18	0	18	17	0.9444444444444444	0.7270564003266314	0.9985944438326306
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	11	0	11	9	0.8181818181818182	0.4822441476398273	0.9771688017000404
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	11	0	11	9	0.8181818181818182	0.4822441476398273	0.9771688017000404
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	111	0	111	105	0.9459459459459459	0.8860555122954585	0.9799073406955344
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	113	0	113	106	0.9380530973451328	0.8765258838798844	0.9747338322397362
+HG01257	HG01258	HG01256	parent_private	any	Alu	ont_only	2	0	2	0	0.0	0.0	0.841886116991581
+HG01257	HG01258	HG01256	parent_private	any	Alu	panel_seeded	8	0	8	8	1.0	0.6305833524471807	1.0
+HG01257	HG01258	HG01256	parent_private	any	Alu	all	10	0	10	8	0.8	0.4439045376923585	0.9747892736731666
+HG01257	HG01258	HG01256	parent_private	any	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01257	HG01258	HG01256	parent_private	any	L1	panel_seeded	2	0	2	2	1.0	0.15811388300841897	1.0
+HG01257	HG01258	HG01256	parent_private	any	L1	all	3	0	3	2	0.6666666666666666	0.09429932405024609	0.9915962413403874
+HG01257	HG01258	HG01256	parent_private	any	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01257	HG01258	HG01256	parent_private	any	SVA	panel_seeded	1	0	1	1	1.0	0.025	1.0
+HG01257	HG01258	HG01256	parent_private	any	SVA	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+HG01257	HG01258	HG01256	parent_private	any	all	ont_only	4	0	4	0	0.0	0.0	0.6023646356164746
+HG01257	HG01258	HG01256	parent_private	any	all	panel_seeded	11	0	11	11	1.0	0.7150858470818455	1.0
+HG01257	HG01258	HG01256	parent_private	any	all	all	15	0	15	11	0.7333333333333333	0.4489967589630295	0.9221284537089564
+HG01257	HG01258	HG01256	parent_doubleton	any	Alu	ont_only	3	0	3	0	0.0	0.0	0.7075982261787133
+HG01257	HG01258	HG01256	parent_doubleton	any	Alu	panel_seeded	4	0	4	4	1.0	0.3976353643835253	1.0
+HG01257	HG01258	HG01256	parent_doubleton	any	Alu	all	7	0	7	4	0.5714285714285714	0.184051567640083	0.9010117215574921
+HG01257	HG01258	HG01256	parent_doubleton	any	L1	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	any	L1	panel_seeded	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	any	L1	all	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	any	SVA	ont_only	0	0	0	0			
+HG01257	HG01258	HG01256	parent_doubleton	any	SVA	panel_seeded	1	0	1	1	1.0	0.025	1.0
+HG01257	HG01258	HG01256	parent_doubleton	any	SVA	all	1	0	1	1	1.0	0.025	1.0
+HG01257	HG01258	HG01256	parent_doubleton	any	all	ont_only	3	0	3	0	0.0	0.0	0.7075982261787133
+HG01257	HG01258	HG01256	parent_doubleton	any	all	panel_seeded	5	0	5	5	1.0	0.4781762498950185	1.0
+HG01257	HG01258	HG01256	parent_doubleton	any	all	all	8	0	8	5	0.625	0.2448632163665516	0.9147665858627465
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	14	0	14	3	0.21428571428571427	0.046579287889867274	0.5079756770484718
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	524	3	521	279	0.5355086372360844	0.49162545676974095	0.5789868404947671
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	538	3	535	282	0.5271028037383177	0.4838122004887056	0.5700924857394849
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	5	0	5	0	0.0	0.0	0.5218237501049814
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	85	0	85	49	0.5764705882352941	0.46446205970689625	0.6829937413657661
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	90	0	90	49	0.5444444444444444	0.4360366456263903	0.649845255365562
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	57	0	57	26	0.45614035087719296	0.3235541763724248	0.5934402539954737
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	58	0	58	26	0.4482758620689655	0.3174376112334627	0.5845767454831224
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	20	0	20	3	0.15	0.0320709371854637	0.37892682654531396
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	666	3	663	354	0.5339366515837104	0.49513159663367734	0.5724383482702444
+HG01257	HG01258	HG01256	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	686	3	683	357	0.5226939970717424	0.4844735099935309	0.5607176302343767
+NA12889	NA12877	NA12890	parent_private	het	Alu	ont_only	5	0	5	4	0.8	0.2835820638819105	0.9949492366205319
+NA12889	NA12877	NA12890	parent_private	het	Alu	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	het	Alu	all	5	0	5	4	0.8	0.2835820638819105	0.9949492366205319
+NA12889	NA12877	NA12890	parent_private	het	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_private	het	L1	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	het	L1	all	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_private	het	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_private	het	SVA	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	het	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_private	het	all	ont_only	7	0	7	4	0.5714285714285714	0.184051567640083	0.9010117215574921
+NA12889	NA12877	NA12890	parent_private	het	all	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	het	all	all	7	0	7	4	0.5714285714285714	0.184051567640083	0.9010117215574921
+NA12889	NA12877	NA12890	parent_doubleton	het	Alu	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12889	NA12877	NA12890	parent_doubleton	het	Alu	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	het	Alu	all	1	0	1	1	1.0	0.025	1.0
+NA12889	NA12877	NA12890	parent_doubleton	het	L1	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	het	L1	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	het	L1	all	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	het	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_doubleton	het	SVA	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	het	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_doubleton	het	all	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12889	NA12877	NA12890	parent_doubleton	het	all	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	het	all	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	14	0	14	4	0.2857142857142857	0.08388931830712752	0.5810352571836608
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	433	4	429	239	0.5571095571095571	0.5086825441887257	0.6047436641240591
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	447	4	443	243	0.5485327313769752	0.5008705445653374	0.5955426748944523
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	3	0	3	3	1.0	0.2924017738212866	1.0
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	77	0	77	39	0.5064935064935064	0.39004936781928307	0.6224231284406124
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	80	0	80	42	0.525	0.4102278413767706	0.6378664183228473
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	2	0	2	2	1.0	0.15811388300841897	1.0
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	47	1	46	22	0.4782608695652174	0.3288786869273401	0.6305435264300165
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	49	1	48	24	0.5	0.35225163055334374	0.6477483694466561
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	19	0	19	9	0.47368421052631576	0.24447468946619608	0.7113567520830011
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	557	5	552	300	0.5434782608695652	0.5008811365322965	0.5856076475215117
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	576	5	571	309	0.5411558669001751	0.4992851067431577	0.582598770058283
+NA12889	NA12877	NA12890	parent_private	hom	Alu	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	hom	Alu	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	hom	Alu	all	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	hom	L1	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	hom	L1	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	hom	L1	all	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	hom	SVA	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	hom	SVA	all	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	hom	all	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	hom	all	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	hom	all	all	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	Alu	all	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	L1	all	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	SVA	all	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	all	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	hom	all	all	0	0	0	0			
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	62	0	62	60	0.967741935483871	0.8882808753761928	0.9960692428023911
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	63	0	63	60	0.9523809523809523	0.8670815992518494	0.9900700488492667
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	13	0	13	12	0.9230769230769231	0.6397025647321225	0.9980543715026533
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	13	0	13	12	0.9230769230769231	0.6397025647321225	0.9980543715026533
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	9	0	9	6	0.6666666666666666	0.29929505620854036	0.9251453685803082
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	9	0	9	6	0.6666666666666666	0.29929505620854036	0.9251453685803082
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	84	0	84	78	0.9285714285714286	0.850987691359596	0.9733369959681631
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	85	0	85	78	0.9176470588235294	0.8376560952761744	0.9662474563821252
+NA12889	NA12877	NA12890	parent_private	any	Alu	ont_only	5	0	5	4	0.8	0.2835820638819105	0.9949492366205319
+NA12889	NA12877	NA12890	parent_private	any	Alu	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	any	Alu	all	5	0	5	4	0.8	0.2835820638819105	0.9949492366205319
+NA12889	NA12877	NA12890	parent_private	any	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_private	any	L1	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	any	L1	all	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_private	any	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_private	any	SVA	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	any	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_private	any	all	ont_only	7	0	7	4	0.5714285714285714	0.184051567640083	0.9010117215574921
+NA12889	NA12877	NA12890	parent_private	any	all	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_private	any	all	all	7	0	7	4	0.5714285714285714	0.184051567640083	0.9010117215574921
+NA12889	NA12877	NA12890	parent_doubleton	any	Alu	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12889	NA12877	NA12890	parent_doubleton	any	Alu	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	any	Alu	all	1	0	1	1	1.0	0.025	1.0
+NA12889	NA12877	NA12890	parent_doubleton	any	L1	ont_only	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	any	L1	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	any	L1	all	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	any	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_doubleton	any	SVA	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	any	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA12889	NA12877	NA12890	parent_doubleton	any	all	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12889	NA12877	NA12890	parent_doubleton	any	all	panel_seeded	0	0	0	0			
+NA12889	NA12877	NA12890	parent_doubleton	any	all	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	15	0	15	4	0.26666666666666666	0.07787154629104358	0.5510032410369705
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	495	4	491	299	0.6089613034623218	0.5642291327875704	0.6523731087856997
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	510	4	506	303	0.5988142292490118	0.5546445568440488	0.6418225505625517
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	3	0	3	3	1.0	0.2924017738212866	1.0
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	90	0	90	51	0.5666666666666667	0.45800574922202725	0.6708157151785421
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	93	0	93	54	0.5806451612903226	0.4737801521284474	0.6822295268377766
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	2	0	2	2	1.0	0.15811388300841897	1.0
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	56	1	55	28	0.509090909090909	0.37070534510532216	0.6464637968420599
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	58	1	57	30	0.5263157894736842	0.3896521776273159	0.660151677368469
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	20	0	20	9	0.45	0.2305778967759241	0.6847218669594515
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	641	5	636	378	0.5943396226415094	0.5550273503200089	0.6327720574543207
+NA12889	NA12877	NA12890	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	661	5	656	387	0.5899390243902439	0.5512040690173062	0.6278610592530411
+NA12890	NA12877	NA12889	parent_private	het	Alu	ont_only	6	0	6	4	0.6666666666666666	0.22277809550351213	0.9567281317072583
+NA12890	NA12877	NA12889	parent_private	het	Alu	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA12890	NA12877	NA12889	parent_private	het	Alu	all	7	0	7	4	0.5714285714285714	0.184051567640083	0.9010117215574921
+NA12890	NA12877	NA12889	parent_private	het	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	parent_private	het	L1	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	het	L1	all	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	parent_private	het	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	parent_private	het	SVA	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	het	SVA	all	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	parent_private	het	all	ont_only	8	0	8	6	0.75	0.3491442055871758	0.9681459737500557
+NA12890	NA12877	NA12889	parent_private	het	all	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA12890	NA12877	NA12889	parent_private	het	all	all	9	0	9	6	0.6666666666666666	0.29929505620854036	0.9251453685803082
+NA12890	NA12877	NA12889	parent_doubleton	het	Alu	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12890	NA12877	NA12889	parent_doubleton	het	Alu	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	het	Alu	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12890	NA12877	NA12889	parent_doubleton	het	L1	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	het	L1	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	het	L1	all	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	het	SVA	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	het	SVA	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	het	SVA	all	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	het	all	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12890	NA12877	NA12889	parent_doubleton	het	all	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	het	all	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	7	0	7	3	0.42857142857142855	0.09898827844250786	0.8159484323599169
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	397	5	392	213	0.5433673469387755	0.49261271225281367	0.5934623716482452
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	404	5	399	216	0.5413533834586466	0.4910555060743447	0.5910334591923494
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	62	0	62	30	0.4838709677419355	0.3549727568274603	0.6143608760259325
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	62	0	62	30	0.4838709677419355	0.3549727568274603	0.6143608760259325
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	43	0	43	14	0.32558139534883723	0.19076275200290885	0.4854397681522341
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	44	0	44	15	0.3409090909090909	0.2049173469694818	0.49919498929429984
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	8	0	8	4	0.5	0.15701277048705795	0.842987229512942
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	502	5	497	257	0.5171026156941649	0.472174412056099	0.5618262460707877
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	510	5	505	261	0.5168316831683168	0.472268513328113	0.5611967460763105
+NA12890	NA12877	NA12889	parent_private	hom	Alu	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	hom	Alu	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	hom	Alu	all	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	hom	L1	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	hom	L1	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	hom	L1	all	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	hom	SVA	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	hom	SVA	all	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	hom	all	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	hom	all	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	hom	all	all	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	Alu	all	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	L1	all	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	SVA	all	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	all	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	hom	all	all	0	0	0	0			
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	2	0	2	2	1.0	0.15811388300841897	1.0
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	61	0	61	61	1.0	0.9413187760677074	1.0
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	63	0	63	63	1.0	0.9431276476679837	1.0
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	14	0	14	14	1.0	0.7683642383498834	1.0
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	15	0	15	15	1.0	0.7819806390894659	1.0
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	8	0	8	4	0.5	0.15701277048705795	0.842987229512942
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	8	0	8	4	0.5	0.15701277048705795	0.842987229512942
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	3	0	3	3	1.0	0.2924017738212866	1.0
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	83	0	83	79	0.9518072289156626	0.8811815827730807	0.9867149219216153
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	86	0	86	82	0.9534883720930233	0.8851745024618851	0.9871836475784265
+NA12890	NA12877	NA12889	parent_private	any	Alu	ont_only	6	0	6	4	0.6666666666666666	0.22277809550351213	0.9567281317072583
+NA12890	NA12877	NA12889	parent_private	any	Alu	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA12890	NA12877	NA12889	parent_private	any	Alu	all	7	0	7	4	0.5714285714285714	0.184051567640083	0.9010117215574921
+NA12890	NA12877	NA12889	parent_private	any	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	parent_private	any	L1	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	any	L1	all	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	parent_private	any	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	parent_private	any	SVA	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_private	any	SVA	all	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	parent_private	any	all	ont_only	8	0	8	6	0.75	0.3491442055871758	0.9681459737500557
+NA12890	NA12877	NA12889	parent_private	any	all	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA12890	NA12877	NA12889	parent_private	any	all	all	9	0	9	6	0.6666666666666666	0.29929505620854036	0.9251453685803082
+NA12890	NA12877	NA12889	parent_doubleton	any	Alu	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12890	NA12877	NA12889	parent_doubleton	any	Alu	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	any	Alu	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12890	NA12877	NA12889	parent_doubleton	any	L1	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	any	L1	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	any	L1	all	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	any	SVA	ont_only	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	any	SVA	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	any	SVA	all	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	any	all	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12890	NA12877	NA12889	parent_doubleton	any	all	panel_seeded	0	0	0	0			
+NA12890	NA12877	NA12889	parent_doubleton	any	all	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	9	0	9	5	0.5555555555555556	0.21200850677886798	0.8630043377348335
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	458	5	453	274	0.6048565121412803	0.5581679878239365	0.6501665766786384
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	467	5	462	279	0.6038961038961039	0.5576672608308813	0.6487860541888932
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	76	0	76	44	0.5789473684210527	0.4601663468529003	0.6913842751858272
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	77	0	77	45	0.5844155844155844	0.4664238829502681	0.6957122678148343
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	51	0	51	18	0.35294117647058826	0.22430620333569712	0.49931802088325306
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	52	0	52	19	0.36538461538461536	0.23624361104271152	0.5104410436885751
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	11	0	11	7	0.6363636363636364	0.30790471501167715	0.8907365561809019
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	585	5	580	336	0.5793103448275863	0.5379528822557135	0.6198560250245515
+NA12890	NA12877	NA12889	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	596	5	591	343	0.5803722504230119	0.5394201205184914	0.620517199025844
+NA12891	NA12878	NA12892	parent_private	het	Alu	ont_only	6	0	6	3	0.5	0.11811724875702521	0.8818827512429748
+NA12891	NA12878	NA12892	parent_private	het	Alu	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	het	Alu	all	6	0	6	3	0.5	0.11811724875702521	0.8818827512429748
+NA12891	NA12878	NA12892	parent_private	het	L1	ont_only	2	0	2	2	1.0	0.15811388300841897	1.0
+NA12891	NA12878	NA12892	parent_private	het	L1	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	het	L1	all	2	0	2	2	1.0	0.15811388300841897	1.0
+NA12891	NA12878	NA12892	parent_private	het	SVA	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	het	SVA	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	het	SVA	all	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	het	all	ont_only	8	0	8	5	0.625	0.2448632163665516	0.9147665858627465
+NA12891	NA12878	NA12892	parent_private	het	all	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	het	all	all	8	0	8	5	0.625	0.2448632163665516	0.9147665858627465
+NA12891	NA12878	NA12892	parent_doubleton	het	Alu	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12891	NA12878	NA12892	parent_doubleton	het	Alu	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	het	Alu	all	1	0	1	1	1.0	0.025	1.0
+NA12891	NA12878	NA12892	parent_doubleton	het	L1	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	het	L1	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	het	L1	all	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	het	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12891	NA12878	NA12892	parent_doubleton	het	SVA	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	het	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA12891	NA12878	NA12892	parent_doubleton	het	all	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12891	NA12878	NA12892	parent_doubleton	het	all	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	het	all	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	10	0	10	4	0.4	0.12155225811982719	0.7376219233930549
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	447	2	445	216	0.4853932584269663	0.43806488649852243	0.5329170157832321
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	457	2	455	220	0.4835164835164835	0.4367369171184214	0.5305116381131987
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	46	0	46	28	0.6086956521739131	0.4537413794124601	0.7491205884392371
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	49	0	49	29	0.5918367346938775	0.4421293929426456	0.7300329393687015
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	41	0	41	22	0.5365853658536586	0.3742484283137492	0.6934405671485986
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	42	0	42	23	0.5476190476190477	0.38673178723787444	0.7015411868036825
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	14	0	14	6	0.42857142857142855	0.1766110899821179	0.7113905999616925
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	534	2	532	266	0.5	0.4566741636468322	0.5433258363531678
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	548	2	546	272	0.4981684981684982	0.4554213080652942	0.5409356083696326
+NA12891	NA12878	NA12892	parent_private	hom	Alu	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	hom	Alu	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	hom	Alu	all	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	hom	L1	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	hom	L1	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	hom	L1	all	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	hom	SVA	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	hom	SVA	all	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	hom	all	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	hom	all	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	hom	all	all	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	Alu	all	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	L1	all	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	SVA	all	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	all	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	hom	all	all	0	0	0	0			
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	76	0	76	76	1.0	0.9526212461330692	1.0
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	76	0	76	76	1.0	0.9526212461330692	1.0
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	10	0	10	9	0.9	0.5549838829718047	0.9974714214555382
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	10	0	10	9	0.9	0.5549838829718047	0.9974714214555382
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	11	0	11	6	0.5454545454545454	0.23379359765934518	0.8325119059362929
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	11	0	11	6	0.5454545454545454	0.23379359765934518	0.8325119059362929
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	97	0	97	91	0.9381443298969072	0.8702163390011639	0.9769640027175522
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	97	0	97	91	0.9381443298969072	0.8702163390011639	0.9769640027175522
+NA12891	NA12878	NA12892	parent_private	any	Alu	ont_only	6	0	6	3	0.5	0.11811724875702521	0.8818827512429748
+NA12891	NA12878	NA12892	parent_private	any	Alu	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	any	Alu	all	6	0	6	3	0.5	0.11811724875702521	0.8818827512429748
+NA12891	NA12878	NA12892	parent_private	any	L1	ont_only	2	0	2	2	1.0	0.15811388300841897	1.0
+NA12891	NA12878	NA12892	parent_private	any	L1	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	any	L1	all	2	0	2	2	1.0	0.15811388300841897	1.0
+NA12891	NA12878	NA12892	parent_private	any	SVA	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	any	SVA	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	any	SVA	all	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	any	all	ont_only	8	0	8	5	0.625	0.2448632163665516	0.9147665858627465
+NA12891	NA12878	NA12892	parent_private	any	all	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_private	any	all	all	8	0	8	5	0.625	0.2448632163665516	0.9147665858627465
+NA12891	NA12878	NA12892	parent_doubleton	any	Alu	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12891	NA12878	NA12892	parent_doubleton	any	Alu	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	any	Alu	all	1	0	1	1	1.0	0.025	1.0
+NA12891	NA12878	NA12892	parent_doubleton	any	L1	ont_only	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	any	L1	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	any	L1	all	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	any	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12891	NA12878	NA12892	parent_doubleton	any	SVA	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	any	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA12891	NA12878	NA12892	parent_doubleton	any	all	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12891	NA12878	NA12892	parent_doubleton	any	all	panel_seeded	0	0	0	0			
+NA12891	NA12878	NA12892	parent_doubleton	any	all	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	10	0	10	4	0.4	0.12155225811982719	0.7376219233930549
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	523	2	521	292	0.5604606525911708	0.516640781489699	0.603590874106479
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	533	2	531	296	0.5574387947269304	0.5140303654749496	0.6002045330782657
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	56	0	56	37	0.6607142857142857	0.5218862875891825	0.781890708830631
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	59	0	59	38	0.6440677966101694	0.5086841402983387	0.7644553349814693
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	52	0	52	28	0.5384615384615384	0.39469822911185726	0.6776896818264018
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	53	0	53	29	0.5471698113207547	0.40449829172671853	0.6843847161359013
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	14	0	14	6	0.42857142857142855	0.1766110899821179	0.7113905999616925
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	631	2	629	357	0.5675675675675675	0.5278154056746189	0.6066826344298353
+NA12891	NA12878	NA12892	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	645	2	643	363	0.5645412130637636	0.5252175255272191	0.6032697423952895
+NA12892	NA12878	NA12891	parent_private	het	Alu	ont_only	9	0	9	5	0.5555555555555556	0.21200850677886798	0.8630043377348335
+NA12892	NA12878	NA12891	parent_private	het	Alu	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	het	Alu	all	9	0	9	5	0.5555555555555556	0.21200850677886798	0.8630043377348335
+NA12892	NA12878	NA12891	parent_private	het	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12892	NA12878	NA12891	parent_private	het	L1	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	het	L1	all	1	0	1	0	0.0	0.0	0.975
+NA12892	NA12878	NA12891	parent_private	het	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12892	NA12878	NA12891	parent_private	het	SVA	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	het	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA12892	NA12878	NA12891	parent_private	het	all	ont_only	11	0	11	5	0.45454545454545453	0.16748809406370713	0.7662064023406548
+NA12892	NA12878	NA12891	parent_private	het	all	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	het	all	all	11	0	11	5	0.45454545454545453	0.16748809406370713	0.7662064023406548
+NA12892	NA12878	NA12891	parent_doubleton	het	Alu	ont_only	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA12892	NA12878	NA12891	parent_doubleton	het	Alu	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	het	Alu	all	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA12892	NA12878	NA12891	parent_doubleton	het	L1	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	het	L1	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	het	L1	all	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	het	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12892	NA12878	NA12891	parent_doubleton	het	SVA	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	het	SVA	all	1	0	1	1	1.0	0.025	1.0
+NA12892	NA12878	NA12891	parent_doubleton	het	all	ont_only	4	0	4	2	0.5	0.06758598648854294	0.932414013511457
+NA12892	NA12878	NA12891	parent_doubleton	het	all	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	het	all	all	4	0	4	2	0.5	0.06758598648854294	0.932414013511457
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	11	0	11	6	0.5454545454545454	0.23379359765934518	0.8325119059362929
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	386	6	380	203	0.5342105263157895	0.48264105917881156	0.5852430431387394
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	397	6	391	209	0.5345268542199488	0.4837051037802105	0.5848221207683487
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	63	0	63	30	0.47619047619047616	0.34877671126628973	0.6059162449215373
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	64	0	64	31	0.484375	0.35750199671976257	0.6127411917795764
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	34	0	34	17	0.5	0.3242692700213209	0.675730729978679
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	35	0	35	17	0.4857142857142857	0.3138285092147233	0.6601085846090222
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	13	0	13	7	0.5384615384615384	0.25134548227030357	0.807767558198712
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	483	6	477	250	0.5241090146750524	0.47821212180102146	0.5697052886744347
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	496	6	490	257	0.5244897959183673	0.4792177806803131	0.5694646376875472
+NA12892	NA12878	NA12891	parent_private	hom	Alu	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	hom	Alu	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	hom	Alu	all	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	hom	L1	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	hom	L1	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	hom	L1	all	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	hom	SVA	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	hom	SVA	all	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	hom	all	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	hom	all	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	hom	all	all	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	Alu	all	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	L1	all	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	SVA	all	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	all	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	hom	all	all	0	0	0	0			
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	80	0	80	76	0.95	0.876901263556847	0.9862106060235382
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	80	0	80	76	0.95	0.876901263556847	0.9862106060235382
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	11	0	11	11	1.0	0.7150858470818455	1.0
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	11	0	11	11	1.0	0.7150858470818455	1.0
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	7	0	7	5	0.7142857142857143	0.2904208637373427	0.9633074338239145
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	7	0	7	5	0.7142857142857143	0.2904208637373427	0.9633074338239145
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	98	0	98	92	0.9387755102040817	0.8714921557405245	0.9772025473957623
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	98	0	98	92	0.9387755102040817	0.8714921557405245	0.9772025473957623
+NA12892	NA12878	NA12891	parent_private	any	Alu	ont_only	9	0	9	5	0.5555555555555556	0.21200850677886798	0.8630043377348335
+NA12892	NA12878	NA12891	parent_private	any	Alu	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	any	Alu	all	9	0	9	5	0.5555555555555556	0.21200850677886798	0.8630043377348335
+NA12892	NA12878	NA12891	parent_private	any	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12892	NA12878	NA12891	parent_private	any	L1	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	any	L1	all	1	0	1	0	0.0	0.0	0.975
+NA12892	NA12878	NA12891	parent_private	any	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12892	NA12878	NA12891	parent_private	any	SVA	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	any	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA12892	NA12878	NA12891	parent_private	any	all	ont_only	11	0	11	5	0.45454545454545453	0.16748809406370713	0.7662064023406548
+NA12892	NA12878	NA12891	parent_private	any	all	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_private	any	all	all	11	0	11	5	0.45454545454545453	0.16748809406370713	0.7662064023406548
+NA12892	NA12878	NA12891	parent_doubleton	any	Alu	ont_only	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA12892	NA12878	NA12891	parent_doubleton	any	Alu	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	any	Alu	all	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA12892	NA12878	NA12891	parent_doubleton	any	L1	ont_only	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	any	L1	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	any	L1	all	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	any	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12892	NA12878	NA12891	parent_doubleton	any	SVA	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	any	SVA	all	1	0	1	1	1.0	0.025	1.0
+NA12892	NA12878	NA12891	parent_doubleton	any	all	ont_only	4	0	4	2	0.5	0.06758598648854294	0.932414013511457
+NA12892	NA12878	NA12891	parent_doubleton	any	all	panel_seeded	0	0	0	0			
+NA12892	NA12878	NA12891	parent_doubleton	any	all	all	4	0	4	2	0.5	0.06758598648854294	0.932414013511457
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	11	0	11	6	0.5454545454545454	0.23379359765934518	0.8325119059362929
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	466	6	460	279	0.6065217391304348	0.5602235432397327	0.651441117595145
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	477	6	471	285	0.6050955414012739	0.5593404066983669	0.6495224912824655
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	74	0	74	41	0.5540540540540541	0.43389416246283696	0.6697531813687513
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	75	0	75	42	0.56	0.4405822220332352	0.6745328019841268
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	41	0	41	22	0.5365853658536586	0.3742484283137492	0.6934405671485986
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	42	0	42	22	0.5238095238095238	0.3641779709213328	0.6799594911397739
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	13	0	13	7	0.5384615384615384	0.25134548227030357	0.807767558198712
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	581	6	575	342	0.5947826086956521	0.5533836072356371	0.6352027843446217
+NA12892	NA12878	NA12891	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	594	6	588	349	0.5935374149659864	0.5525987990520334	0.6335316663296029
+NA19128	NA19129	NA19127	parent_private	het	Alu	ont_only	10	0	10	5	0.5	0.18708602844739855	0.8129139715526015
+NA19128	NA19129	NA19127	parent_private	het	Alu	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	het	Alu	all	10	0	10	5	0.5	0.18708602844739855	0.8129139715526015
+NA19128	NA19129	NA19127	parent_private	het	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+NA19128	NA19129	NA19127	parent_private	het	L1	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	het	L1	all	1	0	1	0	0.0	0.0	0.975
+NA19128	NA19129	NA19127	parent_private	het	SVA	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	het	SVA	panel_seeded	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19128	NA19129	NA19127	parent_private	het	SVA	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19128	NA19129	NA19127	parent_private	het	all	ont_only	11	0	11	5	0.45454545454545453	0.16748809406370713	0.7662064023406548
+NA19128	NA19129	NA19127	parent_private	het	all	panel_seeded	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19128	NA19129	NA19127	parent_private	het	all	all	13	0	13	6	0.46153846153846156	0.19223244180128798	0.7486545177296964
+NA19128	NA19129	NA19127	parent_doubleton	het	Alu	ont_only	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA19128	NA19129	NA19127	parent_doubleton	het	Alu	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	het	Alu	all	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA19128	NA19129	NA19127	parent_doubleton	het	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19128	NA19129	NA19127	parent_doubleton	het	L1	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	het	L1	all	1	0	1	1	1.0	0.025	1.0
+NA19128	NA19129	NA19127	parent_doubleton	het	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19128	NA19129	NA19127	parent_doubleton	het	SVA	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	het	SVA	all	1	0	1	1	1.0	0.025	1.0
+NA19128	NA19129	NA19127	parent_doubleton	het	all	ont_only	5	0	5	3	0.6	0.14663279963467313	0.9472550494736831
+NA19128	NA19129	NA19127	parent_doubleton	het	all	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	het	all	all	5	0	5	3	0.6	0.14663279963467313	0.9472550494736831
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	8	0	8	4	0.5	0.15701277048705795	0.842987229512942
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	641	2	639	299	0.4679186228482003	0.42867393753895805	0.5074609655500796
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	649	2	647	303	0.46831530139103555	0.4293131583611751	0.5076077482229457
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	79	0	79	36	0.45569620253164556	0.3431411239400157	0.5716724867136281
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	80	0	80	37	0.4625	0.3502764265383982	0.577582471995165
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	74	0	74	44	0.5945945945945946	0.47410196045513425	0.7072744508168057
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	74	0	74	44	0.5945945945945946	0.47410196045513425	0.7072744508168057
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	9	0	9	5	0.5555555555555556	0.21200850677886798	0.8630043377348335
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	794	2	792	379	0.47853535353535354	0.4432495282793001	0.5139815074728429
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	803	2	801	384	0.4794007490636704	0.4443104562944025	0.5146431608285789
+NA19128	NA19129	NA19127	parent_private	hom	Alu	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	hom	Alu	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	hom	Alu	all	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	hom	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+NA19128	NA19129	NA19127	parent_private	hom	L1	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	hom	L1	all	1	0	1	0	0.0	0.0	0.975
+NA19128	NA19129	NA19127	parent_private	hom	SVA	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	hom	SVA	all	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	hom	all	ont_only	1	0	1	0	0.0	0.0	0.975
+NA19128	NA19129	NA19127	parent_private	hom	all	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	hom	all	all	1	0	1	0	0.0	0.0	0.975
+NA19128	NA19129	NA19127	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	hom	Alu	all	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	hom	L1	all	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	hom	SVA	all	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	hom	all	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	hom	all	all	0	0	0	0			
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	91	0	91	88	0.967032967032967	0.9066675719943564	0.9931491136891213
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	91	0	91	88	0.967032967032967	0.9066675719943564	0.9931491136891213
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	16	0	16	15	0.9375	0.697679261565468	0.9984188882772341
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	16	0	16	15	0.9375	0.697679261565468	0.9984188882772341
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	12	0	12	7	0.5833333333333334	0.2766696856821058	0.8483477701915698
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	12	0	12	7	0.5833333333333334	0.2766696856821058	0.8483477701915698
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	119	0	119	110	0.9243697478991597	0.8612828805203542	0.9648345978023997
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	119	0	119	110	0.9243697478991597	0.8612828805203542	0.9648345978023997
+NA19128	NA19129	NA19127	parent_private	any	Alu	ont_only	10	0	10	5	0.5	0.18708602844739855	0.8129139715526015
+NA19128	NA19129	NA19127	parent_private	any	Alu	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	any	Alu	all	10	0	10	5	0.5	0.18708602844739855	0.8129139715526015
+NA19128	NA19129	NA19127	parent_private	any	L1	ont_only	2	0	2	0	0.0	0.0	0.841886116991581
+NA19128	NA19129	NA19127	parent_private	any	L1	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	any	L1	all	2	0	2	0	0.0	0.0	0.841886116991581
+NA19128	NA19129	NA19127	parent_private	any	SVA	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	parent_private	any	SVA	panel_seeded	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19128	NA19129	NA19127	parent_private	any	SVA	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19128	NA19129	NA19127	parent_private	any	all	ont_only	12	0	12	5	0.4166666666666667	0.15165222980843013	0.7233303143178942
+NA19128	NA19129	NA19127	parent_private	any	all	panel_seeded	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19128	NA19129	NA19127	parent_private	any	all	all	14	0	14	6	0.42857142857142855	0.1766110899821179	0.7113905999616925
+NA19128	NA19129	NA19127	parent_doubleton	any	Alu	ont_only	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA19128	NA19129	NA19127	parent_doubleton	any	Alu	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	any	Alu	all	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA19128	NA19129	NA19127	parent_doubleton	any	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19128	NA19129	NA19127	parent_doubleton	any	L1	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	any	L1	all	1	0	1	1	1.0	0.025	1.0
+NA19128	NA19129	NA19127	parent_doubleton	any	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19128	NA19129	NA19127	parent_doubleton	any	SVA	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	any	SVA	all	1	0	1	1	1.0	0.025	1.0
+NA19128	NA19129	NA19127	parent_doubleton	any	all	ont_only	5	0	5	3	0.6	0.14663279963467313	0.9472550494736831
+NA19128	NA19129	NA19127	parent_doubleton	any	all	panel_seeded	0	0	0	0			
+NA19128	NA19129	NA19127	parent_doubleton	any	all	all	5	0	5	3	0.6	0.14663279963467313	0.9472550494736831
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	8	0	8	4	0.5	0.15701277048705795	0.842987229512942
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	732	2	730	387	0.5301369863013699	0.493187583624758	0.566841963253828
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	740	2	738	391	0.5298102981029811	0.49306529640290814	0.5663161707669208
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	95	0	95	51	0.5368421052631579	0.43154961661809244	0.6397751977489377
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	96	0	96	52	0.5416666666666666	0.43686339407750274	0.6438296572038142
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	0	0	0	0			
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	86	0	86	51	0.5930232558139535	0.4816946927181723	0.6977554011607011
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	86	0	86	51	0.5930232558139535	0.4816946927181723	0.6977554011607011
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	9	0	9	5	0.5555555555555556	0.21200850677886798	0.8630043377348335
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	913	2	911	489	0.5367727771679474	0.503768962740877	0.5695381047909754
+NA19128	NA19129	NA19127	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	922	2	920	494	0.5369565217391304	0.5041176494098629	0.5695580815568059
+NA19127	NA19129	NA19128	parent_private	het	Alu	ont_only	13	0	13	6	0.46153846153846156	0.19223244180128798	0.7486545177296964
+NA19127	NA19129	NA19128	parent_private	het	Alu	panel_seeded	1	0	1	1	1.0	0.025	1.0
+NA19127	NA19129	NA19128	parent_private	het	Alu	all	14	0	14	7	0.5	0.23036054144806234	0.7696394585519376
+NA19127	NA19129	NA19128	parent_private	het	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+NA19127	NA19129	NA19128	parent_private	het	L1	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	het	L1	all	1	0	1	0	0.0	0.0	0.975
+NA19127	NA19129	NA19128	parent_private	het	SVA	ont_only	3	0	3	2	0.6666666666666666	0.09429932405024609	0.9915962413403874
+NA19127	NA19129	NA19128	parent_private	het	SVA	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	het	SVA	all	3	0	3	2	0.6666666666666666	0.09429932405024609	0.9915962413403874
+NA19127	NA19129	NA19128	parent_private	het	all	ont_only	17	0	17	8	0.47058823529411764	0.22983268726599038	0.7218816996688935
+NA19127	NA19129	NA19128	parent_private	het	all	panel_seeded	1	0	1	1	1.0	0.025	1.0
+NA19127	NA19129	NA19128	parent_private	het	all	all	18	0	18	9	0.5	0.26019058289509706	0.7398094171049029
+NA19127	NA19129	NA19128	parent_doubleton	het	Alu	ont_only	6	0	6	4	0.6666666666666666	0.22277809550351213	0.9567281317072583
+NA19127	NA19129	NA19128	parent_doubleton	het	Alu	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	het	Alu	all	6	0	6	4	0.6666666666666666	0.22277809550351213	0.9567281317072583
+NA19127	NA19129	NA19128	parent_doubleton	het	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19127	NA19129	NA19128	parent_doubleton	het	L1	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA19127	NA19129	NA19128	parent_doubleton	het	L1	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19127	NA19129	NA19128	parent_doubleton	het	SVA	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	het	SVA	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	het	SVA	all	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	het	all	ont_only	7	0	7	5	0.7142857142857143	0.2904208637373427	0.9633074338239145
+NA19127	NA19129	NA19128	parent_doubleton	het	all	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA19127	NA19129	NA19128	parent_doubleton	het	all	all	8	0	8	5	0.625	0.2448632163665516	0.9147665858627465
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	18	0	18	7	0.3888888888888889	0.1729858547897518	0.6425487941069373
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	649	2	647	347	0.5363214837712519	0.497032052361548	0.5752781225537571
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	667	2	665	354	0.5323308270676692	0.4935843943961597	0.5707891355762875
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	72	0	72	35	0.4861111111111111	0.3665002788192331	0.606899953520338
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	75	0	75	36	0.48	0.36313525427902166	0.59849237768461
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	57	1	56	25	0.44642857142857145	0.31343608328158284	0.5852833372475432
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	58	1	57	26	0.45614035087719296	0.3235541763724248	0.5934402539954737
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	22	0	22	9	0.4090909090909091	0.2070931229971492	0.6364530382702687
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	778	3	775	407	0.5251612903225806	0.48931986677770006	0.560810608745123
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	800	3	797	416	0.5219573400250941	0.48662408071843993	0.5571276291798565
+NA19127	NA19129	NA19128	parent_private	hom	Alu	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	hom	Alu	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	hom	Alu	all	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	hom	L1	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	hom	L1	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	hom	L1	all	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	hom	SVA	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	hom	SVA	all	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	hom	all	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	hom	all	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	hom	all	all	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	Alu	all	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	L1	all	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	SVA	all	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	all	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	hom	all	all	0	0	0	0			
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	94	0	94	88	0.9361702127659575	0.8662324095257107	0.9762174397249507
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	94	0	94	88	0.9361702127659575	0.8662324095257107	0.9762174397249507
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	9	0	9	9	1.0	0.6637328831200572	1.0
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	9	0	9	9	1.0	0.6637328831200572	1.0
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	18	0	18	13	0.7222222222222222	0.46519803441694385	0.9030507874744406
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	19	0	19	14	0.7368421052631579	0.48797065465412726	0.9085342150923335
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	121	0	121	110	0.9090909090909091	0.8431596482436808	0.9537408834039643
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	122	0	122	111	0.9098360655737705	0.8443979975218865	0.9541274630434089
+NA19127	NA19129	NA19128	parent_private	any	Alu	ont_only	13	0	13	6	0.46153846153846156	0.19223244180128798	0.7486545177296964
+NA19127	NA19129	NA19128	parent_private	any	Alu	panel_seeded	1	0	1	1	1.0	0.025	1.0
+NA19127	NA19129	NA19128	parent_private	any	Alu	all	14	0	14	7	0.5	0.23036054144806234	0.7696394585519376
+NA19127	NA19129	NA19128	parent_private	any	L1	ont_only	1	0	1	0	0.0	0.0	0.975
+NA19127	NA19129	NA19128	parent_private	any	L1	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	any	L1	all	1	0	1	0	0.0	0.0	0.975
+NA19127	NA19129	NA19128	parent_private	any	SVA	ont_only	3	0	3	2	0.6666666666666666	0.09429932405024609	0.9915962413403874
+NA19127	NA19129	NA19128	parent_private	any	SVA	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_private	any	SVA	all	3	0	3	2	0.6666666666666666	0.09429932405024609	0.9915962413403874
+NA19127	NA19129	NA19128	parent_private	any	all	ont_only	17	0	17	8	0.47058823529411764	0.22983268726599038	0.7218816996688935
+NA19127	NA19129	NA19128	parent_private	any	all	panel_seeded	1	0	1	1	1.0	0.025	1.0
+NA19127	NA19129	NA19128	parent_private	any	all	all	18	0	18	9	0.5	0.26019058289509706	0.7398094171049029
+NA19127	NA19129	NA19128	parent_doubleton	any	Alu	ont_only	6	0	6	4	0.6666666666666666	0.22277809550351213	0.9567281317072583
+NA19127	NA19129	NA19128	parent_doubleton	any	Alu	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	any	Alu	all	6	0	6	4	0.6666666666666666	0.22277809550351213	0.9567281317072583
+NA19127	NA19129	NA19128	parent_doubleton	any	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19127	NA19129	NA19128	parent_doubleton	any	L1	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA19127	NA19129	NA19128	parent_doubleton	any	L1	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19127	NA19129	NA19128	parent_doubleton	any	SVA	ont_only	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	any	SVA	panel_seeded	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	any	SVA	all	0	0	0	0			
+NA19127	NA19129	NA19128	parent_doubleton	any	all	ont_only	7	0	7	5	0.7142857142857143	0.2904208637373427	0.9633074338239145
+NA19127	NA19129	NA19128	parent_doubleton	any	all	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA19127	NA19129	NA19128	parent_doubleton	any	all	all	8	0	8	5	0.625	0.2448632163665516	0.9147665858627465
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	18	0	18	7	0.3888888888888889	0.1729858547897518	0.6425487941069373
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	743	2	741	435	0.5870445344129555	0.5506306641227796	0.6227627889912295
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	761	2	759	442	0.5823451910408433	0.5463374772059278	0.6177106299704831
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	3	0	3	1	0.3333333333333333	0.008403758659612636	0.9057006759497539
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	81	0	81	44	0.5432098765432098	0.42874625737214433	0.6544203355688853
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	84	0	84	45	0.5357142857142857	0.42353422610316854	0.6453030714931136
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	2	0	2	2	1.0	0.15811388300841897	1.0
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	75	1	74	38	0.5135135135135135	0.39442136177418957	0.6314908818157843
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	77	1	76	40	0.5263157894736842	0.4084366510749467	0.6420817865081923
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	23	0	23	10	0.43478260869565216	0.23191419953823145	0.6550533925476254
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	899	3	896	517	0.5770089285714286	0.5438935338075408	0.6096163465137131
+NA19127	NA19129	NA19128	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	922	3	919	527	0.573449401523395	0.5407365708283345	0.605689983423912
+NA19818	NA19828	NA19819	parent_private	het	Alu	ont_only	9	0	9	5	0.5555555555555556	0.21200850677886798	0.8630043377348335
+NA19818	NA19828	NA19819	parent_private	het	Alu	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	het	Alu	all	9	0	9	5	0.5555555555555556	0.21200850677886798	0.8630043377348335
+NA19818	NA19828	NA19819	parent_private	het	L1	ont_only	3	0	3	0	0.0	0.0	0.7075982261787133
+NA19818	NA19828	NA19819	parent_private	het	L1	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	het	L1	all	3	0	3	0	0.0	0.0	0.7075982261787133
+NA19818	NA19828	NA19819	parent_private	het	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19818	NA19828	NA19819	parent_private	het	SVA	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	het	SVA	all	1	0	1	1	1.0	0.025	1.0
+NA19818	NA19828	NA19819	parent_private	het	all	ont_only	13	0	13	6	0.46153846153846156	0.19223244180128798	0.7486545177296964
+NA19818	NA19828	NA19819	parent_private	het	all	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	het	all	all	13	0	13	6	0.46153846153846156	0.19223244180128798	0.7486545177296964
+NA19818	NA19828	NA19819	parent_doubleton	het	Alu	ont_only	7	0	7	2	0.2857142857142857	0.03669256617608555	0.7095791362626572
+NA19818	NA19828	NA19819	parent_doubleton	het	Alu	panel_seeded	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19818	NA19828	NA19819	parent_doubleton	het	Alu	all	9	0	9	3	0.3333333333333333	0.07485463141969183	0.7007049437914596
+NA19818	NA19828	NA19819	parent_doubleton	het	L1	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	het	L1	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	het	L1	all	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	het	SVA	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	het	SVA	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	het	SVA	all	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	het	all	ont_only	7	0	7	2	0.2857142857142857	0.03669256617608555	0.7095791362626572
+NA19818	NA19828	NA19819	parent_doubleton	het	all	panel_seeded	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19818	NA19828	NA19819	parent_doubleton	het	all	all	9	0	9	3	0.3333333333333333	0.07485463141969183	0.7007049437914596
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	13	0	13	3	0.23076923076923078	0.05038107349115153	0.5381315392340409
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	622	1	621	306	0.4927536231884058	0.4527421550470659	0.5328342907927736
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	635	1	634	309	0.48738170347003157	0.447822153424055	0.5270592563608559
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	73	0	73	41	0.5616438356164384	0.4405098298699493	0.6776194826936378
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	73	0	73	41	0.5616438356164384	0.4405098298699493	0.6776194826936378
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	71	1	70	28	0.4	0.2846711015718732	0.5240680747109692
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	72	1	71	29	0.4084507042253521	0.29318783078653665	0.5315982062856024
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	14	0	14	4	0.2857142857142857	0.08388931830712752	0.5810352571836608
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	766	2	764	375	0.4908376963350785	0.45482874570900017	0.5269176159581118
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	780	2	778	379	0.487146529562982	0.4514872395185843	0.522903570951917
+NA19818	NA19828	NA19819	parent_private	hom	Alu	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	hom	Alu	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	hom	Alu	all	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	hom	L1	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	hom	L1	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	hom	L1	all	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	hom	SVA	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	hom	SVA	all	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	hom	all	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	hom	all	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	hom	all	all	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	Alu	all	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	L1	all	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	SVA	all	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	all	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	hom	all	all	0	0	0	0			
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	93	0	93	92	0.989247311827957	0.9415418354856196	0.9997278025579929
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	94	0	94	93	0.9893617021276596	0.9421486602673296	0.9997306978855144
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	11	1	10	10	1.0	0.6915028921812392	1.0
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	11	1	10	10	1.0	0.6915028921812392	1.0
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	17	0	17	12	0.7058823529411765	0.4404172812456628	0.89686448562968
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	17	0	17	12	0.7058823529411765	0.4404172812456628	0.89686448562968
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	121	1	120	114	0.95	0.8943461454812877	0.9814324132173309
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	122	1	121	115	0.9504132231404959	0.8951935020198841	0.981587692825085
+NA19818	NA19828	NA19819	parent_private	any	Alu	ont_only	9	0	9	5	0.5555555555555556	0.21200850677886798	0.8630043377348335
+NA19818	NA19828	NA19819	parent_private	any	Alu	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	any	Alu	all	9	0	9	5	0.5555555555555556	0.21200850677886798	0.8630043377348335
+NA19818	NA19828	NA19819	parent_private	any	L1	ont_only	3	0	3	0	0.0	0.0	0.7075982261787133
+NA19818	NA19828	NA19819	parent_private	any	L1	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	any	L1	all	3	0	3	0	0.0	0.0	0.7075982261787133
+NA19818	NA19828	NA19819	parent_private	any	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19818	NA19828	NA19819	parent_private	any	SVA	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	any	SVA	all	1	0	1	1	1.0	0.025	1.0
+NA19818	NA19828	NA19819	parent_private	any	all	ont_only	13	0	13	6	0.46153846153846156	0.19223244180128798	0.7486545177296964
+NA19818	NA19828	NA19819	parent_private	any	all	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_private	any	all	all	13	0	13	6	0.46153846153846156	0.19223244180128798	0.7486545177296964
+NA19818	NA19828	NA19819	parent_doubleton	any	Alu	ont_only	7	0	7	2	0.2857142857142857	0.03669256617608555	0.7095791362626572
+NA19818	NA19828	NA19819	parent_doubleton	any	Alu	panel_seeded	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19818	NA19828	NA19819	parent_doubleton	any	Alu	all	9	0	9	3	0.3333333333333333	0.07485463141969183	0.7007049437914596
+NA19818	NA19828	NA19819	parent_doubleton	any	L1	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	any	L1	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	any	L1	all	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	any	SVA	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	any	SVA	panel_seeded	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	any	SVA	all	0	0	0	0			
+NA19818	NA19828	NA19819	parent_doubleton	any	all	ont_only	7	0	7	2	0.2857142857142857	0.03669256617608555	0.7095791362626572
+NA19818	NA19828	NA19819	parent_doubleton	any	all	panel_seeded	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19818	NA19828	NA19819	parent_doubleton	any	all	all	9	0	9	3	0.3333333333333333	0.07485463141969183	0.7007049437914596
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	14	0	14	4	0.2857142857142857	0.08388931830712752	0.5810352571836608
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	715	1	714	398	0.5574229691876751	0.5201163713582135	0.594253240658672
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	729	1	728	402	0.5521978021978022	0.5152389829378007	0.5887320597517192
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	0	0	0	0			
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	84	1	83	51	0.6144578313253012	0.5011881702971472	0.7193083386972492
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	84	1	83	51	0.6144578313253012	0.5011881702971472	0.7193083386972492
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	88	1	87	40	0.45977011494252873	0.3523336890154242	0.5700234991021706
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	89	1	88	41	0.4659090909090909	0.35878451330972305	0.5753931166821984
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	15	0	15	5	0.3333333333333333	0.11824110336688091	0.6161962674588458
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	887	3	884	489	0.5531674208144797	0.5196969960150708	0.586282379069673
+NA19818	NA19828	NA19819	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	902	3	899	494	0.5494994438264739	0.5163022241337715	0.5823712984931845
+NA19819	NA19828	NA19818	parent_private	het	Alu	ont_only	10	0	10	4	0.4	0.12155225811982719	0.7376219233930549
+NA19819	NA19828	NA19818	parent_private	het	Alu	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	het	Alu	all	10	0	10	4	0.4	0.12155225811982719	0.7376219233930549
+NA19819	NA19828	NA19818	parent_private	het	L1	ont_only	5	0	5	2	0.4	0.052744950526316906	0.8533672003653268
+NA19819	NA19828	NA19818	parent_private	het	L1	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	het	L1	all	5	0	5	2	0.4	0.052744950526316906	0.8533672003653268
+NA19819	NA19828	NA19818	parent_private	het	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_private	het	SVA	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	het	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_private	het	all	ont_only	16	0	16	6	0.375	0.15198367508112207	0.6456539056979218
+NA19819	NA19828	NA19818	parent_private	het	all	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	het	all	all	16	0	16	6	0.375	0.15198367508112207	0.6456539056979218
+NA19819	NA19828	NA19818	parent_doubleton	het	Alu	ont_only	7	0	7	3	0.42857142857142855	0.09898827844250786	0.8159484323599169
+NA19819	NA19828	NA19818	parent_doubleton	het	Alu	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	het	Alu	all	7	0	7	3	0.42857142857142855	0.09898827844250786	0.8159484323599169
+NA19819	NA19828	NA19818	parent_doubleton	het	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19819	NA19828	NA19818	parent_doubleton	het	L1	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_doubleton	het	L1	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19819	NA19828	NA19818	parent_doubleton	het	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_doubleton	het	SVA	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	het	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_doubleton	het	all	ont_only	9	0	9	4	0.4444444444444444	0.1369956622651665	0.787991493221132
+NA19819	NA19828	NA19818	parent_doubleton	het	all	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_doubleton	het	all	all	10	0	10	4	0.4	0.12155225811982719	0.7376219233930549
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	ont_only	11	1	10	6	0.6	0.26237807660694507	0.8784477418801728
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	panel_seeded	632	4	628	293	0.46656050955414013	0.42698280910056996	0.5064539618326966
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	Alu	all	643	5	638	299	0.46865203761755486	0.42936922576183595	0.5082261620724757
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	ont_only	2	0	2	0	0.0	0.0	0.841886116991581
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	panel_seeded	98	0	98	50	0.5102040816326531	0.4071736340909821	0.6126014412217278
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	L1	all	100	0	100	50	0.5	0.39832112950330095	0.601678870496699
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	panel_seeded	59	0	59	29	0.4915254237288136	0.3589127278005322	0.6250174502650235
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	SVA	all	61	0	61	30	0.4918032786885246	0.3613968250230567	0.6230320257368702
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	all	ont_only	15	1	14	7	0.5	0.23036054144806234	0.7696394585519376
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	all	panel_seeded	789	4	785	372	0.47388535031847134	0.4384735678321844	0.5094939527202382
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	het	all	all	804	5	799	379	0.47434292866082606	0.4392431123206696	0.5096326952957178
+NA19819	NA19828	NA19818	parent_private	hom	Alu	ont_only	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	hom	Alu	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	hom	Alu	all	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	hom	L1	ont_only	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	hom	L1	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	hom	L1	all	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	hom	SVA	ont_only	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	hom	SVA	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	hom	SVA	all	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	hom	all	ont_only	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	hom	all	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	hom	all	all	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	Alu	ont_only	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	Alu	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	Alu	all	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	L1	ont_only	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	L1	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	L1	all	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	SVA	ont_only	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	SVA	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	SVA	all	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	all	ont_only	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	all	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	hom	all	all	0	0	0	0			
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	panel_seeded	82	0	82	75	0.9146341463414634	0.8319920499905643	0.9649873422979803
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	Alu	all	84	0	84	76	0.9047619047619048	0.8209403467172924	0.957979573457174
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	ont_only	0	0	0	0			
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	panel_seeded	15	0	15	13	0.8666666666666667	0.5953973033966279	0.9834240865599164
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	L1	all	15	0	15	13	0.8666666666666667	0.5953973033966279	0.9834240865599164
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	ont_only	0	0	0	0			
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	panel_seeded	17	0	17	11	0.6470588235294118	0.3832836634434029	0.857902516889779
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	SVA	all	17	0	17	11	0.6470588235294118	0.3832836634434029	0.857902516889779
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	panel_seeded	114	0	114	99	0.868421052631579	0.7922812046586312	0.924447228865632
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	hom	all	all	116	0	116	100	0.8620689655172413	0.7856918019920813	0.919057535621744
+NA19819	NA19828	NA19818	parent_private	any	Alu	ont_only	10	0	10	4	0.4	0.12155225811982719	0.7376219233930549
+NA19819	NA19828	NA19818	parent_private	any	Alu	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	any	Alu	all	10	0	10	4	0.4	0.12155225811982719	0.7376219233930549
+NA19819	NA19828	NA19818	parent_private	any	L1	ont_only	5	0	5	2	0.4	0.052744950526316906	0.8533672003653268
+NA19819	NA19828	NA19818	parent_private	any	L1	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	any	L1	all	5	0	5	2	0.4	0.052744950526316906	0.8533672003653268
+NA19819	NA19828	NA19818	parent_private	any	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_private	any	SVA	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	any	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_private	any	all	ont_only	16	0	16	6	0.375	0.15198367508112207	0.6456539056979218
+NA19819	NA19828	NA19818	parent_private	any	all	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_private	any	all	all	16	0	16	6	0.375	0.15198367508112207	0.6456539056979218
+NA19819	NA19828	NA19818	parent_doubleton	any	Alu	ont_only	7	0	7	3	0.42857142857142855	0.09898827844250786	0.8159484323599169
+NA19819	NA19828	NA19818	parent_doubleton	any	Alu	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	any	Alu	all	7	0	7	3	0.42857142857142855	0.09898827844250786	0.8159484323599169
+NA19819	NA19828	NA19818	parent_doubleton	any	L1	ont_only	1	0	1	1	1.0	0.025	1.0
+NA19819	NA19828	NA19818	parent_doubleton	any	L1	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_doubleton	any	L1	all	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19819	NA19828	NA19818	parent_doubleton	any	SVA	ont_only	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_doubleton	any	SVA	panel_seeded	0	0	0	0			
+NA19819	NA19828	NA19818	parent_doubleton	any	SVA	all	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_doubleton	any	all	ont_only	9	0	9	4	0.4444444444444444	0.1369956622651665	0.787991493221132
+NA19819	NA19828	NA19818	parent_doubleton	any	all	panel_seeded	1	0	1	0	0.0	0.0	0.975
+NA19819	NA19828	NA19818	parent_doubleton	any	all	all	10	0	10	4	0.4	0.12155225811982719	0.7376219233930549
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	ont_only	13	1	12	7	0.5833333333333334	0.2766696856821058	0.8483477701915698
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	panel_seeded	714	4	710	368	0.5183098591549296	0.48084127702144075	0.555625717864145
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	Alu	all	727	5	722	375	0.5193905817174516	0.48223858180614876	0.5563835584777955
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	ont_only	2	0	2	0	0.0	0.0	0.841886116991581
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	panel_seeded	113	0	113	63	0.5575221238938053	0.4610546518661339	0.6508999553070314
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	L1	all	115	0	115	63	0.5478260869565217	0.45230606685775726	0.6408228983597157
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	ont_only	2	0	2	1	0.5	0.01257911709342505	0.9874208829065749
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	panel_seeded	76	0	76	40	0.5263157894736842	0.4084366510749467	0.6420817865081923
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	SVA	all	78	0	78	41	0.5256410256410257	0.40934604307150524	0.6399305701519719
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	all	ont_only	17	1	16	8	0.5	0.2465101114905753	0.7534898885094247
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	all	panel_seeded	903	4	899	471	0.5239154616240267	0.49067952401845283	0.5569942132803146
+NA19819	NA19828	NA19818	benchmark_common_k908>=20_other_parent_noncarrier	any	all	all	920	5	915	479	0.5234972677595628	0.4905579987108897	0.5562848247478288

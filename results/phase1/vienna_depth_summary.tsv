@@ -1,0 +1,14 @@
+metric	subset	n	min	q1	median	q3	max
+median_dr_dv	all_sniffles_samples	1027	1	12	15	20	128
+cram_bytes	all_sniffles_samples	1019	3.637e+08	4.217e+09	5.488e+09	7.124e+09	5.034e+10
+median_dr_dv	genotyped_967	967	1	12	15	20	128
+cram_bytes	genotyped_967	967	3.637e+08	4.205e+09	5.48e+09	7.15e+09	5.034e+10
+median_dr_dv	phased_908	908	1	12	15	20	128
+cram_bytes	phased_908	908	3.637e+08	4.209e+09	5.509e+09	7.219e+09	5.034e+10
+median_dr_dv	shared_with_hprc	42	4	13.25	17	21	44
+cram_bytes	shared_with_hprc	42	1.651e+09	4.443e+09	5.787e+09	7.982e+09	1.678e+10
+correlation cram_bytes vs median_dr_dv	n=1019	pearson_r=0.9577	spearman_rho=0.9329
+  subset=genotyped_967	n=967	pearson_r=0.9552	spearman_rho=0.9333
+  subset=shared_with_hprc	n=42	pearson_r=0.9581	spearman_rho=0.9590
+subset_records	20000	seed=20260101	eligible=319572
+samples_without_cram	8

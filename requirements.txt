@@ -1,0 +1,6 @@
+boto3
+cyvcf2
+numpy
+scipy
+pandas
+matplotlib

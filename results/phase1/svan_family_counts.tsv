@@ -1,0 +1,83 @@
+record_class	FAM_N	ITYPE_N	DTYPE_N	n_records
+DEL				44891
+INS		VNTR		26781
+INS	Alu	solo		22055
+DEL			VNTR	16243
+INS		DUP		13710
+COMPLEX		VNTR		7225
+COMPLEX				5135
+INS	L1	solo		4193
+COMPLEX			VNTR	3175
+INS				2978
+DEL	Alu		solo	2864
+INS	SVA	solo		2650
+COMPLEX		DUP		1585
+DEL			orphan	1426
+COMPLEX	Alu	solo		1109
+INS		DUP_INTERSPERSED		993
+INS		orphan		420
+INS	SVA	partnered		380
+DEL	L1		solo	378
+INS	L1	partnered		375
+COMPLEX		DUP_INTERSPERSED		333
+COMPLEX	L1	solo		267
+COMPLEX	Alu		solo	231
+INS		INV_DUP		215
+DEL	SVA		solo	203
+COMPLEX	SVA	solo		197
+INS		PSD		192
+COMPLEX			orphan	153
+INS		NUMT		134
+COMPLEX		INV_DUP		96
+DEL			PSD	84
+COMPLEX		orphan		75
+INS		COMPLEX_DUP		71
+INS	Alu,L1	chimera		59
+COMPLEX	L1		solo	54
+COMPLEX		NUMT		46
+INS	Alu	partnered		41
+DEL	L1		partnered	28
+DEL	L1,Alu		chimera	27
+COMPLEX		COMPLEX_DUP		26
+DEL	Alu		partnered	24
+INS	LTR5_Hs	solo		23
+COMPLEX	SVA		solo	19
+COMPLEX	L1	partnered		16
+INS	Alu,HERVK	chimera		16
+COMPLEX	SVA	partnered		12
+COMPLEX		PSD		11
+COMPLEX	Alu,L1	chimera		10
+INS	HERVK,Alu	chimera		9
+INS	HERVK,LTR5_Hs	chimera		9
+DEL	SVA		partnered	8
+COMPLEX	Alu	partnered		7
+DEL	HERVK,Alu		chimera	7
+COMPLEX	HERVK,Alu	chimera		6
+COMPLEX			PSD	5
+COMPLEX	LTR5_Hs	solo		5
+INS	U6,L1	chimera		5
+COMPLEX	HERVK,Alu		chimera	4
+DEL	LTR5_Hs		solo	4
+INS	Alu,LTR5_Hs	chimera		4
+INS	HERVK,L1	chimera		4
+COMPLEX	Alu		partnered	3
+COMPLEX	HERVK,L1	chimera		2
+COMPLEX	L1,Alu		chimera	2
+INS	Alu,L1	solo		2
+COMPLEX	Alu,LTR5_Hs	chimera		1
+COMPLEX	Alu,U7		chimera	1
+COMPLEX	HERVK,L1		chimera	1
+COMPLEX	HERVK,LTR5_Hs	chimera		1
+COMPLEX	L1,U2		chimera	1
+COMPLEX	SVA		partnered	1
+COMPLEX	U4		solo	1
+DEL	L1,Alu		solo	1
+DEL	L1,HERVK		chimera	1
+DEL	L1,LTR5_Hs		chimera	1
+DEL	LTR5_Hs,HERVK		chimera	1
+DEL	U2,Alu		chimera	1
+INS	Alu,U1	chimera		1
+INS	HERVK,U6	chimera		1
+INS	LTR5_Hs,L1	chimera		1
+INS	U4,L1	chimera		1
+INS	U6	solo		1

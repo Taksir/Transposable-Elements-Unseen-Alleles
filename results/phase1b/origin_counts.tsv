@@ -1,0 +1,17 @@
+family	origin	origin_source	n_sites	info_gt_agree	n_with_info	hprc_ac_eq_named_alt	ac_equal_gt	median_hprc_ns	median_pseudo_ns
+Alu	ont_only	INFO_HPRC_AC	11993	11993.0	11993	11993.0	9247.0	44.0	212.0
+Alu	ont_only	panel_genotypes	2264	0.0	0	0.0	0.0		
+Alu	panel_seeded	INFO_HPRC_AC	5880	5880.0	5880	5880.0	264.0	44.0	212.0
+Alu	panel_seeded	panel_genotypes	3075	0.0	0	0.0	0.0		
+L1	ont_only	INFO_HPRC_AC	3102	3102.0	3102	3102.0	1053.0	44.0	212.0
+L1	ont_only	panel_genotypes	389	0.0	0	0.0	0.0		
+L1	panel_seeded	INFO_HPRC_AC	1022	1022.0	1022	1022.0	36.0	44.0	212.0
+L1	panel_seeded	panel_genotypes	338	0.0	0	0.0	0.0		
+SVA	ont_only	INFO_HPRC_AC	1612	1612.0	1612	1612.0	308.0	44.0	212.0
+SVA	ont_only	panel_genotypes	486	0.0	0	0.0	0.0		
+SVA	panel_seeded	INFO_HPRC_AC	437	437.0	437	437.0	45.0	44.0	212.0
+SVA	panel_seeded	panel_genotypes	704	0.0	0	0.0	0.0		
+all	ont_only	INFO_HPRC_AC	16707	16707.0	16707	16707.0	10608.0		
+all	ont_only	panel_genotypes	3139	0.0	0	0.0	0.0		
+all	panel_seeded	INFO_HPRC_AC	7339	7339.0	7339	7339.0	345.0		
+all	panel_seeded	panel_genotypes	4117	0.0	0	0.0	0.0		

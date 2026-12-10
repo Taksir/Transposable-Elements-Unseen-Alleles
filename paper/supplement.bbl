@@ -1,0 +1,76 @@
+\begin{thebibliography}{9}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chiu and Chao(2016)]{chiu2016}
+Chiu, C.-H. and Chao, A. (2016).
+\newblock {Estimating and comparing microbial diversity in the presence of
+  sequencing errors}.
+\newblock PeerJ 4: e1634.
+\newblock \doi{10.7717/peerj.1634}.
+
+\bibitem[Clark et~al.(2005)Clark, Hubisz, Bustamante, Williamson, and
+  Nielsen]{clark2005}
+Clark, A.~G., Hubisz, M.~J., Bustamante, C.~D., Williamson, S.~H., and Nielsen,
+  R. (2005).
+\newblock {Ascertainment bias in studies of human genome-wide polymorphism}.
+\newblock Genome Res. 15: 1496--1502.
+\newblock \doi{10.1101/gr.4107905}.
+
+\bibitem[Good and Toulmin(1956)]{goodtoulmin1956}
+Good, I.~J. and Toulmin, G.~H. (1956).
+\newblock The number of new species, and the increase in population coverage,
+  when a sample is increased.
+\newblock Biometrika 43: 45--63.
+\newblock \doi{10.1093/biomet/43.1-2.45}.
+
+\bibitem[Gravel and {National Heart, Lung, and Blood Institute (NHLBI) GO Exome
+  Sequencing Project}(2014)]{gravel2014}
+Gravel, S. and {National Heart, Lung, and Blood Institute (NHLBI) GO Exome
+  Sequencing Project} (2014).
+\newblock {Predicting discovery rates of genomic features}.
+\newblock Genetics 197: 601--610.
+\newblock \doi{10.1534/genetics.114.162149}.
+
+\bibitem[Gustafson et~al.(2024)Gustafson, Gibson, Damaraju, Zalusky, Hoekzema,
+  Twesigomwe, Yang, Snead, Richmond, De~Coster, et~al.]{gustafson2024}
+Gustafson, J.~A., Gibson, S.~B., Damaraju, N., Zalusky, M. P.~G., Hoekzema, K.,
+  Twesigomwe, D., Yang, L., Snead, A.~A., Richmond, P.~A., De~Coster, W.,
+  et~al. (2024).
+\newblock {High-coverage nanopore sequencing of samples from the 1000 Genomes
+  Project to build a comprehensive catalog of human genetic variation}.
+\newblock Genome Res. 34: 2061--2073.
+\newblock \doi{10.1101/gr.279273.124}.
+
+\bibitem[Nielsen et~al.(2004)Nielsen, Hubisz, and Clark]{nielsen2004}
+Nielsen, R., Hubisz, M.~J., and Clark, A.~G. (2004).
+\newblock {Reconstituting the frequency spectrum of ascertained
+  single-nucleotide polymorphism data}.
+\newblock Genetics 168: 2373--2382.
+\newblock \doi{10.1534/genetics.104.031039}.
+
+\bibitem[Orlitsky et~al.(2016)Orlitsky, Suresh, and Wu]{orlitsky2016}
+Orlitsky, A., Suresh, A.~T., and Wu, Y. (2016).
+\newblock {Optimal prediction of the number of unseen species}.
+\newblock Proc. Natl. Acad. Sci. U. S. A. 113: 13283--13288.
+\newblock \doi{10.1073/pnas.1607774113}.
+
+\bibitem[Willis(2016)]{willis2016}
+Willis, A. (2016).
+\newblock Species richness estimation with high diversity but spurious
+  singletons.
+\newblock arXiv preprint arXiv:1604.02598.
+
+\bibitem[Zou et~al.(2016)Zou, Valiant, Valiant, Karczewski, Chan, Samocha, Lek,
+  Sunyaev, Daly, and MacArthur]{zou2016}
+Zou, J., Valiant, G., Valiant, P., Karczewski, K., Chan, S.~O., Samocha, K.,
+  Lek, M., Sunyaev, S., Daly, M., and MacArthur, D.~G. (2016).
+\newblock {Quantifying unobserved protein-coding variants in human populations
+  provides a roadmap for large-scale sequencing projects}.
+\newblock Nat. Commun. 7: 13293.
+\newblock \doi{10.1038/ncomms13293}.
+
+\end{thebibliography}

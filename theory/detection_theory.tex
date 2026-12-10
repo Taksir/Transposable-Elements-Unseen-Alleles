@@ -1,0 +1,2038 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsthm}
+\usepackage{graphicx}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{remark}{Remark}
+
+\newcommand{\E}{\mathrm{E}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bin}{\mathrm{Bin}}
+\newcommand{\Pois}{\mathrm{Pois}}
+\newcommand{\GT}{\mathrm{GT}}
+\newcommand{\one}{\mathbf{1}}
+
+\title{Unseen-site estimation under imperfect detection:\\
+one-stage thinning, two-stage catalogues, and design rules\\
+for polymorphic mobile-element insertions}
+\author{Phase-2 theory note}
+\date{10 December 2026 (revised after the second review)}
+
+\begin{document}
+\sloppy
+\maketitle
+
+\begin{abstract}
+We state and prove the results that the unseen-allele analysis of
+polymorphic Alu, L1 and SVA insertions in the 1KG-ONT-Vienna call set
+\cite{schloissnig2025} needs when detection is imperfect. Three settings
+are treated. (i) One-stage detection, in which each carrier is detected
+independently. The observed incidence data are then again a Bernoulli
+product, so nonparametric extrapolation of \emph{detected} sites keeps
+its error-free properties. Only the target changes. (ii) A two-stage
+pipeline, in which a site enters the catalogue with probability $\pi(k)$
+given its genotyped count $k$ and is then genotyped in all samples.
+Per-sample discovery calls are not in the released files, so no form
+is assumed for $\pi$. The nested model with a per-carrier discovery rate
+$r$, $\pi(k)=1-(1-r)^k$, is a special case. Extrapolation of the
+observed genotype spectrum then under-predicts catalogue growth. Weights
+$1/\pi(k)$ give unbiased estimates of the latent spectrum, and a linear
+estimator of catalogue growth and of the yield of one more genome
+follows for any known $\pi$. The spectrum does not identify $\pi$.
+Genomes with their own assemblies identify $\pi$ and the genotyping rate
+without a model of discovery, but 40 such genomes are too few when
+$\pi(1)$ and $\pi(2)$ are both small. Plain subsample validation cannot
+reveal the two-stage bias. If per-sample calls become available, a
+Horvitz--Thompson weighting with per-genome, depth- and
+genotype-dependent rates applies. False-positive calls are added to the
+model. (iii) Design questions: a plug-in marginal-yield rule with a
+genome bootstrap, genome equivalents of depth, a conservative stopping
+bound, depth and population allocation per site class, and the
+measurement of detection rates. The catalogue is split by its panel
+label: panel-seeded sites are a one-stage problem, and the correction
+applies to the sites found by the cohort alone. Matching error between
+truth assemblies and the catalogue is modelled. On the data, the
+correction of the next-genome yield at the depth-only bound on $\pi(1)$
+is $+3.9\%$ (Alu), $+1.1\%$ (L1) and $+2.0\%$ (SVA), against naive
+bootstrap half-widths of $3.3\%$, $4.7\%$ and $5.9\%$
+(Section~\ref{sec:size}). Each result is checked against
+simulation with \texttt{scripts/sim/run\_checks.py} under two
+independent seed sets (Section~\ref{sec:sim}). Section~\ref{sec:prior}
+states what is in earlier work, what is elementary, and what we could
+not check.
+\end{abstract}
+
+%=====================================================================
+\section{Model and notation}\label{sec:model}
+
+\paragraph{Sites and carriers.}
+Fix a countable set of polymorphic sites $j$ with \emph{carrier
+frequencies} $\theta_j\in(0,1]$ and $\sum_j\theta_j<\infty$. Genome
+$i$ carries site $j$ ($Z_{ij}=1$) with probability $\theta_j$,
+independently over genomes. Under Hardy--Weinberg equilibrium with
+insertion-allele frequency $p_j$, $\theta_j=1-(1-p_j)^2=p_j(2-p_j)$.
+A carrier is heterozygous with probability $2(1-p_j)/(2-p_j)$. The
+frequencies are fixed (all expectations are conditional on them). Unless
+stated otherwise, the $Z_{ij}$ are independent over sites.
+
+\paragraph{Spectra and linear estimators.}
+For per-site counts $K_j$ over $n$ genomes, the \emph{incidence spectrum}
+is $\Phi_k=\#\{j:K_j=k\}$. A linear estimator is
+$\hat U=\sum_{k\ge1}h_k\Phi_k$. The Good--Toulmin (GT) estimator of the
+number of sites first seen in $m=tn$ further genomes has
+$h_k=-(-t)^k$. The smoothed GT (SGT) estimator of
+Orlitsky, Suresh and Wu \cite{osw2016} has $h_k=-(-t)^k\Pr(L\ge k)$
+with $L\sim\Bin(\kappa,2/(t+2))$,
+$\kappa=\lceil\tfrac12\log_3(nt^2/(t-1))\rceil$, for $t>1$. We use
+unsmoothed GT for $t\le1$.
+
+\paragraph{Poisson regime.}
+``Poisson regime'' means $n\to\infty$, $\theta\to0$ with $\lambda=n\theta$
+fixed per site. Binomial counts are replaced by Poisson counts. Results
+marked ``exact in the Poisson regime'' are identities in that limit and
+approximations at finite $n$, with errors reported in the simulations.
+
+\begin{lemma}[Binomial and Poisson identities]\label{lem:id}
+Let $t\ge0$ and $x\in[0,1]$.
+\begin{enumerate}
+\item If $K\sim\Bin(n,q)$, then
+$\E\big[-(-t)^K\one\{K\ge1\}\big]=(1-q)^n-(1-(1+t)q)^n$ and
+$\E\big[-(-t)^Kx^K\one\{K\ge1\}\big]=(1-q)^n-(1-q-tqx)^n$.
+\item If $K\sim\Pois(\mu)$, then
+$\E\big[(1-(-t)^K)x^K\big]=e^{-\mu}\big(e^{x\mu}-e^{-tx\mu}\big)$. In
+particular $\E[1-(-t)^K]=1-e^{-(1+t)\mu}$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) $\sum_{k\ge0}\binom nk(-tqx)^k(1-q)^{n-k}=(1-q-tqx)^n$. Remove
+the $k=0$ term $(1-q)^n$ and change sign. The first identity is the case
+$x=1$. (2)
+$\sum_k e^{-\mu}(x\mu)^k/k!=e^{-\mu}e^{x\mu}$ and
+$\sum_k e^{-\mu}(-tx\mu)^k/k!=e^{-\mu}e^{-tx\mu}$.
+\end{proof}
+
+\begin{lemma}[Binomial thinning]\label{lem:thin}
+If $K\sim\Bin(n,q)$ and, given $K$, $J\sim\Bin(K,r)$, then
+$J\sim\Bin(n,qr)$. Equivalently
+$\sum_{k}\Bin(n,q)(k)\,\Bin(k,r)(j)=\Bin(n,qr)(j)$.
+\end{lemma}
+\begin{proof}
+$J$ is a sum of $n$ independent Bernoulli$(q)\times$Bernoulli$(r)$
+variables.
+\end{proof}
+
+%=====================================================================
+\section{One-stage detection}\label{sec:one}
+
+In the one-stage model, genome $i$ reports site $j$ ($D_{ij}=1$) with
+probability $\phi$ if it carries it and never otherwise, independently
+over $(i,j)$. The observed count is $K_j=\sum_iD_{ij}$.
+
+\begin{proposition}[Invariance]\label{prop:inv}
+Assume the vectors $(Z_{i\cdot},D_{i\cdot})$ are i.i.d.\ over genomes
+and $\Pr(D_{ij}=1)=\psi_j$. Then $K_j\sim\Bin(n,\psi_j)$, and every
+linear estimator has
+$\E\hat U=\sum_j\sum_kh_k\Bin(n,\psi_j)(k)$, the value it has in an
+error-free model with frequencies $\psi_j$. If moreover the $D_{ij}$ are
+independent over sites, the joint law of $(K_j)_j$, and hence the law of
+any function of the spectrum (GT, SGT, jackknife, linear-programming
+fits), equals its law in the error-free model with frequencies $\psi_j$.
+In the one-stage model $\psi_j=\theta_j\phi$.
+\end{proposition}
+\begin{proof}
+For each $j$, the $D_{ij}$ are i.i.d.\ Bernoulli$(\psi_j)$ over $i$.
+With independence over sites, $(D_{ij})$ is a Bernoulli product array
+with success probabilities $\psi_j$, which is the error-free model with
+frequencies $\psi_j$.
+\end{proof}
+
+\noindent\emph{Consequence.} For the target ``sites \emph{detected} for
+the first time in $m$ further genomes sequenced the same way'', imperfect
+detection does not by itself bias any spectrum-based estimator: the bias
+and variance are those of the error-free problem with frequencies
+$\theta_j\phi$. A claim that one-stage detection error biases
+extrapolation of detected-site counts is false under these assumptions.
+Detection changes the \emph{target}, which is the subject of
+Proposition~\ref{prop:targets}.
+
+\begin{proposition}[Targets]\label{prop:targets}
+Let $U^{\rm true}(m)$ be the number of sites carried by none of the $n$
+genomes and by at least one of $m$ further genomes, and
+$U^{\rm obs}(m;\phi')$ the number of sites not detected in the $n$
+genomes and detected in at least one of $m$ further genomes sequenced
+with detection $\phi'$. Then
+\[
+\E U^{\rm true}(m)=\sum_j(1-\theta_j)^n[1-(1-\theta_j)^m],\]
+\[
+\E U^{\rm obs}(m;\phi')=\sum_j(1-\theta_j\phi)^n[1-(1-\theta_j\phi')^m],
+\]
+and, by Lemma~\ref{lem:id}, $\E\,\GT_t=\sum_j[(1-\theta_j\phi)^n-(1-(1+t)\theta_j\phi)^n]$,
+which equals $\E U^{\rm obs}(tn;\phi)$ in the Poisson regime.
+\end{proposition}
+\begin{proof}
+Independence over genomes. The GT expectation is Lemma~\ref{lem:id}(1)
+with $q=\theta_j\phi$. In the Poisson regime both expressions equal
+$e^{-n\theta\phi}(1-e^{-tn\theta\phi})$ per site.
+\end{proof}
+
+\begin{proposition}[Rescaling identities]\label{prop:resc}
+Assume homogeneous, known $\phi\in(0,1]$. Let $M(n)$ be the number of
+sites carried by at least one of the $n$ genomes but detected in none.
+\begin{enumerate}
+\item With $t_1=(1-\phi)/\phi$, $\E\,\GT_{t_1}(\Phi)=\E M(n)$ exactly,
+for every $n$ and every frequency set.
+\item With $t_2=(n+m)/(n\phi)-1$,
+$\E[\GT_{t_2}(\Phi)-\GT_{t_1}(\Phi)]=\sum_j[(1-\theta_j)^n-(1-(1+m/n)\theta_j)^n]$,
+which equals $\E U^{\rm true}(m)$ in the Poisson regime. The per-site
+relative error is $O(n\theta_j^2\,m/n)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) $\Pr(\text{carried},K=0)=\Pr(K=0)-\Pr(\text{not carried})=(1-\theta\phi)^n-(1-\theta)^n$.
+By Lemma~\ref{lem:id}(1) with $q=\theta\phi$,
+$\E[-(-t_1)^K\one\{K\ge1\}]=(1-\theta\phi)^n-(1-(1+t_1)\theta\phi)^n$
+and $(1+t_1)\theta\phi=\theta$.
+(2) $(1+t_2)\theta\phi=(1+m/n)\theta$. Subtract (1). In the Poisson
+regime $(1-(1+m/n)\theta)^n\to e^{-(n+m)\theta}$, the limit of
+$(1-\theta)^{n+m}$. The logarithms of the two differ by
+$-\tfrac12 n\theta^2(1+m/n)(m/n)+O(n\theta^3)$.
+\end{proof}
+
+\begin{remark}
+$t_1<1$ iff $\phi>1/2$, and $t_2<1$ iff $\phi>(n+m)/(2n)$. Outside
+these ranges unsmoothed GT has exploding variance and a smoothed version
+must be used. Smoothing adds its own bias.
+\end{remark}
+
+%=====================================================================
+\section{Heterogeneous detection}\label{sec:het}
+
+\begin{proposition}[Genotype-dependent detection]\label{prop:geno}
+Under HWE, let a heterozygous carrier be detected with probability $a$
+and a homozygous carrier with probability $b$, independently over
+genomes. Then the observed data are a Bernoulli product with
+\[
+\psi(\theta)=2p(1-p)a+p^2b=\theta\,\phi_{\rm eff}(\theta),\qquad
+\phi_{\rm eff}=a\frac{2(1-p)}{2-p}+b\frac{p}{2-p},
+\]
+so Proposition~\ref{prop:inv} applies with $\psi_j=\psi(\theta_j)$.
+$\phi_{\rm eff}$ moves monotonically from $a$ (at $p\to0$) to $b$ (at
+$p=1$).
+\end{proposition}
+\begin{proof}
+A genome carries one copy with probability $2p(1-p)$ and two with
+probability $p^2$. Detection given genotype is independent over genomes.
+$\phi_{\rm eff}$ is a convex combination of $a,b$ whose weight on $b$,
+$p/(2-p)$, increases in $p$.
+\end{proof}
+
+\begin{corollary}[Rate to use in corrections]\label{cor:het}
+In Proposition~\ref{prop:resc}, use the heterozygous rate $a$. Then
+$(1+t_1)\psi=\theta[1+p(b/a-1)/(2-p)]$, so the error in each site's term
+is $O(n\theta p\,|b/a-1|)$, which is small for the rare sites that make
+up $M(n)$ and $U^{\rm true}$. A carrier-averaged rate
+$\bar\phi=\sum_j\psi_j/\sum_j\theta_j$ (what a validation on known sites
+measures) is pulled towards $b$ by common sites and gives a first-order
+error in rare-site terms.
+\end{corollary}
+\begin{proof}
+Direct substitution of $\psi=\theta\phi_{\rm eff}$ into
+Proposition~\ref{prop:resc}.
+\end{proof}
+
+\begin{proposition}[Per-genome detection rates]\label{prop:depth}
+(a) Fixed rates. If genome $i$ detects carried sites with probability
+$\phi_i$ (fixed, e.g.\ a function of its depth), then $K_j$ is
+Poisson-binomial with generating function
+$\prod_i(1+\theta_j\phi_i(s-1))$ and
+\[
+\log\frac{\prod_i(1+\theta\phi_i(s-1))}{(1+\theta\bar\phi(s-1))^n}
+=-\tfrac12\theta^2(s-1)^2\sum_i(\phi_i-\bar\phi)^2+O(n\theta^3).
+\]
+Per-site count probabilities therefore equal those of
+$\Bin(n,\theta\bar\phi)$ up to terms of order
+$n\theta^2\Var_i(\phi_i)$, which are small for rare sites.
+(b) Random rates. If $\phi_i$ are i.i.d.\ over genomes and independent
+of genotypes, then for each site $K_j\sim\Bin(n,\theta_j\E\phi)$
+exactly, but counts at different sites are positively correlated:
+$\Cov(D_{ij},D_{il})=\theta_j\theta_l\Var(\phi)$. Expectations of linear
+estimators are those of the homogeneous model. Their variances are not.
+For the number of observed sites $S=\#\{j:K_j\ge1\}$, with
+$p_j=(1-\theta_j\E\phi)^n$,
+\[
+\Var S=\sum_jp_j(1-p_j)+\sum_{j\ne l}\Big[\big(1-(\theta_j+\theta_l)\E\phi+\theta_j\theta_l\E\phi^2\big)^n-p_jp_l\Big],
+\]
+and the second sum is nonnegative. A bootstrap must resample genomes,
+not sites.
+\end{proposition}
+\begin{proof}
+(a) Expand $\log(1+x)=x-x^2/2+O(x^3)$ with $x=\theta\phi_i(s-1)$. The
+first-order terms agree. (b) Given $\phi_i$, $D_{ij}\sim$
+Bernoulli$(\theta_j\phi_i)$. Integrating out $\phi_i$ gives
+Bernoulli$(\theta_j\E\phi)$, independently over $i$. For $j\ne l$,
+$\E[D_{ij}D_{il}]=\theta_j\theta_l\E\phi^2$. For $\Var S$, write
+$S=\sum_j(1-\one\{K_j=0\})$. Genomes are independent, so
+$\Pr(K_j=0,K_l=0)=\big(\E[(1-\theta_j\phi)(1-\theta_l\phi)]\big)^n$,
+which is at least $p_jp_l$ because $\E\phi^2\ge(\E\phi)^2$.
+\end{proof}
+
+\begin{proposition}[Follow-up at another depth]\label{prop:follow}
+With rates $(a,b)$ in the $n$ genomes and $(a',b')$ in $m$ further
+genomes, $\E U^{\rm obs}=\sum_j(1-\psi_j)^n[1-(1-\psi'_j)^m]$. In the
+Poisson regime for rare sites ($\psi\approx\theta a$,
+$\psi'\approx\theta a'$) this equals the same-depth target with
+$m'=ma'/a$, so $\GT_{t'}$ with $t'=ma'/(na)$ applies.
+\end{proposition}
+\begin{proof}
+Independence over genomes, and $e^{-m\theta a'}=e^{-(ma'/a)\theta a}$.
+\end{proof}
+
+%=====================================================================
+\section{Two-stage catalogues}\label{sec:two}
+
+\paragraph{What the released data contain.} The 1KG-ONT-Vienna graph
+was built from merged multi-sample call sets (Sniffles, Delly and
+SVarp). SVarp keeps only sites seen in two or more samples, and the
+Delly columns are re-genotypes. So per-sample discovery calls $D_{ij}$
+are not in the released files, and a model with a per-carrier discovery
+rate $r$ cannot be fitted directly. This section therefore states the
+results for a general ascertainment function $\pi(k)$. The nested model
+with rate $r$ is a special case. Results that need $D_{ij}$ are kept in
+Section~\ref{sec:ht} for the case where per-sample calls become
+available.
+
+\begin{definition}[General ascertainment]\label{def:asc}
+For a carrier $(i,j)$, let $G_{ij}=1$ if the site is genotyped as
+present in genome $i$ (stage 2, probability $g$). Site $j$ is in the
+catalogue if $C_j=1$. Only catalogued sites are genotyped. The latent
+count $K_j=\sum_iG_{ij}\sim\Bin(n,\theta_jg)$ is defined for every site,
+and $\Phi^{\rm lat}_k=\#\{j:K_j=k\}$ is the latent spectrum. The observed
+spectrum is $\Phi^{\rm obs}_k=\#\{j:C_j=1,K_j=k\}$, $k\ge0$.
+Assume:
+(A1) $\Pr(C_j=1\mid K_j=k,\theta_j)=\pi(k)$, the same function for all
+sites, with ascertainment independent over sites given the counts.
+(A2) a pipeline run on a larger cohort of the same kind has the same
+function $\pi$.
+No form is assumed for $\pi$. It need not be increasing, and it need not
+have the product form below. The SVarp rule gives $\pi(1)=0$ for that
+route. $\pi(0)>0$ only through sources outside the cohort.
+\end{definition}
+
+\begin{definition}[Nested two-stage model]
+In addition to $G_{ij}$, let $D_{ij}=1$ if a per-sample discovery step
+calls site $j$ in genome $i$ (stage 1, probability $d$). \emph{Nested}
+means $D_{ij}\le G_{ij}$, so $r:=\Pr(D=1\mid G=1,Z=1)=d/g$. Site $j$ is
+in the catalogue if $D_{ij}=1$ for some cohort genome, or if an external
+source independent of the cohort contains it. The external source misses
+the site with probability $\delta_j$ (for a panel of $P$ fully resolved
+genomes, $\delta_j=(1-\theta_j)^P$). Then
+$\Pr(C_j=1\mid K_j=k,\theta_j)=1-\delta_j(1-r)^k$. This satisfies (A1)
+with $\pi(k)=1-\delta(1-r)^k$ when $\delta_j=\delta$ is the same for all
+sites, and with $\pi(k)=1-(1-r)^k$ when there is no external source.
+\end{definition}
+
+\begin{proposition}[Law of the observed count]\label{prop:law}
+Under (A1), $\Pr(K_j=k,\,C_j=1)=\Bin(n,\theta_jg)(k)\,\pi(k)$, and
+$\E\Phi^{\rm obs}_k=\pi(k)\E\Phi^{\rm lat}_k$. In the nested model,
+\[
+\Pr(K_j=k,\,C_j=1)=\Bin(n,\theta_jg)(k)\,\big[1-\delta_j(1-r)^k\big].
+\]
+If instead $D$ and $G$ are independent given $Z=1$,
+$\Pr(K_j=k,C_j=1)=\Bin(n,\theta g)(k)-\binom nk(\theta g(1-d))^k(1-\theta(d+g-dg))^{n-k}$,
+so catalogued sites with $K_j=0$ occur even when $\delta_j=1$.
+\end{proposition}
+\begin{proof}
+$K_j\sim\Bin(n,\theta_jg)$, and (A1) gives the first statement. Given
+$K_j=k$, under nesting exactly the
+$k$ genotyped carriers can be discovered, each independently with
+probability $r$. The cohort discovers nothing with probability
+$(1-r)^k$, and the external source independently misses with
+probability $\delta_j$. For the independent model, each genome is in one
+of the states $\{G=1,D=0\}$ (probability $\theta g(1-d)$) or
+$\{G=0,D=0\}$ (probability $1-\theta(d+g-dg)$) when the cohort discovers
+nothing.
+\end{proof}
+
+\begin{proposition}[Catalogue size, growth, rescue]\label{prop:cat}
+Under (A1) and (A2), the expected catalogue size for a cohort of $n$
+genomes is $S_\pi(n)=\sum_j\sum_{k\ge0}\Bin(n,\theta_jg)(k)\pi(k)$, and
+the expected catalogue growth from $m=tn$ further genomes is
+$T_\pi(t)=S_\pi(n(1+t))-S_\pi(n)$. In the nested model:
+(a) $\E\#\{C_j=1\}=\sum_j[1-\delta_j(1-\theta_jd)^n]$.
+(b) If $m$ further genomes with discovery rate $d'$ are added, the
+expected number of new catalogue sites is
+$\sum_j\delta_j(1-\theta_jd)^n[1-(1-\theta_jd')^m]$. Catalogue growth is
+a one-stage problem in the discovery indicators, with detection $d$.
+(c) Of these, the expected number carried by at least one of the
+original $n$ genomes (``rescued'' when the cohort is re-genotyped) is
+$\sum_j\delta_j[(1-\theta_jd)^n-(1-\theta_j)^n][1-(1-\theta_jd')^m]$.
+The per-site fraction is $1-((1-\theta)/(1-\theta d))^n\approx1-e^{-n\theta(1-d)}$.
+(d) The expected number of new sites whose final genotyped count over
+all $n+m$ genomes is $k$ equals
+$\sum_j\delta_j(1-\theta_jd)^n\,(a_j*b_j)(k)$, where $*$ is
+convolution, $a_j=\Bin(n,u_j)$ with $u_j=\theta_j(g-d)/(1-\theta_jd)$,
+and $b_j(k)=\Bin(m,\theta_jg)(k)[1-(1-r)^k]$.
+\end{proposition}
+\begin{proof}
+Per genome, $\Pr(Z=1,D=1)=\theta d$, independently. (c) Given no
+discovery in genome $i$, it is a carrier with probability
+$\theta(1-d)/(1-\theta d)$. (d) Given $D_{i}=0$, genome $i$ has $G=1$
+with probability $\theta(g-d)/(1-\theta d)$. The $m$ new genomes
+contribute $\Pr(K'=k,\text{some }D=1)$ from Proposition~\ref{prop:law}.
+\end{proof}
+
+\begin{proposition}[Corrected spectrum, growth and yield for any $\pi$]\label{prop:corr}
+Assume (A1) and (A2) and that $\pi$ is known. Let
+$\mathcal K=\{k\ge1:\pi(k)>0\}$ and, for $l\ge1$,
+\[
+a_l(t)=\sum_{k=0}^{l}\pi(k)\binom lk(1+t)^k(-t)^{l-k}-\pi(l).
+\]
+\begin{enumerate}
+\item For $k\in\mathcal K$, $\Phi^{\rm obs}_k/\pi(k)$ is unbiased for
+$\E\Phi^{\rm lat}_k$.
+\item If $a_l(t)=0$ for every $l\ge1$ with $l\notin\mathcal K$, then
+\[
+\hat G_t=\sum_{l\in\mathcal K}\frac{a_l(t)}{\pi(l)}\,\Phi^{\rm obs}_l
+\]
+has $\E\hat G_t=T_\pi(t)$ in the Poisson regime. If $a_l(t)\ne0$ for
+some $l\notin\mathcal K$, then $T_\pi(t)$ depends on $\E\Phi^{\rm lat}_l$,
+which the observed spectrum does not inform, and growth is not
+identified without a model of the latent spectrum.
+\item Naive GT applied to the observed spectrum has, in the Poisson
+regime,
+\[
+\E\GT_t(\Phi^{\rm obs})-T_\pi(t)=\sum_{l\ge1}\E\Phi^{\rm lat}_l\big[-(-t)^l\pi(l)-a_l(t)\big].
+\]
+\item The yield of one more genome, $T_\pi(1/n)$, is
+$\partial_tT_\pi(0)/n$ to first order, and
+\[
+\hat Y_\pi=\frac1n\sum_{l\in\mathcal K}l\,\big[\pi(l)-\pi(l-1)\big]\frac{\Phi^{\rm obs}_l}{\pi(l)}
+\]
+has $\E\hat Y_\pi=\partial_tT_\pi(0)/n$ under the condition of part (2)
+at first order in $t$. If $\pi\equiv1$ on $k\ge1$ and $\pi(0)=0$,
+$\hat Y_\pi=\Phi_1/n$.
+\item Special cases. If $\pi(k)=1$ for $k\ge1$ and $\pi(0)=0$,
+$a_l=-(-t)^l$ and $\hat G_t$ is GT. If $\pi(0)=\pi(1)=0$, as for the
+SVarp rule alone, $a_1(t)=0$, so $\hat G_t$ does not need
+$\E\Phi^{\rm lat}_1$. In the nested model with $\delta=1$,
+$a_l(t)=(1-r)^l-(1-(1+t)r)^l$, and $\hat G_t$ equals $\GT_t$ applied to
+\[
+\hat\Phi^{(d)}_j=\sum_{k\ge j}\Phi^{\rm obs}_k\,\frac{\Bin(k,r)(j)}{1-(1-r)^k},\qquad j\ge1,
+\]
+which is unbiased for the expected discovery spectrum
+$\E\Phi^{(d)}_j$ (sites with exactly $j$ cohort discoveries).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) Proposition~\ref{prop:law}. (2) In the Poisson regime with
+$\lambda=n\theta g$, for every $k\ge0$,
+\[
+\Pois((1+t)\lambda)(k)=\sum_{l\ge k}\binom lk(1+t)^k(-t)^{l-k}\Pois(\lambda)(l),
+\]
+because the right side is
+$e^{-\lambda}((1+t)\lambda)^k/k!\sum_{l\ge k}(-t\lambda)^{l-k}/(l-k)!$.
+So
+$T_\pi(t)=\sum_j\sum_{k\ge0}\pi(k)[\Pois((1+t)\lambda_j)(k)-\Pois(\lambda_j)(k)]=\sum_j\sum_{l\ge1}a_l(t)\Pois(\lambda_j)(l)$,
+and $a_0=0$. The exchange of sums is valid because
+$\sum_{l\ge1}(1+2t)^l\Pois(\lambda)(l)=e^{2t\lambda}-e^{-\lambda}\le(2t+1)\lambda e^{2t\lambda}$,
+$\lambda_j\le ng$ and $\sum_j\lambda_j<\infty$. Then
+$\E\Phi^{\rm lat}_l=\sum_j\Pois(\lambda_j)(l)$ and part (1). (3)
+$\E\GT_t(\Phi^{\rm obs})=\sum_{l\ge1}-(-t)^l\pi(l)\E\Phi^{\rm lat}_l$.
+(4) In $a_l(t)$, only the terms $k=l$ and $k=l-1$ have a nonzero
+derivative at $t=0$, and these are $l\pi(l)$ and $-l\pi(l-1)$.
+(5) For the nested model,
+$\sum_{k=0}^l\binom lk x^k(-t)^{l-k}=(x-t)^l$ with $x=1+t$ and
+$x=(1-r)(1+t)$ gives $a_l=[1-(-t)^l]-[(1-(1+t)r)^l-(-t)^l]-1+(1-r)^l$.
+For $\hat\Phi^{(d)}$, given $K=k$ and $C=1$ the number of discoveries is
+$\Bin(k,r)$ conditioned to be positive, and
+$\sum_{j\ge1}-(-t)^j\Bin(k,r)(j)=(1-r)^k-(1-(1+t)r)^k$ by
+Lemma~\ref{lem:id}(1). Unbiasedness of $\hat\Phi^{(d)}$ follows from
+Proposition~\ref{prop:law} and Lemma~\ref{lem:thin}.
+\end{proof}
+
+\noindent\emph{Remarks on Proposition~\ref{prop:corr}.} (i) The
+weights $a_l(t)/\pi(l)$ are bounded for $t<1$. If $\pi(k)=1$ for
+$k\ge k_1$, $a_l(1)$ grows like $l^{k_1-1}$, and for $t>1$ the weights
+grow geometrically, as for unsmoothed GT. Use $t<1$ or smooth the
+weights. Smoothing for general $\pi$ is not worked out here.
+(ii) The observed spectrum fixes only $\pi(k)\E\Phi^{\rm lat}_k$, so it
+cannot identify $\pi$. Proposition~\ref{prop:nonid} gives an explicit
+pair of models in the nested case. $\pi$ must be measured outside the
+spectrum (Proposition~\ref{prop:ident}). (iii) The variance of
+$\hat G_t$ given the latent counts is
+$\sum_lh_l^2\pi(l)(1-\pi(l))\Phi^{\rm lat}_l$ with $h_l=a_l/\pi(l)$,
+estimated without bias by $\sum_lh_l^2(1-\pi(l))\Phi^{\rm obs}_l$. The
+latent part needs a bootstrap over genomes, and the error in an
+estimated $\pi$ adds a third term. In check R12 the third term was the
+largest when $\pi(1)$ was small. (iv) The form of part (5), each site
+divided by its ascertainment probability given its count, is that of the
+ascertainment corrections for SNP frequency spectra
+\cite{nielsen2004,clark2005}, where a SNP found in a discovery panel of
+fixed size is weighted by the inverse of its ascertainment probability
+given its frequency. We could not obtain the full texts of these papers
+(Section~\ref{sec:prior}), so the exact form of their weights is not
+checked here. Two things differ in
+the present setting. The ascertainment probability depends on the count
+in the same cohort that is genotyped, not on a separate panel. The
+target is the growth of the catalogue, not the frequency spectrum of the
+seen sites.
+
+\begin{proposition}[What identifies $\pi$ and $g$]\label{prop:ident}
+Let $\mathcal T$ be a set of cohort genomes with phased assemblies that
+were not used to build the catalogue. For $i\in\mathcal T$, let $S_i$ be
+the heterozygous insertions in the assembly of $i$ that pass the same
+family and size filters. For $j\in S_i$ let $K_{-i,j}$ be the latent
+count in the other $n-1$ genomes and $G_{ij}$ the genotype call of
+genome $i$. Each pair $(i,j)$ is in one of three classes: catalogued and
+genotyped, catalogued and not genotyped, or not catalogued. $K_{-i,j}$
+is observed in the first two classes. Assume (A1), (I1) the assembly
+lists exactly the true heterozygous insertions of $i$, and (I2) given
+that $i$ carries $j$, $G_{ij}$ is Bernoulli$(g)$ and independent of the
+calls of the other genomes. Let $N=\sum_i|S_i|$, let $N_1[k]$ and
+$N_0[k]$ be the numbers of pairs in the first and second class with
+$K_{-i}=k$, and let $v(k)=\E\#\{(i,j):K_{-i,j}=k\}/N$. Then:
+\begin{enumerate}
+\item $\E N_1[k]=Ngv(k)\pi(k+1)$, $\E N_0[k]=N(1-g)v(k)\pi(k)$, and
+$\sum_kv(k)=1$.
+\item If $\pi(k)=1$ for $k\ge k_1$, then
+$g=\sum_{k\ge k_1}\E N_1[k]/\sum_{k\ge k_1}\E(N_1[k]+N_0[k])$.
+\item For $k\ge1$,
+$\pi(k)/\pi(k+1)=g\,\E N_0[k]/\big((1-g)\E N_1[k]\big)$. The unknown $v$
+cancels, so no model of per-sample discovery and no model of the
+frequency distribution is needed. Starting from $\pi(k_1)=1$, this gives
+$\pi(k_1-1),\dots,\pi(1)$.
+\item Alternatively, $\pi(1)=\E N_1[0]/(gNv(0))$ with
+$v(0)=1-\sum_{k\ge1}\E N_1[k]/(gN\pi(k+1))$. If $\pi(k)=1$ for $k\ge2$,
+$\pi(1)=\E N_1[0]/\big(gN-\sum_{k\ge1}\E N_1[k]\big)$.
+\item If $v(k)$ is known, $\pi(k+1)=\E N_1[k]/(gNv(k))$. Sites in the
+catalogue because of the assembly panel have $K_{-i}$ observed whatever
+the cohort discovered, so they give the distribution of $K_{-i}$ given
+the allele count $a$ in the assemblies of $\mathcal T$ without
+selection on cohort discovery. This gives $v(k\mid a)$ if (I3) panel
+sites and truth-genome sites with the same $a$ have the same
+distribution of $K_{-i}$. (I3) fails in general: panel seeding favours
+sites with larger $\theta$, with
+$\Pr(\theta\mid a,\text{seeded})\propto\Pr(\theta\mid a)[1-(1-\theta)^P]$.
+For small $\theta$ this tilt is about $\theta$, so $v(0\mid a)$ is
+under-estimated and $\pi(1)$ over-estimated unless the panel sites are
+re-weighted. The panel split of Proposition~\ref{prop:split} does not
+need $v$ from panel sites, so it does not meet this tilt.
+\item Entry from genomes outside the cohort breaks (A1), because it
+depends on $\theta$ and not only on $k$. If sites have density
+$\lambda^{-1-\sigma}$ in the Poisson regime, $\E[\theta\mid K=k]\approx(k-\sigma)/(ng)$,
+so $E$ outside genomes raise the apparent $\pi(k)$ by at most about
+$E(k-\sigma)(1-\pi(k))/(ng)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) Given $j\in S_i$ and $K_{-i,j}=k$, the cohort count is $k+1$ if
+$G_{ij}=1$ and $k$ if $G_{ij}=0$. By (A1) the site is then catalogued
+with probability $\pi(k+1)$ or $\pi(k)$, and by (I2) $G_{ij}=1$ with
+probability $g$. Sum over pairs. (2) In these bins both $\pi(k)$ and
+$\pi(k+1)$ are 1. (3) Divide the two expectations in part (1).
+(4) $v(k)=\E N_1[k]/(gN\pi(k+1))$ for $k\ge1$ and $\sum_kv(k)=1$.
+(5) Part (1) with $v$ known. Panel entry is independent of the cohort
+calls, and a panel of $P$ genomes contains a site with probability
+$1-(1-\theta)^P$. (6) The posterior of $\lambda=n\theta g$ given $K=k$ is
+Gamma$(k-\sigma,1)$ with mean $k-\sigma$. $E$ outside genomes carry the
+site with expected number about $E\theta$, and each can add entry only
+if the site is not already catalogued.
+\end{proof}
+
+\noindent For the 1KG-ONT-Vienna data, 40 of the 908 phased genomes (42
+of the 967 genotyped genomes) are HPRC release-2 assembly samples
+(\texttt{results/phase1/vienna\_sample\_depth.tsv}). None of the 40 and
+41 of the 42 are outside the assembly panel that seeded the catalogue
+(\texttt{results/phase4e/panel\_sample\_overlap\_summary.tsv}: of the 44
+named panel assemblies, one, HG01258, is among the 967 and none is among
+the 908). So the 40 can serve as $\mathcal T$. In check R12 with 40
+truth genomes, $\pi$ with $\pi(1)=0$ and $\pi(k)=1$ for $k\ge2$ was
+recovered exactly ($\hat\pi(1)=0$), and growth with $\hat\pi$ was
+within $0.4\%$ of the target. For $\pi(1)=0.05$, $\pi(2)=0.6$,
+$\pi(3)=0.9$, the estimates were too noisy to use: at $g=0.99$ the
+standard deviation of $\hat\pi(2)$ over replicates was 0.75 to 0.85,
+and growth with $\hat\pi$ was biased by $-9.5\%$ to $-14.5\%$ with a
+standard deviation 25 to 28 times that with the true $\pi$. At $g=0.9$
+the standard deviation of $\hat\pi(2)$ fell to about 0.2 and the bias to
+$-2.8\%$ to $-7.0\%$. The estimate of $\pi(1)$ by the complement in
+part (4) had heavy tails in both settings. With $g$ near 1 there are few
+catalogued-but-not-genotyped pairs, so part (3) carries little
+information. More truth genomes are needed when $\pi(1)$ and $\pi(2)$
+are both well below 1. When $\pi(1)$ is near 1 and $\pi(2)\approx1$, as
+the depth data suggest, the estimating equation of
+Proposition~\ref{prop:match} uses all truth pairs with one assembly
+carrier and a measured depth curve. Check R13 gives its bias, standard
+deviation and bootstrap coverage.
+
+\begin{remark}[External sources in the 1KG-ONT-Vienna cohort]\label{rem:ext}
+Among the autosomal catalogued sites, 538 (370 Alu, 102 L1, 66 SVA)
+have no genotyped carrier among the 908 phased genomes
+(\texttt{results/phase1/sfs\_allele\_count.tsv}, $ac=0$). All 538 have
+allele count at least 1 in the 967 genotyped genomes (minimum 1, maximum
+3, mean 1.05, \texttt{results/phase1/mei\_sites.tsv.gz}), so their
+carriers are among the 59 related genomes that are genotyped but not in
+the 908. With the 908 as the cohort these sites have $K=0$, so
+$\pi(0)>0$. They show at least three sources outside the 908: the
+assembly panel, the 59 related genomes, and the 60 genomes in the
+1{,}027-sample discovery call set that were not genotyped. Taking the
+967 genotyped genomes as the cohort gives these 538 sites $K\ge1$ and
+leaves the panel and the 60 genomes outside. Per-sample discovery calls
+would allow the external label and the per-sample methods of
+Section~\ref{sec:ht}, but they are not in the released files. With the
+released files, Proposition~\ref{prop:corr} with $\pi$ from
+Proposition~\ref{prop:ident} is the route. Of the 538 sites, 530 (365
+Alu, 101 L1, 64 SVA) are ONT-only and 8 are panel-seeded. Proposition~\ref{prop:split}(4)
+bounds their effect.
+\end{remark}
+
+\begin{proposition}[Split by panel label]\label{prop:split}
+Let the catalogue be the union of $\mathcal C_P$, the sites seeded by an
+assembly panel of $P$ genomes, and $\mathcal C_O$, the sites that the
+panel does not contain and that entered through cohort discovery
+(ONT-only). Hold the panel fixed. Assume panel membership of a site is
+independent of the cohort calls given $\theta_j$, and (A1) for
+$\mathcal C_O$ with an ascertainment function $\pi_O$.
+\begin{enumerate}
+\item Panel-seeded sites are in the catalogue whatever the cohort
+discovers. Their genotype spectrum is a one-stage thinning with rate
+$g$ (Proposition~\ref{prop:inv}), and plain GT on it estimates the
+number of panel sites first genotyped in $m$ further genomes. These
+sites add nothing to catalogue growth.
+\item Catalogue growth from further genomes comes only from sites not in
+the panel. Proposition~\ref{prop:corr} applies to them with $\pi_O$ and
+the ONT-only spectrum $\Phi^O$. The panel changes the frequency
+distribution of these sites by the factor $(1-\theta)^P$, but
+Proposition~\ref{prop:corr} holds for any set of $\theta_j$, so this
+tilt does not bias the estimator.
+\item $\pi_O$ is identified by Proposition~\ref{prop:ident} applied to
+truth pairs whose site matches no panel site. The ratio identities of
+part (3) and the estimating equation of Proposition~\ref{prop:match}
+need no $v$ from panel sites, so assumption (I3) and the tilt of
+Proposition~\ref{prop:ident}(5) do not enter. The panel part of
+$\pi(0)>0$ is removed, because panel sites are not in $\mathcal C_O$.
+\item What remains of $\pi_O(0)>0$ comes from the $E$ genomes outside
+the cohort that took part in discovery: the 59 related genomes and the
+60 genomes of the discovery call set that were not genotyped ($E=119$).
+Let $Z_0$ be the number of ONT-only sites with $K=0$. In the Poisson
+regime with site density $\propto\lambda^{-1-\sigma}$ and outside
+discovery rate at most $r_o$, the estimator $\hat Y_\pi$ with
+$\pi_O(0)=0$ over-states the next-genome yield by a relative amount of
+at most $Er_o(1-\sigma)/(ng)$. If each of the $Z_0$ sites has one
+outside carrier, the expected over-statement is about
+$(1-\sigma)Z_0\,n/((n+E)\Phi^O_1)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) Entry does not depend on the cohort calls, so $\pi\equiv1$ on these
+sites given the panel. A further genome cannot add a site that is
+already in the catalogue. (2) Proposition~\ref{prop:corr} sums over
+sites and uses only $\Bin(n,\theta_jg)$ and $\pi_O$. Restricting to the
+sites not in the panel changes the set of $\theta_j$ only. (3) The truth
+pairs of $\mathcal C_O$ and the pairs whose site is not catalogued at
+all are the pairs whose site is not in the panel. Within them,
+Proposition~\ref{prop:ident}(1) to (3) hold with $\pi_O$. (4) A site
+that the new genome carries and that no cohort genome carries has
+posterior $\lambda\sim$ Gamma$(1-\sigma,1)$, so
+$\E\theta=(1-\sigma)/(ng)$. The $E$ outside genomes have catalogued it
+with probability at most $Er_o\theta$. The terms $l\ge2$ of
+$\hat Y_\pi$ carry the factor $1-\pi(l-1)$ and are smaller. For the
+second form, a site with one carrier among $n+E$ genomes has
+$\E\theta\approx(1-\sigma)/((n+E)g)$, and the new genome carries it with
+that probability. Divide by the yield, which is about $\Phi^O_1/n$
+when $\pi(1)$ is near 1.
+\end{proof}
+
+\noindent For the 1KG-ONT-Vienna data, $n=908$, $g=0.99$ and
+$\sigma=0.5$ give the bound $0.066\,r_o$ in part (4). The data-based
+form gives $2.1\%$ (Alu, $Z_0=365$, $\Phi^O_1=7{,}811$), $1.3\%$ (L1,
+$101$, $2{,}179$, $\sigma=0.68$) and $2.0\%$ (SVA, $64$, $1{,}303$,
+$\sigma=0.53$). This is of the same size as the $\pi(1)$ correction at the
+depth-only bound (Section~\ref{sec:size}) and has the opposite sign.
+Taking the 967 genotyped genomes as the cohort moves the 59 related
+genomes inside and leaves the 60. No catalogued site has allele count 0
+in the 967 (Remark~\ref{rem:ext}), so the 60 genomes contributed no site
+that a genotyped genome does not also carry. Outside entry also raises
+the apparent $\pi_O(1)$ by at most $E(1-\sigma)(1-\pi(1))/(ng)$
+(Proposition~\ref{prop:ident}(6)), which is $0.007$ at $\pi(1)=0.9$. A
+$\hat\pi_O$ from truth pairs measures this apparent $\pi_O$, which is the
+one the estimator needs.
+
+\begin{proposition}[Matching and family-label error]\label{prop:match}
+Fix a family and a class of truth pairs (for example the pairs with
+assembly allele count $a=1$ among the truth genomes). Assume that a pair
+whose site is catalogued is declared matched with probability $1-m$,
+independently over pairs, and that a pair whose site is not catalogued
+is never declared matched. The error $m$ covers position and length
+mismatches and family-label disagreements. Let $u$ be the share of pairs
+whose site is not catalogued and $\hat s$ the unmatched share among the
+$N_s$ pairs of the class.
+\begin{enumerate}
+\item $\E\hat s=m+(1-m)u$, so $\hat u=(\hat s-\hat m)/(1-\hat m)$.
+\item Let $\hat m$ be the unmatched share among $N_m$ certain pairs,
+whose sites are catalogued with probability near 1: pairs with a large
+assembly allele count $a$, or pairs at panel-seeded sites with large
+$K$. If these pairs have the same $m$, $\hat m$ is unbiased. With
+binomial counts and disjoint pair sets, the delta method gives
+\[
+\Var\hat u\approx\frac{s(1-s)}{N_s(1-m)^2}+\frac{(1-s)^2}{(1-m)^4}\,\frac{m(1-m)}{N_m}.
+\]
+Pairs of one genome are correlated, so a bootstrap over truth genomes
+should be used in place of the binomial terms.
+\item For a truth pair $p$ in genome $i$ with $j_p$ other genotyped
+carriers, let per-genome discovery rates be $r_i=r_\infty f(x_i)$ with a
+measured depth curve $f$ and mean $\bar f$ over the other genomes. The
+site is catalogued with probability
+\[
+c(j;r_\infty,g)=g\big[1-(1-r_\infty f(x_i))(1-r_\infty\bar f)^{j}\big]+(1-g)\big[1-(1-r_\infty\bar f)^{j}\big],
+\]
+and $\E\sum_{p\ \rm matched}1/c(j_p)=(1-m)N_s$. The estimating
+equation $\sum_{p\ \rm matched}1/c(j_p;\hat r_\infty,\hat g)=(1-\hat m)N_s$
+gives $\hat r_\infty$ and $\hat\pi(1)=\hat r_\infty\bar f_{\rm all}$, with
+$\bar f_{\rm all}$ the mean of $f$ over the cohort.
+\item By the delta method,
+$\Var\hat\pi(1)\approx\bar f_{\rm all}^2\big[\Var\sum_{\rm matched}1/c+N_s^2\Var\hat m\big]\big/\big(\partial_{r}\sum_{\rm matched}1/c\big)^2$.
+If all pairs of the class have $j=0$, then
+$\hat\pi(1)=(1-\hat s)/((1-\hat m)\hat g)$ for a common rate, and an
+error $\delta$ in $\hat m$ changes $\hat\pi(1)$ by the relative amount
+$\delta/(1-m)$. Setting $\hat m=0$ when $m=0.03$ under-states $\pi(1)$
+by about $3\%$. If the class also has pairs with $j\ge1$, whose sites
+are catalogued with probability near 1, and $m$ in the class differs
+from $\hat m$ by $\delta=m-\hat m$, then $\hat\pi(1)$ changes by about
+$-\delta N_s/((1-m)N_0)$ relative, where $N_0$ is the number of pairs
+with $j=0$. For Alu with 40 truth genomes, $N_s\approx2{,}000$ and
+$N_0\approx350$, so the factor is about 6. Either restrict the
+equation to pairs with small $j$, or estimate $m$ for the class from
+its own pairs with large $j$.
+\item In the nested model the yield correction is
+$\sum_{l\ge2}l(1-\pi(l-1)/\pi(l))\Phi_l/\Phi_1$, whose leading term is
+$2(1-\pi(1)/\pi(2))\Phi_2/\Phi_1$, and $1-\pi(1)/\pi(2)=(1-\pi(1))/(2-\pi(1))$.
+The leading term changes by $-2(\Phi_2/\Phi_1)/(2-\pi(1))^2$ per
+unit of $\pi(1)$. An error $\delta$ in $\hat m$ acts through $\hat\pi(1)$,
+which by (4) moves by about $-\pi(1)\delta N_s/((1-m)N_0)$. Chained, the
+relative yield moves by about
+$2(\Phi_2/\Phi_1)\pi(1)\delta N_s/\{(1-m)N_0(2-\pi(1))^2\}$: $1.6\delta$
+at $\pi(1)=0.8$ and $2.2\delta$ at $\pi(1)=0.9$ for the Alu ONT-only
+spectrum ($\Phi_2/\Phi_1=0.25$, factor 5.9). Evaluating at $\pi(1)=1$
+without the factor of (4) would give only $0.5\delta$, which understates
+the effect; the simulation with $\delta=0.03$ gives $+7.9\%$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) An unmatched pair is either not catalogued, or catalogued and not
+matched. (2) $\partial\hat u/\partial s=1/(1-m)$ and
+$\partial\hat u/\partial m=(s-1)/(1-m)^2$. (3) Given $j$, the truth
+genome is genotyped with probability $g$ and then discovers with
+probability $r_\infty f(x_i)$. Each of the $j$ other genotyped carriers
+discovers with mean probability $r_\infty\bar f$, independently. So
+$c(j)$ is the probability that the site is catalogued given $j$, and
+$\E[\one\{\text{matched}\}/c(j)\mid j]=(1-m)$. The sum over $p$ is a
+Horvitz--Thompson sum over the class. (4) The root $\hat r$ of
+$H(r)=(1-\hat m)N_s$ has $\delta\hat r\approx(\delta H-N_s\delta\hat m)/H'$.
+For $j=0$, $c=gr_i$ and the matched share is $(1-m)g\pi(1)$. With
+$c\approx1$ for $j\ge1$, the equation reads
+$\sum_{j=0,\ \rm matched}1/c\approx(1-\hat m)N_s-(1-m)(N_s-N_0)=(1-m)N_0+\delta N_s$,
+while the left side has expectation about $(1-m)N_0\pi(1)/\hat\pi(1)$.
+(5) Proposition~\ref{prop:corr}(4) with $\pi(l)=1-(1-r)^l$. At $r=1$ only
+$l=1$ has weight, and
+$\partial_r[2(1-\pi(1)/\pi(2))]=-2/(2-r)^2=-2$ at $r=1$.
+\end{proof}
+
+\noindent \emph{SVA.} SVA insertions vary in length and in their
+internal VNTR and SINE-R parts, and callers and assemblies place their
+breakpoints differently. A match rule that needs similar length or
+sequence then puts real matches into $m$, and $m$ would differ between
+rare and common SVA sites. For SVA, match at locus level: position
+within a window, any length, and family label checked separately. Family
+disagreements (SVA called as L1 or as an unclassified insertion, or the
+reverse) are counted in $m$ for the family of the assembly call.
+Check R13 includes a case in which $m$ for rare pairs is twice $m$ for
+the certain pairs.
+
+\begin{proposition}[Naive extrapolation under-predicts growth]\label{prop:naive}
+In the nested model with $\delta_j=1$, let $T$ be the expected catalogue
+growth from $m=tn$ further genomes and $N$ the expectation of $\GT_t$
+applied to $\Phi^{\rm obs}$. Exactly,
+$N=\sum_j[(1-q_j-tq_j(1-r))^n-(1-(1+t)q_j)^n]$ with $q_j=\theta_jg$.
+In the Poisson regime, with $\lambda_j=n\theta_jg$,
+\[
+N_j=e^{-\lambda_j}\big[e^{-t(1-r)\lambda_j}-e^{-t\lambda_j}\big],\quad
+T_j=e^{-r\lambda_j}\big[1-e^{-tr\lambda_j}\big],\]
+\[
+\frac{N_j}{T_j}=e^{-(1-r)(1+t)\lambda_j}\le1 .
+\]
+\end{proposition}
+\begin{proof}
+By Proposition~\ref{prop:law},
+$N=\sum_j\sum_{k\ge1}-(-t)^k\Bin(n,q_j)(k)[1-(1-r)^k]$. Apply
+Lemma~\ref{lem:id}(1) with $x=1$ and $x=1-r$. The Poisson forms follow
+from Lemma~\ref{lem:id}(2) and Proposition~\ref{prop:cat}(b) with
+$n\theta d=r\lambda$. Then
+$N_j/T_j=e^{-\lambda}e^{-t(1-r)\lambda}(1-e^{-tr\lambda})/[e^{-r\lambda}(1-e^{-tr\lambda})]$.
+\end{proof}
+
+\noindent The per-site ratio is close to one only for sites with
+$\lambda_j\ll1/((1-r)(1+t))$. Sites with one or a few carriers in the
+cohort, which drive growth, are under-counted because each needed its
+single carrier to be discovered.
+
+\begin{corollary}[Power-law yield ratio]\label{cor:pl}
+If sites form a density $c\lambda^{-1-\sigma}$, $0<\sigma<1$, on
+$(0,\infty)$ in the Poisson regime, then
+$\E\Phi^{\rm obs}_1/\E\Phi^{(d)}_1=\partial_tN/\partial_tT|_{t=0}=r^{1-\sigma}$.
+\end{corollary}
+\begin{proof}
+$\E\Phi^{\rm obs}_1\propto\int\lambda^{-\sigma}e^{-\lambda}r\,d\lambda=r\Gamma(1-\sigma)$ and
+$\E\Phi^{(d)}_1\propto\int r\lambda^{-\sigma}e^{-r\lambda}\,d\lambda=r^{\sigma}\Gamma(1-\sigma)$.
+The $t$-derivatives at $0$ are the same integrals.
+\end{proof}
+
+\begin{remark}[Size of the naive bias when $r$ is close to 1]\label{rem:r09}
+Under the assumptions of Corollary~\ref{cor:pl}, with
+$\int\lambda^{-1-\sigma}(e^{-a\lambda}-e^{-b\lambda})\,d\lambda=\Gamma(1-\sigma)(b^\sigma-a^\sigma)/\sigma$,
+the ratio of the expected naive GT prediction to the catalogue growth is
+\[
+R(r,t,\sigma)=\frac{(1+t)^\sigma-(1+t-tr)^\sigma}{r^\sigma\big[(1+t)^\sigma-1\big]},
+\qquad R\to r^{1-\sigma}\ (t\to0),
+\]
+and to first order in $1-r$,
+$R-1\approx-(1-r)\,\sigma\big[t/((1+t)^\sigma-1)-1\big]$. The bias grows
+with $t$ and falls with $\sigma$. It is not uniformly ``a few percent''
+for $r>0.9$:
+
+\begin{center}\footnotesize
+\begin{tabular}{llrrrr}
+\hline
+$\sigma$ & $r$ & $t=0.122$ & $t=1$ & $t=3$ & $t=8.08$\\
+\hline
+0.3 & 0.90 & $-7.5\%$ & $-9.7\%$ & $-13.2\%$ & $-18.2\%$\\
+0.3 & 0.95 & $-3.7\%$ & $-4.9\%$ & $-6.9\%$ & $-10.0\%$\\
+0.3 & 0.99 & $-0.7\%$ & $-1.0\%$ & $-1.4\%$ & $-2.2\%$\\
+0.5 & 0.90 & $-5.4\%$ & $-7.0\%$ & $-9.4\%$ & $-12.6\%$\\
+0.5 & 0.95 & $-2.7\%$ & $-3.5\%$ & $-4.8\%$ & $-6.8\%$\\
+0.5 & 0.99 & $-0.5\%$ & $-0.7\%$ & $-1.0\%$ & $-1.5\%$\\
+0.7 & 0.90 & $-3.3\%$ & $-4.2\%$ & $-5.6\%$ & $-7.4\%$\\
+0.7 & 0.95 & $-1.6\%$ & $-2.1\%$ & $-2.8\%$ & $-3.9\%$\\
+0.7 & 0.99 & $-0.3\%$ & $-0.4\%$ & $-0.6\%$ & $-0.8\%$\\
+\hline
+\end{tabular}
+\end{center}
+On the binomial grid used in the simulations (HWE carrier frequencies,
+frequency cut-offs, $n=908$) the bias at $r=0.9$ and $t\le3$ is larger than the
+formula by 0.8 to 4.1 percentage points (check R11 in
+Section~\ref{sec:sim}). So $r>0.9$ makes the correction small only for
+$t\le1$ and $\sigma\ge0.5$.
+\end{remark}
+\begin{proof}[Derivation]
+Corollary~\ref{cor:pl} with the Poisson forms of
+Proposition~\ref{prop:naive}: $N$ has $a=1+t(1-r)$, $b=1+t$, and $T$ has
+$a=r$, $b=r(1+t)$. For the first-order form put $r=1-\varepsilon$ and
+expand numerator and denominator to first order in $\varepsilon$.
+\end{proof}
+
+\begin{proposition}[Non-identifiability of $r$]\label{prop:nonid}
+Assume sites form a Poisson process with intensity $\nu(\lambda)\,d\lambda$
+in the Poisson regime, nested two-stage detection with
+$r\in(0,1)$, and $\delta=1$. Define
+\[
+\tilde\nu(\lambda)=\nu(\lambda)-\frac{1}{1-r}\,\nu\!\Big(\frac{\lambda}{1-r}\Big)e^{-r\lambda/(1-r)} .
+\]
+If $\tilde\nu\ge0$, the one-stage model ($r=1$) with intensity
+$\tilde\nu$ gives the same joint law of $(\Phi^{\rm obs}_k)_{k\ge0}$.
+For $\nu(\lambda)=\lambda^{-1-\sigma}e^{-\lambda/L}$ with $0<\sigma<1$,
+$L>0$,
+\[
+\tilde\nu(\lambda)=\lambda^{-1-\sigma}\Big[e^{-\lambda/L}-(1-r)^{\sigma}\exp\!\Big(-\lambda\,\frac{1/L+r}{1-r}\Big)\Big]\ge0 .
+\]
+The two models predict different catalogue growth ($\int\nu T$ versus
+$\int\nu N<\int\nu T$, with $N,T$ the Poisson forms of
+Proposition~\ref{prop:naive}). Hence, over any model class that contains
+both $(\nu,r)$ and $(\tilde\nu,1)$, no function of the observed spectrum
+estimates catalogue growth consistently. So $r$ must be measured outside
+the spectrum.
+\end{proposition}
+\begin{proof}
+Under the Poisson-process model the $\Phi^{\rm obs}_k$ are independent
+Poisson variables, so their law is fixed by the means. In the two-stage
+model,
+$\E\Phi^{\rm obs}_k=\int\nu(\lambda)\Pois(\lambda)(k)\,d\lambda-\int\nu(\lambda)\Pois(\lambda)(k)(1-r)^kd\lambda$,
+and $\Pois(\lambda)(k)(1-r)^k=e^{-r\lambda}\Pois((1-r)\lambda)(k)$.
+Substituting $\mu=(1-r)\lambda$ in the second integral gives
+$\int\tilde\nu(\mu)\Pois(\mu)(k)\,d\mu$ for every $k\ge1$, and $\Phi^{\rm obs}_0=0$
+in both models. For the power law, the bracket is nonnegative because
+$(1-r)^\sigma\le1$ and $(1/L+r)/(1-r)\ge1/L$. Under $\tilde\nu$ the
+one-stage growth is $\int\tilde\nu(\lambda)e^{-\lambda}(1-e^{-t\lambda})\,d\lambda$.
+The same substitution turns the subtracted part into
+$\int\nu(u)e^{-u}(1-e^{-t(1-r)u})\,du$, so the growth equals
+$\int\nu(\lambda)e^{-\lambda}[e^{-t(1-r)\lambda}-e^{-t\lambda}]\,d\lambda=\int\nu N$.
+Under $(\nu,r)$ it is $\int\nu T$, and $N<T$ pointwise.
+\end{proof}
+
+\begin{remark}[Scope of Proposition~\ref{prop:nonid}]\label{rem:smooth}
+The result is nonparametric. It needs a model class that contains both
+$(\nu,r)$ and $(\tilde\nu,1)$. For the power law, $\tilde\nu$ is not a
+power law: the bracket tends to $1-(1-r)^\sigma$ as $\lambda\to0$ and
+to $e^{-\lambda/L}$ for large $\lambda$, with a bend near
+$\lambda\approx(1-r)/r$. A model class that fixes the shape of $\nu$
+excludes $\tilde\nu$, and then $\Phi_2,\Phi_3,\dots$ carry information
+on $\Phi_1$ and on $r$. Three such classes are a pure power law (as in Corollary~\ref{cor:pl}), the estimator of Chiu and Chao
+\cite{chiu2016}, which predicts the singleton count from $f_2,f_3,f_4$
+for data with spurious singletons (their Eq.~5), and the ratio models
+of Willis \cite{willis2016}, which fit $f_{j+1}/f_j$ for $j\ge2$ and
+extrapolate to $f_1$. Willis states that richness estimation without a
+reliable singleton count is ``essentially impossible'', in the sense
+that the sampling variance becomes very large even under parsimonious
+models. So the spectrum identifies $\Phi_1$ only through the shape
+assumption, and weakly. Section~\ref{sec:size} applies the Chiu--Chao
+estimator and a power-law fit to the cohort spectra. Occupancy models
+in ecology separate detection from presence through repeat visits to
+the same site. The analogue here is two independent call sets on the
+same genomes (Proposition~\ref{prop:cr}), which the released files do
+not contain.
+\end{remark}
+
+\begin{proposition}[Two-stage kernel]\label{prop:lp}
+A histogram fit (linear programme) of $\Phi^{\rm obs}$ with kernel
+$\Bin(n,\theta g)(k)\pi(k)$ in place of $\Bin(n,\theta g)(k)$, and
+prediction of $T_\pi$ from the fitted frequencies, targets catalogue
+growth. In the nested model the kernel is
+$\Bin(n,\theta g)(k)[1-(1-r)^k]$ and the prediction uses $\theta d$.
+With the one-stage kernel the fit targets $N$.
+\end{proposition}
+\begin{proof}
+The fitted kernel is the law of Proposition~\ref{prop:law}, and prediction
+uses Proposition~\ref{prop:cat}. With the one-stage kernel in the nested
+model the fit is to $\tilde\nu$ of Proposition~\ref{prop:nonid}.
+\end{proof}
+
+\subsection{When per-sample discovery calls are observed}\label{sec:ht}
+
+The results in this subsection need the per-sample stage-1 calls
+$D_{ij}$, which are not in the released 1KG-ONT-Vienna files. They apply
+if the per-sample call sets are obtained. (a) The discovery spectrum
+$\Phi^{(d)}_j$, the number of sites with exactly $j$ cohort
+discoveries, is then observed. It is a one-stage spectrum with
+$\psi=\theta d$. Restricted to sites not found by an external source, it
+is a one-stage spectrum with weights $\delta_j$, and
+Proposition~\ref{prop:cat}(b) applies. It needs neither $r$ nor
+$\delta_j$. (b) When rates differ between genomes, the weights of
+Proposition~\ref{prop:corr}(5) are replaced by the per-site weights
+below.
+
+\begin{proposition}[Horvitz--Thompson discovery spectrum]\label{prop:ht}
+Let $A_j$ be the set of cohort genomes with a genotype call at site $j$,
+and let $E_j\in\{0,1\}$ record whether a source outside the cohort
+discovered the site. $E_j$ is observed for each catalogued site.
+Assume: (H1) nesting, and given the carrier and genotype calls, the
+stage-1 calls $D_{ij}$, $i\in A_j$, are independent with
+$\Pr(D_{ij}=1)=r_i$, where $r_i=r(x_i,\gamma_{ij})$ depends on the depth
+$x_i$ of genome $i$ and its called genotype $\gamma_{ij}$ (het or hom).
+(H2) $E_j$ is independent of the cohort stage-1 calls given the carrier
+and genotype calls. (H3) stage-1 calls are independent over sites given
+the genotype calls. Let
+\[
+\pi(A)=1-\prod_{i\in A}(1-r_i),\qquad
+w_j=\begin{cases}1,&E_j=1,\\ 1/\pi(A_j),&E_j=0,\end{cases}
+\]
+and for a function $f$ with $f(\emptyset)=0$ let
+$\hat Y_f=\sum_{j:C_j=1}w_jf(A_j)$ and $Y_f=\sum_jf(A_j)$, the sum over
+all sites, catalogued or not. Then:
+\begin{enumerate}
+\item $\E[\hat Y_f\mid(A_j,E_j)_j]=Y_f$, so $\E\hat Y_f=\E Y_f$.
+\item With $f=\mathrm{PB}_A(m)$, the Poisson-binomial probability of $m$
+discoveries among the carriers in $A$,
+$\E Y_f=\E\Phi^{(d)}_m$. With $f(A)=\prod_{i\in A}(1-r_i)-\prod_{i\in A}(1-(1+t)r_i)$,
+$\E Y_f$ is the expectation of $\GT_t$ applied to the discovery
+spectrum. With $f(A)=\one\{|A|=k\}$, $\E Y_f$ is the expected genotype
+spectrum $\E\Phi^{(g)}_k$ of all sites.
+\item $\Var(\hat Y_f-Y_f\mid(A_j,E_j)_j)=\sum_{j:E_j=0}f(A_j)^2(1-\pi_j)/\pi_j$,
+and $\Var\hat Y_f=\E\big[\sum_{j:E_j=0}f(A_j)^2(1-\pi_j)/\pi_j\big]+\Var Y_f$.
+The first term is estimated without bias by
+$\hat V=\sum_{j:C_j=1,E_j=0}f(A_j)^2(1-\pi_j)/\pi_j^2$. The second term
+contains the genome-level correlation of Proposition~\ref{prop:depth}(b)
+and is estimated by a bootstrap over genomes.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) If $E_j=1$ the site is catalogued and $w_j=1$. If $E_j=0$ it is
+catalogued iff some $i\in A_j$ has $D_{ij}=1$, which by (H1)--(H2) has
+probability $\pi(A_j)$ given $(A_j,E_j)$, and then $w_j=1/\pi(A_j)$.
+Sites with $A_j=\emptyset$ contribute $0$ to both sides. (2) By (H1) the
+number of discoveries at site $j$ given $A_j$ is Poisson-binomial with
+rates $(r_i)_{i\in A_j}$, so $\E[\one\{K^{(d)}_j=m\}\mid A_j]=\mathrm{PB}_{A_j}(m)$.
+For GT, $\sum_{m\ge1}-(-t)^m\mathrm{PB}_A(m)=-\prod_{i\in A}(1-(1+t)r_i)+\prod_{i\in A}(1-r_i)$
+by the generating function $\prod_i(1-r_i+r_is)$ at $s=-t$ and $s=0$.
+(3) Given $(A,E)$, the catalogue indicators of sites with $E_j=0$ are
+independent Bernoulli$(\pi_j)$ by (H3), so
+$\Var(w_jC_jf)=f^2(1/\pi_j-1)$. The variance decomposition is the law of
+total variance with conditional mean $Y_f$. For $\hat V$,
+$\E[C_j/\pi_j^2\mid A,E]=1/\pi_j$.
+\end{proof}
+
+\noindent The external label replaces the model for $\delta_j$: sites
+found outside the cohort are counted once, and only the sites that the
+cohort alone found are weighted. Estimation of $r(x,\gamma)$ is possible
+on sites with $E_j=1$, where cohort stage-1 calls are not selected
+(Proposition~\ref{prop:sel}). The weights need the full list $A_j$, not
+only $|A_j|$.
+
+\begin{corollary}[Bias of a single $r$]\label{cor:oner}
+Assume the Poisson regime and that every carrier of the sites that
+matter is heterozygous. Given $|A_j|=k$, the genotyped carriers are then
+independent draws from the cohort with probabilities proportional to
+$g_i$, so the number of discoveries is $\Bin(k,\bar r)$ with
+\[
+\bar r=\frac{\sum_ig_ir_i}{\sum_ig_i}=\frac{\sum_id_i}{\sum_ig_i}.
+\]
+Proposition~\ref{prop:corr}(5) (with an external label) is then unbiased
+with $r=\bar r$. With another value $r'$ and $\delta_j=1$,
+\[
+\E\hat\Phi^{(d)}_m(r')-\E\Phi^{(d)}_m=\sum_k\Phi^{(g)}_k\Big[\big(1-(1-\bar r)^k\big)\frac{\Bin(k,r')(m)}{1-(1-r')^k}-\Bin(k,\bar r)(m)\Big],
+\]
+where $\Phi^{(g)}_k$ is the expected genotype spectrum of all sites. The
+$k=1$ term vanishes, so $\hat\Phi^{(d)}_1$ depends on $r'$ only through
+sites with two or more carriers. The error has three sources.
+(i) Jensen: if $g$ is saturated and $d(x)$ is concave in depth, then
+$\bar r\approx\overline{d(x)}/g\le d(\bar x)/g$, so the rate at the mean
+depth is too high and the correction too small. (ii) Genotype mix: a
+rate pooled over all carriers, for example on panel-seeded sites, which
+are common and have more homozygous carriers, is pulled towards the
+homozygous rate (Corollary~\ref{cor:het}). (iii) Covariance: if genome
+$i$ carries on average $M_i$ rare sites, the correct mean is
+$\sum_iM_id_i/\sum_iM_ig_i$, which differs from $\bar r$ by about
+$\Cov_i(M_i,r_i)/\bar M$ when $g$ is saturated, a relative error
+$\Cov_i(M_i,r_i)/(\bar M\bar r)$. This term is nonzero when depth
+differs between ancestry groups that carry different numbers of rare
+sites.
+\end{corollary}
+\begin{proof}
+In the Poisson regime the genotyped carriers of a site form a Poisson
+process over genomes with intensity $\theta g_i$. Given their number,
+they are i.i.d.\ with probabilities $g_i/\sum g$, and each discovers with
+probability $r_i$. A mixture of Bernoulli$(r_I)$ over $I$ is
+Bernoulli$(\bar r)$, independently over carriers. The displayed formula
+substitutes $\E\Phi^{\rm obs}_k=\Phi^{(g)}_k(1-(1-\bar r)^k)$
+(Proposition~\ref{prop:law}) into Proposition~\ref{prop:corr}(5). For
+$k=1$, $\Bin(1,r')(1)/(1-(1-r'))=1$ and $(1-(1-\bar r))=\Bin(1,\bar r)(1)$.
+(iii) $\sum M_ig_ir_i/\sum M_ig_i$ with constant $g$ is the
+$M$-weighted mean of $r_i$.
+\end{proof}
+
+\begin{proposition}[Small $\pi$ and truncation]\label{prop:trunc}
+Under the assumptions of Proposition~\ref{prop:ht}, a site whose
+carriers all have low depth has small $\pi$ and a large weight. Its
+contribution to the conditional variance is $f^2(1-\pi)/\pi$. Replace
+$w_j$ by $1/\max(\pi_j,\pi_{\min})$ for $E_j=0$. Then
+\[
+\E[\hat Y^{\rm tr}_f-Y_f\mid(A,E)]=-\sum_{j:E_j=0,\,\pi_j<\pi_{\min}}f(A_j)\Big(1-\frac{\pi_j}{\pi_{\min}}\Big),
+\]
+whose absolute value is at most the part of $Y_{|f|}$ carried by sites
+with $\pi_j<\pi_{\min}$, and each such site's variance term falls from
+$f^2(1-\pi)/\pi$ to $f^2\pi(1-\pi)/\pi_{\min}^2$. Rule: choose
+$\pi_{\min}$ as the smallest value for which the estimated mass
+$\sum_{C_j=1,E_j=0,\pi_j<\pi_{\min}}|f|/\pi_j$ is below a stated share
+(for example 1\%) of $\hat Y_f$, and report that share as the bias bound.
+An alternative with no bias is to drop the genomes with
+$r_i<\pi_{\min}$ from the cohort, which changes the target to the
+remaining genomes. If $\pi$ is estimated, $\E[1/\hat\pi]\approx1/\pi+\Var(\hat\pi)/\pi^3$,
+an upward bias that is largest where $\pi$ is small.
+\end{proposition}
+\begin{proof}
+Given $(A,E)$, $\E[C_jw_j^{\rm tr}]=\pi_j/\max(\pi_j,\pi_{\min})$, which
+is $1$ unless $\pi_j<\pi_{\min}$. The variance is
+$f^2\pi(1-\pi)/\max(\pi,\pi_{\min})^2$. The last statement is a second-order
+Taylor expansion of $1/\hat\pi$ about $\pi$.
+\end{proof}
+
+%=====================================================================
+\section{False positives}\label{sec:fp}
+
+Two kinds of false call are added to the model. (G) False genotypes: at
+a catalogued site, a genome that does not carry it receives a genotype
+call with probability $\varepsilon$, independently over genomes and
+sites, and with no stage-1 call. Write $\mu=n\varepsilon$ and treat the
+number of false genotypes at a site as $\Pois(\mu)$, independent of the
+true count (this ignores the $O(\theta\mu)$ effect of carriers). (S)
+False sites: stage 1 reports a site that does not exist. Each genome
+produces $\nu$ such sites on average, each found by one genome and
+genotyped as present in $k_f$ genomes ($k_f=1$ with probability $g_f$,
+otherwise $0$, in the simplest case).
+
+\begin{proposition}[Effect of false positives]\label{prop:fp}
+Let $\Phi_k$ be the spectrum of true genotype counts on catalogued
+sites, including $\Phi_0$ (catalogued sites with no true genotyped
+carrier), and $\Phi'_k$ the spectrum after adding false genotypes.
+\begin{enumerate}
+\item $\E[\Phi'_k\mid\Phi]=\sum_{l\le k}\Phi_l\Pois(\mu)(k-l)$, so
+$\E\Phi'_k-\Phi_k\approx\mu(\Phi_{k-1}-\Phi_k)$ to first order.
+\item For unsmoothed GT,
+\[
+\E[\GT_t(\Phi')\mid\Phi]=e^{-\mu(1+t)}\GT_t(\Phi)+\Phi_0e^{-\mu}\big(1-e^{-\mu t}\big)
+\approx\GT_t(\Phi)\big(1-\mu(1+t)\big)+t\,\mu\Phi_0 .
+\]
+The prediction rises by about $t$ times the number of false singletons
+created at sites with no true carrier.
+\item Corrected estimators. In Proposition~\ref{prop:corr}(5) and
+Proposition~\ref{prop:ht}, a site with observed count $1$ has total
+weight $1$ in the discovery spectrum and contributes $t$ to
+$\GT_t$, whatever $r$ is. For general $\pi$ with $\pi(0)=0$ and
+$\pi(1)>0$, its weight in $\hat G_t$ is $a_1(t)/\pi(1)=t$ as well. If
+$\pi(1)=0$ it has weight $0$. So each false genotype at a site with no true
+carrier adds about $1$ to $\hat\Phi^{(d)}_1$ and $t$ to the prediction,
+as in the naive estimator. Such sites exist only through external
+discovery ($E_j=1$) or non-nesting. With the external label of
+Proposition~\ref{prop:ht} the addition is $r_i$, not $1$.
+The per-sample discovery spectrum (Section~\ref{sec:ht}(a)) is not
+affected by false genotypes.
+\item False sites (S) enter the per-sample discovery spectrum as discovery
+singletons: $\E\hat\Phi^{(d)}_1$ rises by $n\nu$ and the $\GT_t$
+prediction by $tn\nu$. In Proposition~\ref{prop:corr}(5) and
+Proposition~\ref{prop:ht} a false site with $k_f=1$ also adds $1$ and
+$t$, and a false site with $k_f=0$ adds nothing, so the excess is
+$g_fn\nu$ and $tg_fn\nu$.
+\item Relative to the target ``sites detected by the same pipeline in
+$m$ further genomes'', false calls at a constant rate are part of the
+target and part (2) is a consistent shift. Relative to the target
+``true sites'', all of (2)--(4) are upward biases.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) The observed count is the true count plus an independent
+$\Pois(\mu)$ variable. (2) Write $-(-t)^K\one\{K\ge1\}=\one\{K=0\}-(-t)^K$.
+With $K'=K+F$, $F\sim\Pois(\mu)$ independent,
+$\E(-t)^{K'}=\E(-t)^K\,e^{-\mu(1+t)}$ and $\Pr(K'=0)=\Pr(K=0)e^{-\mu}$.
+Summing over sites,
+$\E\GT_t(\Phi')=e^{-\mu(1+t)}(\GT_t(\Phi)-\Phi_0)+e^{-\mu}\Phi_0$.
+(3) For $k=1$, $\Bin(1,r)(j)/(1-(1-r))=\one\{j=1\}$, and in
+Proposition~\ref{prop:ht} $\mathrm{PB}_{\{i\}}(1)/\pi(\{i\})=1$ and
+$[(1-r_i)-(1-(1+t)r_i)]/r_i=t$. With $E_j=1$ the weight is $1$ and
+$f=\mathrm{PB}_{\{i\}}(1)=r_i$. (4) The same computation for a false site
+with one call. With no call, $f(\emptyset)=0$.
+\end{proof}
+
+\noindent\emph{What can bound the rates.} (a) Trios. At sites where
+both parents have no call, a call in the child alone arises from a
+false genotype in the child, a de novo insertion, or a false negative in
+a parent. All three add, so the rate of child-only calls per
+child--site pair is an upper bound on $\varepsilon$. There are 6
+complete trios among the 967 genotyped genomes, with 12 parents, and
+only two of the children are in the 908
+(\texttt{results/phase4b/README.md}). One child, HG01258, is also a
+panel assembly, so its parents' private alleles that it inherited are
+panel-seeded and do not test the genotypes.
+(b) Assembly truth. For the 40 phased genomes (42 of the 967 genotyped
+genomes, 41 of them outside the assembly panel) that are also HPRC
+release-2 assembly samples
+(\texttt{results/phase1/vienna\_sample\_depth.tsv}), genotype calls
+absent from the assembly give $\varepsilon$ directly, missed assembly
+insertions give $1-g$, and stage-1 calls absent from the assembly give
+the false-site rate $\nu$ among singletons. For Alu, 346 of 356
+ONT-only singleton calls in these genomes match the assembly (0.972,
+Wilson 95\% interval 0.949 to 0.985), against 0.971 at Alu sites with
+$K>5$, which is the ceiling set by matching error. So the false share among Alu singleton calls is at
+most $2.3\%$ (Wilson) or $2.9\%$ (bootstrap over genomes)
+(\texttt{results/phase4d/hprc\_singleton\_fp\_bound.tsv}). Assembly
+comparison has its own errors at repetitive insertions, so these are
+estimates of disagreement, not of truth.
+
+%=====================================================================
+\section{Subsample validation}\label{sec:sub}
+
+Let the final cohort have $N$ genomes and let $X$ be the final
+genotype-call matrix ($N$ rows, one column per catalogued site), however
+the catalogue was built. Let $A_j$ be the number of rows with a call at
+site $j$ and $S(N)=\#\{j:A_j\ge1\}$. A subsample of rows is drawn at
+random and its spectrum $\Phi^{\rm sub}$ (calls of the sampled rows at
+all catalogued sites) is used to predict $S(N)$ by
+$\hat S=\sum_{k\ge1}\Phi^{\rm sub}_k+\GT_t(\Phi^{\rm sub})$.
+
+\begin{proposition}[Plain subsample design, design-based]\label{prop:plain}
+Condition on $X$. No model of detection, nesting or catalogue
+construction is used, and false calls are allowed.
+\begin{enumerate}
+\item Bernoulli row sampling: each row is kept independently with
+probability $s$, and $t=1/s-1$. Then $\E[\hat S\mid X]=S(N)$ exactly.
+\item Fixed-size sampling: $n$ rows are drawn without replacement, and
+$t=N/n-1$. Then $\E[\hat S\mid X]=S(N)+R$ with
+\[
+R=\sum_{j:A_j\ge2}\rho(A_j),\qquad
+\rho(a)=-\sum_{l=0}^{a}\binom al(-1)^l\prod_{i=0}^{l-1}\frac{1-i/n}{1-i/N}.
+\]
+$\rho(1)=0$ and $\rho(2)=(N-n)/(n(N-1))>0$, so
+$R\approx A_{(2)}(N-n)/(n(N-1))$, where $A_{(2)}$ is the number of
+sites with exactly two calls among the $N$ rows. For $N=908$, $\rho(a)$
+for $3\le a\le10$ is below $2.5\times10^{-4}$ in absolute value when
+$n\ge100$ (against $\rho(2)=8.9\times10^{-3}$ at $n=100$), and for
+$t\le1$ ($n\ge454$) the terms with large $a$ are negligible. For $t>1$,
+$\rho(a)$ grows like $t^{\min(a,n)}$ for common sites (for example
+$|R|\approx10^{103}$ at $n=250$ in check R10), so unsmoothed GT cannot be
+used and the validation then measures the bias of the smoothed
+estimator.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+For one site, $\one\{K\ge1\}+h_K=1-(-t)^K$ for every $K\ge0$, with
+$h_k=-(-t)^k$ for $k\ge1$ and $h_0=0$. So
+$\E[\hat S\mid X]=\sum_j(1-\E[(-t)^{K_j}\mid X])$, and sites with
+$A_j=0$ contribute $0$ to both sides. Write
+$(-t)^K=(1-(1+t))^K=\sum_l\binom Kl(-(1+t))^l$ and use
+$\E\binom Kl=\binom{A}{l}\Pr(\text{$l$ given carrier rows all sampled})$.
+(1) This probability is $s^l$ and $(1+t)s=1$, so
+$\E(-t)^K=\sum_l\binom Al(-1)^l=0$ for $A\ge1$. (2) The probability is
+$\prod_{i<l}(n-i)/(N-i)$ and $(1+t)=N/n$, which gives $\rho$. For $a=2$,
+$\rho(2)=-[1-2+(1-1/n)/(1-1/N)]=(N-n)/(n(N-1))$.
+\end{proof}
+
+\noindent The 538 sites of Remark~\ref{rem:ext} have $A_j=0$ and
+contribute to neither side. The target $S(N)$ counts catalogued sites
+with a call. It is not the number of sites that a larger cohort would
+catalogue, because the catalogue is held fixed. So the plain design
+tests only the extrapolation of genotype counts and cannot show the
+two-stage bias of Proposition~\ref{prop:naive}. In the nested model in
+the Poisson regime, part (1) reproduces the earlier model-based identity
+(expected prediction $1-e^{-\lambda}-\delta(e^{-r\lambda}-e^{-\lambda})$
+per site, the same as $\Pr(K\ge1,C=1)$ at $s=1$).
+
+\begin{corollary}[Emulated design]\label{cor:emul}
+In the \emph{emulated} design, the catalogue is rebuilt from the
+subsample's own stage-1 calls (and the external source), which needs
+per-sample discovery calls. In the Poisson regime, with $\mu=n\theta g$,
+\[
+\E[\text{prediction}]-\E S(N)=-\sum_j\delta_j\big[e^{-r\mu_j}-e^{-(1+t)r\mu_j}\big]\big[1-e^{-(1+t)(1-r)\mu_j}\big]\le0 .
+\]
+The contrast between the plain and emulated designs estimates the
+two-stage bias at the subsample scale.
+\end{corollary}
+\begin{proof}
+Now $\Pr(K'=k,C=1)=\Pois(\mu)(k)[1-\delta(1-r)^k]$. Lemma~\ref{lem:id}(2)
+gives expected prediction
+$1-e^{-(1+t)\mu}-\delta[e^{-r\mu}-e^{-(1+t)\mu+t r\mu}]$, and the target is
+$1-e^{-(1+t)\mu}-\delta[e^{-(1+t)r\mu}-e^{-(1+t)\mu}]$. With
+$A=e^{-r\mu}$, $B=e^{-(1+t)r\mu}$, $\rho=e^{-(1+t)(1-r)\mu}$, the
+difference is $-\delta[(A-B)-(A-B)\rho]$.
+\end{proof}
+
+%=====================================================================
+\section{Genome equivalents of depth}\label{sec:ge}
+
+\begin{proposition}[Genome equivalents]\label{prop:ge}
+In the one-stage model with homogeneous rates $d_1<d_2$, the number
+$\Delta(\theta)$ of extra genomes at rate $d_1$ that give the same
+detection probability for a site as $n$ genomes at rate $d_2$ is
+\[
+\Delta(\theta)=n\Big[\frac{\log(1-\theta d_2)}{\log(1-\theta d_1)}-1\Big].
+\]
+(a) $\Delta(\theta)\ge n(d_2/d_1-1)$ with equality in the limit
+$\theta\to0$, and $\Delta$ is increasing in $\theta$. (b) In the
+Poisson regime $\Delta=n(d_2/d_1-1)$ exactly. (c) The aggregate
+$\Delta$ that equates expected catalogue sizes lies between
+$n(d_2/d_1-1)$ and $\sup_j\Delta(\theta_j)$. (d) Under
+Proposition~\ref{prop:geno}, rare sites give $\Delta\approx n(a_2/a_1-1)$
+in heterozygous rates, not in carrier-averaged rates. (e) If rates vary
+over sites and $d_{1j}=0<d_{2j}$ for some site (e.g.\ insertions that the
+low-depth caller cannot resolve), no finite $\Delta$ equalises the
+catalogues.
+\end{proposition}
+\begin{proof}
+$(1-\theta d_1)^{n+\Delta}=(1-\theta d_2)^n$ gives the formula. Write
+$f(x)=-\log(1-x)=\sum_{k\ge1}x^k/k$. The ratio
+$f(\theta d_2)/f(\theta d_1)=\sum_k(d_2^k/k)\theta^k/\sum_k(d_1^k/k)\theta^k$
+is a ratio of power series with positive coefficients whose ratio
+$(d_2/d_1)^k$ increases in $k$. Such a ratio is increasing in $\theta$,
+with value $d_2/d_1$ at $\theta=0$. (b) $e^{-(n+\Delta)\theta d_1}=e^{-n\theta d_2}$.
+(c) At $\Delta=n(d_2/d_1-1)$ every site satisfies
+$(1-\theta d_1)^{n+\Delta}\ge(1-\theta d_2)^n$, and at
+$\sup\Delta(\theta_j)$ every site satisfies the reverse. The sum is
+monotone in $\Delta$. (d) $\psi_k\approx\theta a_k$ as $p\to0$.
+(e) The site is never detected at rate $d_1$.
+\end{proof}
+
+%=====================================================================
+\section{Design rules}\label{sec:design}
+
+The headline rule is a plug-in estimate of the marginal yield with a
+bootstrap over genomes (Proposition~\ref{prop:yield}). Sequencing more
+genomes of a given kind is worth it while the lower confidence limit of
+the yield, times the value of a new site, exceeds the cost of a genome.
+The stopping bound of Proposition~\ref{prop:stop} needs fewer
+assumptions but is conservative.
+
+\begin{proposition}[Marginal yield]\label{prop:yield}
+(a) With per-sample discovery calls (Section~\ref{sec:ht}). Let $u_i$
+be the number of sites with $E_j=0$ that genome $i$ discovers and no
+other cohort genome discovers, and $\hat Y=\frac1n\sum_iu_i$. Let $Y_i$
+be the expected number of catalogue sites lost if genome $i$ is removed
+from the cohort. Then $\E\hat Y=\frac1n\sum_iY_i$ exactly, for any
+per-genome, per-site and genotype-dependent rates.
+(b) If sites are independent given the genomes' depths, then
+$\Cov(u_i,u_k)\le0$ for $i\ne k$, so
+$\Var\hat Y\le\frac1{n^2}\sum_i\Var u_i$, and a bootstrap that resamples
+the $u_i$ is conservative.
+(c) In the one-stage model with homogeneous rate $d$ and external miss
+probability $\delta_j$, $\E\hat Y=Y(n-1)$ with
+$Y(n)=\sum_j\delta_j\theta_jd(1-\theta_jd)^n$, the expected number of
+sites added by genome $n+1$.
+(d) Without per-sample calls, use $\hat Y_\pi$ of
+Proposition~\ref{prop:corr}(4), with $\pi$ from
+Proposition~\ref{prop:ident} or Proposition~\ref{prop:match}. For the
+interval, split the statistic $\sum_lh_l\Phi_l$ over genomes as
+$\sum_iy_i$ with $y_i=\sum_lc_{il}h_l/l$, where $c_{il}$ is the number
+of sites with count $l$ that genome $i$ carries. Resample the genomes,
+add a normal site term with variance $\sum_lh_l^2\Phi_l(1-1/l)$, and
+resample the truth genomes to redraw $\hat\pi$. Resampling genome
+columns and recounting the spectrum is biased in location, because a
+genome drawn twice turns its singletons into doubletons. The
+delete-one-genome jackknife over-states the variance
+(Section~\ref{sec:size}).
+(e) False sites (Section~\ref{sec:fp}) add about $\bar\nu$, the mean
+number of false sites per genome, to $\hat Y$ in part (a). In part (d)
+each false genotype singleton at a catalogued site with no true carrier
+adds $1/n$ when $\pi(0)=0$ and $\pi(1)>0$.
+\end{proposition}
+\begin{proof}
+(a) $u_i=\sum_j\one\{E_j=0,D_{ij}=1,D_{kj}=0\ \forall k\ne i\}$, and a
+site with $E_j=0$ leaves the catalogue when $i$ is removed exactly when
+this indicator is 1. (b) At one site the indicators for $i$ and $k$ are
+mutually exclusive, so their covariance is $-p_ip_k\le0$. Sum over
+independent sites. (c) Each $u_i$ has expectation
+$\sum_j\delta_j\theta_jd(1-\theta_jd)^{n-1}$. (d) Proposition~\ref{prop:corr}(4).
+(e) A false site found by one genome is a discovery singleton. In
+$\hat Y_\pi$ an observed singleton has weight
+$[\pi(1)-\pi(0)]/(n\pi(1))$.
+\end{proof}
+
+\noindent In check R8 (908 observed depths, depth- and
+genotype-dependent rates) $\E\hat Y=11.52$ agreed with the next-genome
+yield (relative difference $6.4\times10^{-4}$). Normal and percentile
+bootstrap intervals for the mean of $u_i$ covered the expectation in
+0.991 and 0.988 of 333 replicates (seed set 0) and 0.994 and 0.997 (seed
+set 1000), above the nominal 0.95, as part (b) predicts. In check R12,
+$\E\hat Y_\pi$ agreed with the next-genome growth within $6\times10^{-4}$
+for all four $\pi$ cases, while the naive $\Phi^{\rm obs}_1/n$ was
+$-26.4\%$ (nested, $r=0.606$), $-91\%$ ($\pi(1)=0.05$) and $-100\%$
+($\pi(1)=0$) off.
+
+Check R13 simulates part (d) with $\pi(1)$ estimated as in
+Proposition~\ref{prop:match}(3) from the 40 truth genomes, with their
+observed depths and the observed depth mix of the 908. The discovery
+rate is $r_\infty f(x_i)$ with a step curve from the phase4d Alu rate
+ratios (0.27, 0.76, 0.93 and 1 for depth proxy below 5.5, 9.5, 14.5 and
+above). The estimator uses the true curve shape. $\hat m$ comes from
+pairs with $a\ge5$, and $\hat g$ from matched pairs with $j\ge5$. The
+target is the exact expected number of new catalogue sites from one
+more genome with a depth drawn from the cohort. Table~\ref{tab:r13}
+gives the results for $\pi(1)=0.8$, 0.9, 0.95 and $m=0.03$, 0.2, with
+200 replicates per setting and 200 bootstrap draws per replicate. Over
+the 36 correctly specified settings (two seed sets), the bias of
+$\hat\pi(1)$ was $-0.042$ to $+0.010$ and the coverage of the
+truth-genome bootstrap interval 0.895 to 0.960. The estimate is capped
+at $r_\infty=1$, that is $\pi(1)\le0.934$ (0.969 for the
+$\pi(1)=0.95$ settings, which use a weaker curve), and this causes the
+negative bias for L1 and SVA at $m=0.2$. The yield with $\hat\pi$ had
+bias $-0.5\%$ to $+2.3\%$, and the full bootstrap (truth genomes,
+cohort genomes and site term) covered the expected yield in 0.92 to
+0.985 of replicates. A cohort-only bootstrap with $\hat\pi$ held fixed
+covered in only 0.50 to 0.915, so the uncertainty of $\hat\pi$ must be
+in the interval. The naive $\Phi_1/n$ was off by $-2.6\%$ to $-12.9\%$.
+In the misspecified case, $m=0.06$ for pairs with $a\le2$ and $0.03$
+for the certain pairs, $\hat\pi(1)$ was $0.12$ too low, the yield
+$+7.8\%$ too high, and both intervals covered in under 5\% of
+replicates. This is the amplification of
+Proposition~\ref{prop:match}(4).
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{llrrrrrrr}
+\hline
+Family & $m$ & $\pi(1)$ & bias $\hat\pi(1)$ & SD & cover & yield bias & yield SD & cover\\
+\hline
+Alu & 0.03 & 0.8 & $+0.001$ & 0.027 & 0.895 & $+0.1\%$ & 1.9\% & 0.960\\
+Alu & 0.03 & 0.9 & $+0.001$ & 0.024 & 0.930 & $+0.1\%$ & 1.8\% & 0.965\\
+Alu & 0.03 & 0.95 & $-0.001$ & 0.019 & 0.950 & $+0.1\%$ & 1.6\% & 0.955\\
+Alu & 0.2 & 0.8 & $+0.005$ & 0.053 & 0.910 & $-0.2\%$ & 3.6\% & 0.925\\
+Alu & 0.2 & 0.9 & $-0.010$ & 0.040 & 0.920 & $+0.7\%$ & 2.8\% & 0.965\\
+Alu & 0.2 & 0.95 & $-0.009$ & 0.036 & 0.940 & $+0.6\%$ & 2.4\% & 0.960\\
+L1 & 0.03 & 0.8 & $0.000$ & 0.054 & 0.925 & $-0.1\%$ & 3.4\% & 0.975\\
+L1 & 0.03 & 0.9 & $-0.012$ & 0.039 & 0.950 & $+0.6\%$ & 2.9\% & 0.955\\
+L1 & 0.03 & 0.95 & $-0.006$ & 0.030 & 0.935 & $+0.4\%$ & 2.5\% & 0.960\\
+L1 & 0.2 & 0.8 & $+0.010$ & 0.086 & 0.950 & $-0.5\%$ & 5.0\% & 0.930\\
+L1 & 0.2 & 0.9 & $-0.027$ & 0.063 & 0.945 & $+1.6\%$ & 3.8\% & 0.955\\
+L1 & 0.2 & 0.95 & $-0.028$ & 0.065 & 0.930 & $+1.5\%$ & 3.8\% & 0.935\\
+SVA & 0.03 & 0.8 & $+0.001$ & 0.063 & 0.940 & $+0.5\%$ & 4.4\% & 0.950\\
+SVA & 0.03 & 0.9 & $-0.008$ & 0.043 & 0.940 & $+0.5\%$ & 3.4\% & 0.985\\
+SVA & 0.03 & 0.95 & $-0.019$ & 0.043 & 0.905 & $+1.2\%$ & 3.6\% & 0.960\\
+SVA & 0.2 & 0.8 & $0.000$ & 0.101 & 0.940 & $+0.2\%$ & 6.8\% & 0.950\\
+SVA & 0.2 & 0.9 & $-0.032$ & 0.078 & 0.935 & $+2.1\%$ & 5.5\% & 0.920\\
+SVA & 0.2 & 0.95 & $-0.042$ & 0.071 & 0.960 & $+2.3\%$ & 4.9\% & 0.940\\
+Alu & 0.03/0.06 & 0.9 & $-0.122$ & 0.024 & 0.020 & $+7.9\%$ & 1.7\% & 0.035\\
+\hline
+\end{tabular}
+\caption{Check R13. Bias and SD of $\hat\pi(1)$, coverage of its 95\%
+truth-genome bootstrap interval, and relative bias, SD and coverage of
+the yield $\hat Y_\pi$ with $\hat\pi$ against the exact expected yield.
+Seed set 0, 200 replicates per row (MC SE of a coverage about 0.015).
+Seed set 1000 is in \texttt{results/phase2/sim\_checks.tsv}. The last
+row is the misspecified case.}\label{tab:r13}
+\end{table}
+
+\begin{proposition}[Conservative stopping bound for a frequency class]\label{prop:stop}
+Fix a frequency threshold $f_0$ and let
+$C_{f_0}=\sum_{j:\,\theta_j\ge f_0}\theta_j$ be the expected number of
+class sites per genome. The marginal yield of the class satisfies
+$Y_{\ge f_0}(n)\le d\,C_{f_0}(1-f_0d)^n$. Let $c$ be the smallest
+acceptable yield per genome. Sequencing can stop for that class once
+\[
+n\ge\frac{\log(dC_{f_0}/c)}{-\log(1-f_0d)} .
+\]
+$C_{f_0}$ is estimated by the mean per-genome count of genotyped class
+sites divided by $g$.
+\end{proposition}
+\begin{proof}
+$(1-\theta d)^n\le(1-f_0d)^n$ for $\theta\ge f_0$.
+\end{proof}
+
+\noindent The bound needs no model of the frequency distribution, but
+it treats every class site as if it had frequency $f_0$, so it stops
+late. In check R6 the stopping $n$ from the bound was 2.9, 2.2 and 1.8
+times the true stopping $n$ for the three thresholds tested. Use it as an
+upper limit, not as the rule. Colombi et al.\ \cite{colombi2026} give
+confidence intervals for the largest probability among unseen
+categories and use them for sequential stopping, without detection
+error. Their rule could replace this bound in the one-stage case. We
+have not compared the two.
+
+\begin{proposition}[Allocation over depth, populations and site classes]\label{prop:alloc}
+Let populations $p$ have site frequencies $\theta_{jp}$, $m_p$ genomes at
+depth $x_p$, discovery rate $d(x)$ and cost $c(x)$ per genome, and budget
+$\sum_pm_pc(x_p)\le B$. In the Poisson regime the expected catalogue size
+is $F=\sum_j\delta_j[1-\exp(-\sum_pE_p\theta_{jp})]$ with
+$E_p=m_pd(x_p)$.
+(a) If $d(x)$ is the same for all sites, then for any spending $B_p$ on
+population $p$, $E_p\le B_p\max_x d(x)/c(x)$, so all populations use
+$x^*=\arg\max d/c$, whatever the frequencies. This holds also when
+per-genome depth is random.
+(b) $F$ is concave in $(E_p)$, so an allocation with $B_p>0$ for all
+$p$ is optimal iff the marginal yields $\partial F/\partial E_p$ are
+equal.
+(c) With per-sample discovery calls, the marginal yield of one more
+genome from $p$ is estimated without bias by $\Phi^{(d)}_{1,p}/m_p$, the
+number of sites discovered exactly once, in a genome from $p$, divided by
+$m_p$ (the yield of the $m_p$-th genome from $p$, with the other
+populations fixed). Without per-sample calls we have no exact
+counterpart. $\hat Y_\pi$ computed within $p$ estimates the yield of
+$p$ alone, not given the other populations.
+(d) Site classes. Let sites fall into classes $c$ (family, length,
+structure) with discovery rate $d_c(x)$, and let all genomes of one
+population have depth $x$, so $m=B/c(x)$. Write $\rho_c(x)=d_c(x)/c(x)$
+and assume each $\rho_c$ is unimodal with peak $x^*_c$. Then
+$F'(x)=B\sum_c\Lambda_c(x)\rho_c'(x)$ with
+$\Lambda_c(x)=\sum_{j\in c}\delta_j\theta_je^{-B\rho_c(x)\theta_j}>0$,
+and every optimal depth lies in $[\min_cx^*_c,\max_cx^*_c]$. At the
+current design, $\Lambda_c=Y_c/d_c$, where $Y_c$ is the marginal yield
+of class $c$, so the first-order condition
+$\sum_c(\hat Y_c/d_c(x))\rho_c'(x)=0$ can be evaluated from per-class
+yields and per-class rate curves.
+\end{proposition}
+\begin{proof}
+(a) $E_p=\sum_{i\in p}d(x_i)\le\max(d/c)\sum_{i\in p}c(x_i)$, with
+equality iff every $x_i$ maximises $d/c$. (b) $1-e^{-u}$ is concave and
+$u$ is linear in $E$. Use the KKT conditions. (c) As in
+Proposition~\ref{prop:yield}, the expectation is
+$\sum_j\delta_j\theta_{jp}d(1-\theta_{jp}d)^{m_p-1}\prod_{p'\ne p}(1-\theta_{jp'}d)^{m_{p'}}$.
+(d) $F(x)=\sum_c\sum_{j\in c}\delta_j[1-e^{-B\rho_c(x)\theta_j}]$.
+Differentiate. Below $\min_cx^*_c$ every $\rho_c'>0$, so $F'>0$, and
+above $\max_cx^*_c$ every $\rho_c'<0$. The marginal yield of class $c$
+is $Y_c=\sum_{j\in c}\delta_j\theta_jd_ce^{-m d_c\theta_j}$, and
+$md_c=B\rho_c$.
+\end{proof}
+
+\noindent In check R6 with one rate curve, the optimum depth on a grid
+of $0.5$ was $\arg\max d/c$ ($x^*=16.5$). Part (d) was not simulated.
+
+\paragraph{Measured curve and optimal depth.} The depth curve is now
+measured on the cohort itself
+(\texttt{scripts/phase2b\_optimal\_depth.py}). For each family, the
+number $y_i$ of ONT-only singletons of genome $i$ is modelled as
+Poisson with mean $\mu_{p(i)}f(x_i)$, where $x_i$ is the read-mass
+coverage, $\mu_p$ is a plateau level per continental group, and
+$f(x)=1-\exp(-(x/\tau)^\kappa)$ (Weibull). A Hill curve
+$x^h/(x^h+c^h)$ and the concave form $1-e^{-ax}$ are fitted as checks.
+Intervals come from 500 bootstrap draws over the 908 genomes. With a
+cost $c_0+c_1x$ per genome, part (a) gives the depth that maximises
+singletons per unit cost, $x^*=\arg\max f(x)/(x+\rho)$, with
+$\rho=c_0/c_1$ the fixed cost in units of coverage. The first-order
+condition $f'(x)(x+\rho)=f(x)$ has the explicit inverse
+\[
+\rho(x^*)=x^*\Big[\frac{e^{u}-1}{\kappa u}-1\Big],\qquad u=(x^*/\tau)^\kappa .
+\]
+With $\rho=0$, $u^*$ solves $e^u-1=\kappa u$, which has a positive root
+only if $\kappa>1$, and then $x^*=\tau u^{*1/\kappa}$. The concave form
+puts the optimum at $x\to0$ when $\rho=0$. The fits are $\tau=8.4$
+(7.7 to 9.2) and $\kappa=1.71$ (1.42 to 2.07) for Alu, $\tau=6.2$ (4.8
+to 7.5) and $\kappa=1.84$ (1.29 to 3.33) for L1, and $\tau=5.3$ (2.7 to
+8.4) and $\kappa=0.94$ (0.51 to 1.84) for SVA. By AIC the Weibull and
+Hill curves fit Alu equally and better than the concave form (by 26).
+For SVA the three forms do not differ. Table~\ref{tab:opt} gives $x^*$.
+On the depth-proxy scale, $x=0.28+1.09\times$proxy
+(\texttt{results/phase4d/proxy\_to\_coverage\_regression.tsv}).
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{rlll}
+\hline
+$\rho$ & Alu & L1 & SVA\\
+\hline
+0 & 8.4 (6.2--9.8), 8.0 & 6.6 (3.3--8.7), 6.0 & 0 (0--6.4), 1.7\\
+2 & 9.8 (8.6--10.8), 9.0 & 7.7 (5.7--9.4), 6.9 & 3.7 (1.3--8.0), 3.8\\
+5 & 11.1 (10.1--12.0), 10.0 & 8.7 (6.8--10.3), 7.7 & 5.6 (2.5--9.3), 5.3\\
+10 & 12.4 (11.4--13.3), 11.3 & 9.6 (7.7--11.3), 8.6 & 7.6 (4.0--10.9), 6.8\\
+20 & 14.0 (13.0--15.2), 13.0 & 10.7 (8.3--12.6), 9.9 & 9.9 (5.6--13.2), 8.9\\
+40 & 15.7 (14.4--17.5), 15.2 & 11.9 (8.8--14.3), 11.5 & 12.7 (7.8--16.3), 11.8\\
+\hline
+\end{tabular}
+\caption{Coverage $x^*$ (fold) that maximises ONT-only singletons per
+unit cost, against the fixed cost $\rho=c_0/c_1$ in coverage units.
+Weibull fit with 95\% bootstrap interval, then the Hill fit.
+\texttt{results/phase2b/optimal\_depth.tsv}.}\label{tab:opt}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{../results/phase2b/optimal_depth.png}
+\caption{Top: share of the plateau singleton rate against coverage, per
+family, with binned observations and the three fits. Bottom: $x^*$
+against $\rho$ (left axis coverage, right axis depth proxy).}\label{fig:opt}
+\end{figure}
+
+The reviewer's check is reproduced. For Alu, the 6--9 proxy bin
+(mean proxy 8.5) has rate ratio 0.76 against the plateau, or 0.090 per
+unit of proxy. At proxy 17 the plateau gives $1/17=0.059$. The Weibull
+fit gives 0.083 at proxy 9 and 0.058 at proxy 17
+(\texttt{results/phase2b/optimal\_depth\_reviewer\_check.tsv}). So with
+no fixed cost, singletons per unit of sequencing are about 1.4 times
+higher at proxy 9 than at proxy 17. With $\rho=10$, sequencing every
+genome at $30\times$ costs 1.5 (Alu), 1.8 (L1) and 1.7 (SVA) times as
+much per singleton as sequencing at $x^*$.
+
+The curve is measured for one genome sequenced at depth $x$ and called
+jointly with a cohort that is mostly deep (median proxy 15). It holds
+for a genome added to such a cohort. It does not give the yield of a
+cohort in which all genomes are shallow. There, sites with two or more
+carriers are also lost at discovery, the merge across samples changes,
+and genotyping has fewer deep carriers to learn from. The curve is
+also for singletons only, and per class only through the family.
+
+%=====================================================================
+\section{Size of the correction in the 1KG-ONT-Vienna data}\label{sec:size}
+
+\paragraph{Targets.} The script
+\texttt{scripts/phase2b\_correction\_size.py} applies
+Proposition~\ref{prop:corr} with nested $\pi(k)=1-(1-r)^k$,
+$r=\pi(1)\in[0.5,1]$, to the ONT-only spectrum of the 908 phased
+genomes, per family (Proposition~\ref{prop:split}(2)). There are three
+targets: the yield of one more genome ($\hat Y_\pi$), growth at $t=1$
+(GT), and growth at $t=8$ (SGT on the corrected discovery spectrum).
+The naive ONT-only yields are 8.60 (Alu), 2.40 (L1) and 1.44 (SVA) sites
+per genome. Panel-seeded sites are a separate one-stage target
+(Proposition~\ref{prop:split}(1)) with naive yields 0.48, 0.11 and 0.06.
+They add nothing to catalogue growth.
+
+\paragraph{Bounds on $\pi(1)$.} The phase4d analysis compares the
+ONT-only singletons of the cohort with the number expected if every
+genome were at plateau depth (proxy 15 or more,
+\texttt{results/phase4d/shortfall\_ont\_only.tsv}). The shortfall $s$ is
+$7.8\%$ (95\% interval 5.5 to 10.1) for Alu, $2.7\%$ ($-1.3$ to 6.2) for
+L1 and $5.4\%$ (0.7 to 10.1) for SVA. It counts only the loss from
+shallow genomes and not the loss at plateau depth, so $\pi(1)\le1-s$.
+We call $1-s$ the depth-only bound. The correction at this bound is the
+smallest correction that agrees with the depth data. With a plateau of
+proxy 10 or more, the Alu shortfall is $3.8\%$. A $g$-adjusted bound
+divides $1-s$ by $1-s_g$, where $s_g$ is the depth-only shortfall of
+heterozygous genotype calls at panel-seeded sites with $K>20$. The
+doubleton shortfall (Alu $5.0\%$, 2.1 to 8.0) is larger than nesting
+with $r=0.92$ predicts ($0.6\%$), which points to genotype loss at low
+depth in addition to discovery loss.
+
+\paragraph{Naive intervals.} The naive statistics get a genome
+bootstrap with 2000 replicates, as in
+Proposition~\ref{prop:yield}(d): the statistic is split over genomes,
+the genomes are resampled, and a normal site term is added. For the
+Alu yield the bootstrap SE is $1.71\%$ of the estimate, of which the
+site term is $1.13\%$ and the genome split $1.75\%$ (the two parts are
+not additive because the split is resampled). The literal column
+bootstrap (500 replicates) has mean 4.00 against the estimate 8.60,
+because a genome drawn twice turns its singletons into doubletons. The
+delete-one-genome jackknife SE is close to the bootstrap SE for the
+yield ($1.55\%$ for Alu) but much larger for GT and SGT ($6.5\%$ and
+$18.9\%$ against $2.2\%$ and $6.2\%$). Its expectation is biased upward
+(Efron--Stein).
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{lllll}
+\hline
+ & & Alu & L1 & SVA\\
+\hline
+depth-only bound & $\pi(1)$ & 0.922 (0.899--0.945) & 0.973 (0.938--1) & 0.946 (0.899--0.993)\\
+ & yield & $+3.9\%$ (2.8--5.0) & $+1.1\%$ (0--2.6) & $+2.0\%$ (0.3--3.8)\\
+ & GT, $t=1$ & $+5.9\%$ & $+1.7\%$ & $+1.7\%$\\
+ & SGT, $t=8$ & $+11.6\%$ & $+1.2\%$ & $+1.1\%$\\
+$g$-adjusted bound & $\pi(1)$, yield & 0.927, $+3.6\%$ & 0.985, $+0.7\%$ & 0.961, $+1.5\%$\\
+$\pi(1)=0.8$ & yield & $+9.9\%$ & $+8.2\%$ & $+7.4\%$\\
+ & GT, $t=1$ & $+14.5\%$ & $+10.9\%$ & $+8.2\%$\\
+ & SGT, $t=8$ & $+25.3\%$ & $+11.7\%$ & $+6.1\%$\\
+naive 95\% half-width & yield & $3.3\%$ & $4.7\%$ & $5.9\%$\\
+ & GT, $t=1$ & $4.4\%$ & $6.4\%$ & $7.9\%$\\
+ & SGT, $t=8$ & $12.3\%$ & $17.3\%$ & $19.4\%$\\
+outside genomes & yield & $-2.1\%$ & $-1.3\%$ & $-2.0\%$\\
+\hline
+\end{tabular}
+\caption{Correction (corrected over naive, minus 1) of the ONT-only
+statistics. Intervals for the bound come from the shortfall interval.
+The last row is the over-statement of Proposition~\ref{prop:split}(4),
+data-based form. \texttt{results/phase2b/correction\_size\_bounds.tsv},
+\texttt{correction\_size\_naive\_intervals.tsv}.}\label{tab:size}
+\end{table}
+
+\paragraph{Result.} At the depth-only bound the Alu yield correction
+($+3.9\%$) is about the naive 95\% half-width ($3.3\%$). The L1 and SVA
+corrections ($+1.1\%$, $+2.0\%$) are well inside their half-widths
+($4.7\%$, $5.9\%$). The effect of the 119 outside genomes has the
+opposite sign and about the same size. At $\pi(1)=0.8$ the yield
+corrections ($+9.9\%$, $+8.2\%$, $+7.4\%$) exceed the half-widths in
+all three families. At $\pi(1)=0.9$, 0.8 and 0.7 the Alu yield
+corrections are $+5.0\%$, $+9.9\%$ and $+14.9\%$. The leading term
+$2(1-\pi(1)/\pi(2))\Phi_2/\Phi_1$ (Proposition~\ref{prop:match}(5)),
+with $\Phi_2/\Phi_1=0.25$, gives $4.6\%$, $8.4\%$ and $11.6\%$ of
+these. The rest comes from $l\ge3$. The size of the yield correction is
+set by $\pi(1)/\pi(2)$, which is $1/(2-\pi(1))$ under nesting.
+Figure~\ref{fig:size} shows the full formula against $\pi(1)$, with
+$\pi(1)/\pi(2)$ on the top axis.
+
+At $t=8$, SGT has its own error. On power-law grids with $n=908$ it
+under-estimates growth by $5.9\%$ to $10.3\%$ ($\sigma=0.3$ to 0.7,
+smallest frequency $2\times10^{-5}$) and by $11.5\%$ to $19.8\%$
+(smallest frequency $10^{-6}$). GT at $t=1$ is within $0.5\%$
+(\texttt{results/phase2b/sgt8\_own\_error.tsv}). At $t=8$ the SGT error
+is larger than the $\pi$ correction at the depth-only bound.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{../results/phase2b/correction_size.png}
+\caption{Correction of the ONT-only yield, GT and SGT statistics
+against $\pi(1)$ under nesting (full formula of
+Proposition~\ref{prop:corr}), per family. Top axis: $\pi(1)/\pi(2)$.
+Bands: genome bootstrap 95\% interval of the naive statistic. Vertical
+lines: depth-only bound and its interval.}\label{fig:size}
+\end{figure}
+
+\paragraph{Spectrum-based checks of $\pi(1)$.} Remark~\ref{rem:smooth}
+says that a shape model lets $\Phi_2,\Phi_3,\dots$ inform $\Phi_1$. We
+apply two such models (\texttt{scripts/phase2b\_chiu\_chao.py}). The
+Chiu--Chao estimator \cite{chiu2016} (Eq.~5),
+$\hat f_1=2f_2^2/(3f_3)+2f_2(f_2/(3f_3)-f_3/(4f_4))$, was derived for
+abundance data. We apply it to the incidence spectrum, which has the
+same mixture form. The second model is a power law fitted to
+$\Phi_2,\dots,\Phi_5$, which gives $\hat f_1=2\Phi_2/(1-\hat\sigma)$.
+Intervals use the genome bootstrap (2000 replicates). For the ONT-only
+spectra the observed $\Phi_1$ is $2.07$ (1.74 to 2.40), $2.28$ (1.45 to
+3.10) and $2.94$ (1.47 to 4.35) times the Chiu--Chao value for Alu, L1
+and SVA. Chiu and Chao read an observed count above their estimate as a
+sign of spurious singletons. Here a power law with the fitted
+$\hat\sigma$ (0.48, 0.68, 0.53) and no loss predicts ratios of 2.10,
+2.87 and 2.23, and each interval contains its prediction. So the excess
+comes from the heavy tail of rare sites, and the Chiu--Chao estimator
+is biased low for these spectra. The power-law ratio
+$\Phi_1/\hat f_1$, an estimate of $\pi(1)$ under that model, is $1.03$
+(0.87 to 1.18) for Alu, $0.76$ (0.43 to 1.08) for L1 and $1.23$ (0.64
+to 1.78) for SVA. These agree with the depth-only bounds, but the Alu
+interval is about seven times as wide as the interval of the bound. A
+loss of 5\% to 10\% cannot be seen in the spectrum. For the
+panel-seeded spectra, where Proposition~\ref{prop:split}(1) predicts no
+discovery loss, the Chiu--Chao ratios are 1.53 (0.88 to 2.17), 0.80
+(0.19 to 1.42) and 0.96 (0.00 to 1.91)
+(\texttt{results/phase2b/chiu\_chao\_singletons.tsv}).
+
+%=====================================================================
+\section{Measuring detection rates}\label{sec:meas}
+
+\begin{proposition}[Two call sets on the same genomes]\label{prop:cr}
+Let carried site-genome units have detection probabilities
+$(\pi_A,\pi_B)$ under call sets $A$ and $B$, drawn from a joint
+distribution over units, and let $A,B$ be independent given
+$(\pi_A,\pi_B)$. Then
+\[
+\frac{\E n_{AB}}{\E n_A}=\E\pi_B+\frac{\Cov(\pi_A,\pi_B)}{\E\pi_A},\qquad
+\Big|\frac{\Cov(\pi_A,\pi_B)}{\E\pi_A}\Big|\le\frac12\sqrt{\frac{1-\E\pi_A}{\E\pi_A}},
+\]
+and the Lincoln--Petersen estimate $n_An_B/n_{AB}$ of the number $U$ of
+units tends to $U\E\pi_A\E\pi_B/\E[\pi_A\pi_B]$. For two runs of the
+same technology ($\pi_A=\pi_B$), $\Cov=\Var(\pi)\ge0$: the naive
+sensitivity is an upper bound and the Lincoln--Petersen estimate a lower
+bound. If the call sets share reads, conditional independence fails and
+neither bound holds.
+\end{proposition}
+\begin{proof}
+$\E n_{AB}=U\E[\pi_A\pi_B]$ and $\E n_A=U\E\pi_A$. Cauchy--Schwarz:
+$|\Cov|\le\sqrt{\Var\pi_A\Var\pi_B}$, with $\Var\pi_A\le\E\pi_A(1-\E\pi_A)$
+and $\Var\pi_B\le1/4$. The limit is the ratio of expectations.
+\end{proof}
+
+\begin{proposition}[Selection on catalogue membership]\label{prop:sel}
+In the nested model with $N$ cohort genomes, for a carrier $i$ of site
+$j$,
+\[
+\Pr(D_{ij}=1\mid Z_{ij}=1,C_j=1)=\frac{d}{1-\delta_j(1-d)(1-\theta_jd)^{N-1}}\ge d,
+\]
+which tends to $1$ as $\theta_j\to0$ when $\delta_j=1$. The same
+selection inflates $g$:
+$\Pr(G_{ij}=1\mid Z_{ij}=1,C_j=1)=\frac{g-\delta_j(g-d)Q_j}{1-\delta_j(1-d)Q_j}\ge g$,
+$Q_j=(1-\theta_jd)^{N-1}$. At sites that are in the catalogue because of
+the external source alone (e.g.\ panel-seeded sites), the rates are
+unbiased, and $\hat r=\sum K_D/\sum K_G$ over those sites is consistent
+for $r$.
+\end{proposition}
+\begin{proof}
+If $D_{ij}=1$ the site is catalogued, so
+$\Pr(D_{ij}=1,C_j=1\mid Z_{ij}=1)=d$. The site is not catalogued iff the
+external source, genome $i$ and the other $N-1$ genomes all miss it:
+probability $\delta(1-d)(1-\theta d)^{N-1}$. For $g$:
+$\Pr(G=1,C=1\mid Z=1)=g[1-\delta(1-r)Q]$, and $g(1-r)=g-d$. The
+inequality reduces to $g(1-d)\ge g-d$. Panel membership is independent
+of cohort calls.
+\end{proof}
+
+%=====================================================================
+\section{Relation to prior work}\label{sec:prior}
+
+Table~\ref{tab:prior} lists what each paper has that bears on this note,
+what it does not treat, and how much of it we read. ``Full'' means the
+whole text. ``Main text'' means without supplements. ``Abstract'' means
+only the abstract, so statements about that paper are not checked.
+Proposition and corollary numbers below are those of this note.
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{p{2.0cm}p{5.4cm}p{3.9cm}p{1.4cm}}
+\hline
+Paper & Has & Does not treat & Read\\
+\hline
+Masoero et al.\ \cite{masoero2022} & one homogeneous detection probability in a beta--Bernoulli process. different rates in pilot and follow-up (their Prop.~3). numerical optimum of depth and sample size under a budget & genotype- or genome-dependent rates. two-stage catalogues. validation. stopping. populations & full (arXiv v3)\\
+Ionita-Laza, Laird \cite{il2010} & beta model of frequencies, fitted by maximum likelihood. per-chromosome calling probability given Poisson depth (at least $k$ error-free reads). expected discoveries for one-stage calling, the same for all genomes. missed variants $E_{N,\infty}-E_{N,\lambda}$ and new variants $\Delta_{N,\lambda}(t)$, $\Delta_{N,\infty}(t)$ from the fitted model. numerical optimum of depth and sample size under linear and log cost (more genomes at lower depth). replication probability. pooled discoveries over populations compared with single-population estimates & nonparametric estimators. per-genome depth as a variance term. two-stage catalogues (they advise confirming singletons by genotyping but do not model it). false calls (assumed negligible). an allocation rule over populations & full (copy supplied with the project)\\
+Orlitsky et al.\ \cite{osw2016} & smoothed GT estimators and error bounds & detection error & definitions, Table 1, Sec.~6.2\\
+Raghunathan et al.\ \cite{rvz2017} & unseen estimation from several populations by histogram (linear programme) fits. numerical allocation of new samples over populations & detection error & full\\
+Shen et al.\ \cite{shen2024} & Bayesian nonparametric prediction of new variants across two heterogeneous populations. follow-up allocation & detection error & main text\\
+Colombi et al.\ \cite{colombi2026} & confidence intervals for the largest unseen probability. sequential stopping. robustness to contamination by spurious rare categories (simulated) & missed carriers. two-stage catalogues & main text\\
+Nielsen et al.\ \cite{nielsen2004}, Clark et al.\ \cite{clark2005} & correction of SNP frequency spectra for ascertainment in a discovery panel & unseen-site extrapolation & abstract only$^{a}$\\
+Han et al.\ \cite{han2014} & bias of call-based spectra at low coverage: single-sample calling over-estimates rare variants, multisample calling under-estimates them, direct likelihood estimation is unbiased & unseen-site extrapolation & abstract only$^{a}$\\
+Chiu, Chao \cite{chiu2016} & estimate of the singleton count from $f_2,f_3,f_4$ when singletons are spurious (their Eq.~5, from a Good--Turing argument). observed minus estimated singletons as a sign of sequencing error. rarefaction and diversity profiles & lost singletons (count too low). incidence data & main text\\
+Willis \cite{willis2016} & ratio models for $f_{j+1}/f_j$, $j\ge2$, that predict $f_1$. statement that richness estimation without reliable singletons has very large variance & lost singletons. incidence data & full (arXiv v1)\\
+Gravel \cite{gravel2014}, Zou et al.\ \cite{zou2016} & discovery-rate prediction from the spectrum & detection error & abstract\\
+\hline
+\end{tabular}
+\caption{Prior work. ``Does not treat'' is relative to the questions of
+this note and, for papers not read in full, to the parts we read.
+$^{a}$Full text not obtained. The Europe PMC full-text service
+returned server error 500 for PMC1448751 (Nielsen), PMC1310637 (Clark)
+and PMC3935184 (Han). NCBI E-utilities returned the abstracts only.
+The publisher sites and the PMC web site were not reachable from our
+environment.}\label{tab:prior}
+\end{table}
+
+\paragraph{Status of each result.}
+\begin{itemize}
+\item Propositions~\ref{prop:inv} and \ref{prop:targets}: the thinning
+of \cite{masoero2022} without the prior. The per-site targets of
+Proposition~\ref{prop:targets} are the per-site forms of $\Delta_{N,\lambda}$
+and $\Delta_{N,\infty}$ in \cite{il2010}. Elementary.
+\item Proposition~\ref{prop:resc}: the nonparametric GT counterpart of
+the missed and new variant counts of \cite{il2010}, which that paper
+computes from a fitted beta model. Only the nonparametric form is
+possibly new. Elementary.
+\item Proposition~\ref{prop:geno}, Corollary~\ref{cor:het},
+Proposition~\ref{prop:depth}: \cite{il2010} model calling per
+chromosome with Poisson depth averaged over locations, which already
+makes heterozygous and homozygous carriers differ. Per-genome rates and
+the variance term of Proposition~\ref{prop:depth}(b) were not found in
+the papers we read.
+\item Proposition~\ref{prop:follow}: Proposition 3 of \cite{masoero2022}
+and $\Delta_{N,\lambda}(t)$ of \cite{il2010} with these rates.
+\item Two-stage results (Propositions~\ref{prop:law} to \ref{prop:lp},
+Corollary~\ref{cor:pl}, Remark~\ref{rem:r09}): dividing by the
+ascertainment probability given the count is the form of the SNP
+ascertainment correction \cite{nielsen2004,clark2005}. \cite{han2014}
+show that call-based spectra are biased at low coverage. \cite{il2010}
+advise confirmation by genotyping but do not model it. Possibly new: the
+combination with unseen-site extrapolation, that is the weights
+$a_l(t)/\pi(l)$, the naive bias for any $\pi$, the power-law
+non-identifiability, and the identification of $\pi$ from genomes with
+assemblies. Each step is elementary. We could read only the abstracts
+of \cite{nielsen2004,clark2005,han2014} (Table~\ref{tab:prior}, note
+$a$) and did not survey the SNP ascertainment literature further, so
+these labels are provisional.
+\item Proposition~\ref{prop:split}: the split follows from
+Proposition~\ref{prop:corr}. Proposition~\ref{prop:match}: the
+correction $(\hat s-\hat m)/(1-\hat m)$ is the usual correction of an
+observed share for a known misclassification rate. The estimating
+equation is a Horvitz--Thompson sum. Both are elementary.
+\item Remark~\ref{rem:smooth}: \cite{chiu2016} and \cite{willis2016}
+estimate the singleton count from $f_2,f_3,\dots$ under a shape
+assumption, for spurious singletons. Proposition~\ref{prop:nonid} is
+the nonparametric statement that without such an assumption the
+spectrum cannot do this for lost singletons. The Willis note says the
+same about the variance. Section~\ref{sec:size} shows that for these
+spectra the Chiu--Chao estimate is driven by the heavy tail.
+\item Section~\ref{sec:ht}: Horvitz--Thompson weighting is standard.
+Corollary~\ref{cor:oner} and Proposition~\ref{prop:trunc} are elementary
+consequences.
+\item Proposition~\ref{prop:fp}: \cite{il2010} assume false calls are
+negligible. \cite{colombi2026} simulate contamination by spurious
+categories. \cite{han2014} discuss calling errors at low coverage. The
+GT formulas are elementary.
+\item Proposition~\ref{prop:plain}, Corollary~\ref{cor:emul}:
+elementary. Not found in the papers we read.
+\item Proposition~\ref{prop:ge}: the closed form is not in \cite{il2010},
+which optimises numerically. Elementary.
+\item Proposition~\ref{prop:yield}: expected singletons over sample size
+as the next-sample yield is classical. The conservative bootstrap and the
+$\pi$-weighted form are elementary.
+\item Proposition~\ref{prop:stop}: elementary and conservative.
+\cite{colombi2026} give a sequential rule without detection error.
+\item Proposition~\ref{prop:alloc}: part (a) is a closed-form
+rare-variant counterpart of the numerical optimum of \cite{il2010}, whose
+cost and calling models differ. We did not compare with their figures.
+\cite{rvz2017} and \cite{shen2024} allocate over populations
+numerically and without detection error. Part (d) was not found in the
+papers we read.
+\item Proposition~\ref{prop:cr}: the standard heterogeneity bias of
+two-sample capture--recapture. We did not survey that literature.
+Proposition~\ref{prop:sel}: an elementary selection effect.
+\end{itemize}
+
+%=====================================================================
+\section{Simulation checks}\label{sec:sim}
+
+\paragraph{Runs.} The command
+\texttt{OMP\_NUM\_THREADS=1 python3 scripts/sim/run\_checks.py --reps 1000 --procs 2 --seed-offsets 0,1000}
+runs every check under two independent seed sets (offsets 0 and 1000
+added to every Monte Carlo seed). The full run took 8.0 minutes on 2
+cores. Check R2 was later corrected and rerun (50 s), and checks R11 and
+R12 were added and run on their own (1 s and 9 s). Check R13 was added
+after the second review and run on its own (17 minutes on 2 cores). Its
+646 rows follow the other rows. The stored file
+\texttt{results/phase2/sim\_checks.tsv} has 1{,}384 rows. R11 has no random
+draws, so it is stored for seed set 0 only. A single full rerun of the
+current script gives the same values, with R11 written twice (1{,}402
+rows) and a different row order. Each seed set has 41 independent replicate sets (distinct base
+seeds, listed in the \texttt{draw\_id} column). Rows with the same
+\texttt{draw\_id} come from the same replicates and are correlated.
+
+\paragraph{Scenario.} The base scenario is simulated, not fitted:
+allele-frequency density $\propto p^{-1-\sigma}$, $\sigma=0.5$, on
+$[2\times10^{-5},0.995]$, 96{,}420 sites, $n=908$, $d=0.6$, $g=0.99$,
+panel $P=44$, giving about 22{,}800 catalogue sites. Checks R8 to R10 use
+the 908 observed median depths
+(\texttt{results/phase1/vienna\_sample\_depth.tsv}) and assumed rate
+curves $d_{\rm het}(x)=0.85(1-e^{-x/10})$, $d_{\rm hom}(x)=0.85(1-e^{-2x/10})$,
+$g_{\rm het}(x)=0.99(1-e^{-x/3})$, $g_{\rm hom}(x)=0.99(1-e^{-2x/3})$.
+These curves are not measured. Check R9 is a deliberately misspecified
+world: stage 1 and stage 2 independent given carrier status (not
+nested), external entry from the panel and from 119 further genomes,
+false genotypes at rate $2\times10^{-5}$ per genome and site, and 0.3
+false sites per genome. Check R12 uses the base frequencies with four
+ascertainment functions. The first is nested with $r=0.606$. The
+second has $\pi(1)=0.05$, $\pi(2)=0.6$, $\pi(3)=0.9$ and $\pi(k)=1$ for
+$k\ge4$. The third is SVarp-like, with $\pi(1)=0$ and $\pi(k)=1$ for
+$k\ge2$. The fourth is the second with $g=0.9$. It uses 40 truth genomes for Proposition~\ref{prop:ident}.
+Check R13 uses power-law frequencies with $\sigma=0.5$, 0.65 and 0.55
+(Alu, L1, SVA, rounded from the fits of Section~\ref{sec:size}), scaled
+so that the expected number of genotyped latent singletons is 7{,}950,
+1{,}930 and 1{,}250. The 40 truth genomes are the phased genomes with
+HPRC release~2 assemblies, at their observed depths. The setup is given
+after Proposition~\ref{prop:yield}.
+
+\paragraph{Summary.} ``$|z|$'' is the largest
+$|(\text{simulated}-\text{theory})/\text{MC SE}|$ over the rows of a
+result and both seed sets. ``rel'' is a relative error against an exact
+numerical value. Each seed set has 144 rows that test an exact statement
+by Monte Carlo. The largest $|z|$ is 2.40 in seed set 0 (R4.P13,
+emulated naive prediction, $n=100$) and 2.46 in seed set 1000 (R2.P5,
+$\E\Phi_1$ with random depths). 7 and 9 rows exceed 2, against about 7
+expected by chance. No row exceeds 2 in both seed sets. Four of the 9
+rows in seed set 1000 come from one R12 replicate set (SVarp-like case,
+rel $-0.2\%$).
+
+\paragraph{Row identifiers.} The \texttt{result\_id} column keeps the
+numbering of the first version of this note. The tables below give the
+current number and the row identifier.
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{p{1.3cm}p{1.3cm}p{3.3cm}p{6.6cm}}
+\hline
+Result & Rows & Assumption & Simulation check\\
+\hline
+P\ref{prop:inv} & R1.P1 & i.i.d.\ genomes. per-site rate & $|z|\le1.53$ (SGT at $t=0.12,1,3$. LP at $t=1$. SD ratio)\\
+P\ref{prop:targets} & R1.P2 & homogeneous $\phi,\phi'$ & $|z|\le1.06$. $\E U^{\rm obs}/\E U^{\rm true}=0.823$ at $\phi=0.6$\\
+P\ref{prop:resc} & R1.P3 & known $\phi$. (2) Poisson & (1) rel $0$. (2) rel $3.4\times10^{-4}$. $|z|\le2.26$\\
+P\ref{prop:geno}, C\ref{cor:het} & R2.P4, R2.C1 & HWE. rates $a,b$ & $|z|\le2.09$. with $a$: rel $\le3.0\times10^{-4}$. carrier average $-16.0\%$, $-3.1\%$\\
+P\ref{prop:depth} & R2.P5, R2.P5b & fixed or i.i.d.\ $\phi_i$ & $|z|\le2.46$. binomial approx.\ rel $2.8\times10^{-5}$. $\Var S$ exact 2315 vs MC 2304 and 1999 ($z=-0.06$, $-1.78$). the independent-sites value 1605 is 25\% to 44\% too low. homogeneous check $z=-2.04$, $+1.96$ (4000 replicates)\\
+P\ref{prop:follow} & R2.P6 & Poisson, rare sites & $|z|\le0.92$. approx.\ rel $2.6\times10^{-4}$\\
+\hline
+\end{tabular}
+\caption{One-stage and heterogeneous detection. Row identifiers refer to
+\texttt{results/phase2/sim\_checks.tsv}.}\label{tab:summary}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{p{1.3cm}p{1.3cm}p{3.3cm}p{6.6cm}}
+\hline
+Result & Rows & Assumption & Simulation check\\
+\hline
+P\ref{prop:law} & R3.P7, R12.pi & (A1) & nested, independent, panel: $|z|\le2.31$. $\E\Phi^{\rm obs}_k=\pi(k)\E\Phi^{\rm lat}_k$, four $\pi$: $|z|\le2.28$\\
+P\ref{prop:cat} & R3.P8 & nested & size, new, rescued, final counts: $|z|\le1.93$\\
+P\ref{prop:corr} & R3.P9, R12.pi, R12.yield & (A1), (A2), $\pi$ known & nested thinning (part 5): $|z|\le1.95$. $\hat G_t$ MC vs exact $|z|\le2.11$. $\E\hat G_t$ vs catalogue growth rel $\le3.2\times10^{-4}$ (four $\pi$, $t=0.122,0.5$). naive GT $-27.6\%$, $-30.8\%$ (nested), $-94.9\%$, $-103.5\%$ ($\pi(1)=0.05$), $-105.9\%$, $-122.5\%$ ($\pi(1)=0$). $\E\hat Y_\pi$ vs next-genome growth rel $\le6.6\times10^{-4}$\\
+P\ref{prop:ident} & R12.id & (A1), (I1), (I2). 40 truth genomes & SVarp-like: $\hat\pi(1)=0$, growth with $\hat\pi$ within $0.4\%$. $\pi(1)=0.05$: $\hat g$ unbiased. SD of $\hat\pi(2)$ 0.75 to 0.85 ($g=0.99$), 0.20 to 0.21 ($g=0.9$). growth with $\hat\pi$ $-9.5\%$ to $-14.5\%$ ($g=0.99$), $-2.8\%$ to $-7.0\%$ ($g=0.9$)\\
+P\ref{prop:match} & R13.m, R13.pi & 40 truth genomes. known curve shape & $\hat m$ within $0.002$ of $m$. bias of $\hat\pi(1)$ $-0.042$ to $+0.010$. bootstrap coverage 0.895 to 0.960. $m$ twice as large for rare pairs: bias $-0.12$, coverage 0.02, 0.04\\
+P\ref{prop:naive} & R3.P10 & nested, $\delta=1$ & naive SGT $-27.6\%$, $-34.2\%$, $-43.4\%$ ($t=0.12,1,3$). closed forms rel $\le1.8\times10^{-4}$. corrected SGT rel $3\times10^{-4}$ ($t\le1$), $-4.3\%$ ($t=3$, SGT bias)\\
+C\ref{cor:pl} & R3.C2 & pure power law & $0.736$ vs $r^{1-\sigma}=0.778$ (frequency cut-offs)\\
+R\ref{rem:r09} & R11.r09 & pure power law & grid vs formula: bias larger by 0.8 to 4.1 points at $r=0.9$, $t\le3$\\
+P\ref{prop:nonid} & R3.P11 & Poisson process. power law & quadrature rel $<10^{-13}$. $|z|\le2.11$. one-stage LP 5534, naive GT 5537, truth 8410\\
+P\ref{prop:lp} & R3.P12 & $r$ known & rel $7\times10^{-12}$ (noise-free input)\\
+P\ref{prop:ht} & R8.HT, R8.HTvar, R8.P9a, R8.HTest & (H1) to (H3). observed depths & $|z|\le1.86$. variance 2708 vs MC 2693 and 2471 ($|z|\le1.19$). per-sample spectrum $|z|\le1.71$. estimated $r(x,\gamma)$ rel $\le7\times10^{-4}$. naive $\Phi_1$ $-20.5\%$, GT(1) $-27.4\%$\\
+C\ref{cor:oner} & R8.oneR & Poisson. het carriers & pooled $\hat r=0.70$ vs 0.67: $\Phi_1$ $-1.9\%$, GT(1) $-2.4\%$ to $-2.5\%$ with label. $-0.6\%$ to $-1.2\%$ with $\delta=1$. het-weighted and median-depth $r$: rel $\le1\times10^{-3}$\\
+P\ref{prop:trunc} & R8.HTtrunc & $\pi_{\min}=0.3$ & $|z|\le2.04$. $0.26\%$ of sites truncated. bias rel $\le4\times10^{-4}$\\
+P\ref{prop:fp} & R9.mis & misspecified world & per replicate: 272 false sites, 474 false genotypes, 138 false sites with a call, 204 true sites with no call\\
+\hline
+\end{tabular}
+\caption{Two-stage results.}
+\end{table}
+
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{p{1.3cm}p{1.3cm}p{3.3cm}p{6.6cm}}
+\hline
+Result & Rows & Assumption & Simulation check\\
+\hline
+P\ref{prop:plain} & R4.P13, R10.P13 & none (design-based) & closed form rel $0$. $|z|\le2.40$. Bernoulli design exact on the R9 matrix ($|z|\le1.69$). fixed-size remainder 4.041 ($n=454$), 0.5455 ($n=800$), rel $-1.1\times10^{-3}$ vs $A_{(2)}$ form. $t>1$ remainder $-1.5\times10^{91}$, $-1.9\times10^{103}$. SGT $-10\%$ ($n=100$), $-1.1\%$ ($n=250$)\\
+C\ref{cor:emul} & R4.C3 & nested. per-sample calls & emulated naive $-28.2\%$, $-15.0\%$, $-6.7\%$. emulated corrected equals one-stage SGT bias ($-14.0\%$ vs $-14.2\%$ at $n=100$)\\
+P\ref{prop:ge} & R5.P14 & one-stage, homogeneous $d$ & aggregate rel $\le3.4\times10^{-4}$. classes $\le4.5\times10^{-3}$. $|z|\le1.53$. het-rate rule rel $4\times10^{-5}$. carrier-average rule 121 vs 165\\
+P\ref{prop:yield} & R6.P15, R8.yield, R12.yield, R13.yield & (a) per-sample calls. (d) $\pi$ known & $|z|\le1.17$. plug-in vs next-genome yield rel $6.4\times10^{-4}$. bootstrap coverage 0.991, 0.994 (normal), 0.988, 0.997 (percentile). naive $\Phi^{\rm obs}_1/n$ $-26.4\%$. (d) with $\hat\pi$ (R13.yield): bias $-0.5\%$ to $+2.3\%$, coverage 0.92 to 0.985, cohort-only bootstrap 0.50 to 0.915\\
+P\ref{prop:stop} & R6.P16 & class $\theta\ge f_0$ & bound holds. stop $n$ from bound / true $=2.9$, $2.2$, $1.8$. LP plug-in $+7.1\%$, $-13.6\%$, $+5.6\%$\\
+P\ref{prop:alloc} & R6.P17 & Poisson. one $d(x)$ & optimum $x^*=16.5=\arg\max d/c$ on a $0.5$ grid. yield ratio $1\pm10^{-9}$. singletons $|z|\le2.03$. part (d) not simulated\\
+P\ref{prop:cr} & R7.P18 & independence given $(\pi_A,\pi_B)$ & $|z|\le1.26$. LP limit rel $\le1.1\times10^{-4}$. naive sensitivity $+2.3\%$, $-2.1\%$, $+12.3\%$. LP $N$ $-2.2\%$, $+2.1\%$, $-10.9\%$\\
+P\ref{prop:sel} & R7.P19, R7.P19g & nested & $|z|\le0.85$. $0.879$ for $\theta<1/N$ ($d=0.6$). $g$-inflation $|z|\le1.56$: pooled $0.9902$, $\theta<1/N$ $0.997$ ($g=0.99$)\\
+\hline
+\end{tabular}
+\caption{Validation, design and measurement.}
+\end{table}
+
+\paragraph{Misspecified run (R9).} The world of R9 breaks nesting, has
+two external sources and has false calls. The relative errors below are
+for $\Phi^{(d)}_1$ and for new catalogue sites from $m=111$ and $m=908$
+further genomes, with ranges over the two seed sets.
+\begin{itemize}
+\item Naive: $-20.0\%$, $-12.1\%$, $-21.3\%$ to $-21.5\%$.
+\item Nested one-$r$ correction with $\delta=1$: $+1.6\%$, $+13.1\%$ to
+$+13.2\%$, $+10.0\%$ to $+10.1\%$.
+\item Horvitz--Thompson with external label and estimated $r(x,\gamma)$:
+$+0.03\%$ to $+0.05\%$, $-0.13\%$ to $-0.30\%$, $-0.45\%$ to $-0.57\%$.
+\item Per-sample discovery spectrum: $+2.5\%$, $+2.8\%$ to $+3.0\%$,
+$+3.3\%$ to $+3.5\%$, from the false sites.
+\item Oracle GT on the true discovery spectrum: within $0.1\%$.
+\end{itemize}
+The pooled $\hat r$ was 0.684 against a carrier-averaged 0.650. R9 has
+no general-$\pi$ estimator, because its data include per-sample calls.
+
+\clearpage
+%=====================================================================
+\section{What must be measured}\label{sec:measure}
+
+Catalogue extrapolation depends on the ascertainment function $\pi$,
+and the spectrum cannot supply it (Proposition~\ref{prop:corr},
+remark (ii), and Proposition~\ref{prop:nonid}). Per-sample discovery
+calls are not in the released files. Needed:
+\begin{enumerate}
+\item The classes of Proposition~\ref{prop:ident} for genomes with
+assemblies that were not used to build the catalogue: insertions in each
+genome's own assembly that are catalogued and genotyped, catalogued and
+not genotyped, or not catalogued, by $K_{-i}$.
+\item Done: none of the 40 HPRC-matched genomes is named in the
+assembly panel, and 41 of the 42 shared genomes are outside it
+(\texttt{results/phase4e/panel\_sample\_overlap\_summary.tsv}).
+\item For each truth pair, whether its site matches a panel site, so
+that $\pi_O$ is estimated on the pairs that do not
+(Proposition~\ref{prop:split}(3)). The matching error $m$ per family
+and class from certain pairs (Proposition~\ref{prop:match}), with
+locus-level matching for SVA.
+\item $g$ on common or panel-seeded sites, by depth and genotype.
+\item The variation of $\pi$ over site classes (family, length, SVA
+structure). This needs item 1 per class.
+\item The choice of cohort. With the split of
+Proposition~\ref{prop:split}, the panel no longer counts as outside.
+With the 908 phased genomes, the 530 ONT-only sites of
+Remark~\ref{rem:ext} have $K=0$, and their effect on the yield is
+$-1.3\%$ to $-2.1\%$ (Table~\ref{tab:size}). With the 967 genotyped genomes, only 60
+genomes remain outside.
+\item The per-genome depth distribution. Done: the depth curve of
+ONT-only singletons is measured (Section~\ref{sec:design}, measured
+curve), for a genome added to a deep cohort.
+\item If they can be obtained, the per-sample call sets of Sniffles,
+Delly and SVarp. These allow Section~\ref{sec:ht}.
+\end{enumerate}
+
+\begin{thebibliography}{99}
+\bibitem{schloissnig2025} S.~Schloissnig et al. Structural variation in
+1,019 diverse humans based on long-read sequencing. \emph{Nature}
+644:442--452, 2025. doi:10.1038/s41586-025-09290-7.
+\bibitem{masoero2022} L.~Masoero, F.~Camerlenghi, S.~Favaro,
+T.~Broderick. More for less: predicting and maximizing genetic variant
+discovery via Bayesian nonparametrics. arXiv:1912.05516v3.
+\bibitem{il2010} I.~Ionita-Laza, N.~M.~Laird. On the optimal design of
+genetic variant discovery studies. \emph{Stat.\ Appl.\ Genet.\ Mol.\
+Biol.} 9(1):Article 33, 2010. doi:10.2202/1544-6115.1581.
+\bibitem{osw2016} A.~Orlitsky, A.~T.~Suresh, Y.~Wu. Optimal prediction
+of the number of unseen species. \emph{PNAS} 113:13283--13288, 2016.
+doi:10.1073/pnas.1607774113. arXiv:1511.07428 (read: estimator
+definitions, Table 1, Section 6.2).
+\bibitem{gravel2014} S.~Gravel. Predicting discovery rates of genomic
+features. \emph{Genetics} 197:601--610, 2014.
+doi:10.1534/genetics.114.162149.
+\bibitem{zou2016} J.~Zou et al. Quantifying unobserved protein-coding
+variants in human populations provides a roadmap for large-scale
+sequencing projects. \emph{Nat.\ Commun.} 7:13293, 2016.
+doi:10.1038/ncomms13293.
+\bibitem{rvz2017} A.~Raghunathan, G.~Valiant, J.~Zou. Estimating the
+unseen from multiple populations. arXiv:1707.03854, 2017.
+\bibitem{colombi2026} A.~Colombi, M.~Beraha, A.~Painsky, S.~Favaro.
+Confidence intervals for maximum unseen probabilities, with application
+to sequential sampling design. arXiv:2601.20320, 2026.
+\bibitem{nielsen2004} R.~Nielsen, M.~J.~Hubisz, A.~G.~Clark. Reconstituting
+the frequency spectrum of ascertained single-nucleotide polymorphism
+data. \emph{Genetics} 168(4):2373--2382, 2004.
+doi:10.1534/genetics.104.031039.
+\bibitem{clark2005} A.~G.~Clark, M.~J.~Hubisz, C.~D.~Bustamante,
+S.~H.~Williamson, R.~Nielsen. Ascertainment bias in studies of human
+genome-wide polymorphism. \emph{Genome Res.} 15(11):1496--1502, 2005.
+doi:10.1101/gr.4107905.
+\bibitem{han2014} E.~Han, J.~S.~Sinsheimer, J.~Novembre. Characterizing
+bias in population genetic inferences from low-coverage sequencing data.
+\emph{Mol.\ Biol.\ Evol.} 31(3):723--735, 2014. doi:10.1093/molbev/mst229.
+\bibitem{chiu2016} C.-H.~Chiu, A.~Chao. Estimating and comparing
+microbial diversity in the presence of sequencing errors. \emph{PeerJ}
+4:e1634, 2016. doi:10.7717/peerj.1634.
+\bibitem{willis2016} A.~Willis. Species richness estimation with high
+diversity but spurious singletons. arXiv:1604.02598, 2016.
+\bibitem{shen2024} Y.~Shen, L.~Masoero, J.~G.~Schraiber, T.~Broderick.
+Double trouble: predicting new variant counts across two heterogeneous
+populations. arXiv:2403.02154, 2024.
+\end{thebibliography}
+
+\end{document}

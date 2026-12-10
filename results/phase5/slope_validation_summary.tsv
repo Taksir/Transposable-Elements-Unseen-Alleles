@@ -1,0 +1,22 @@
+family	test	estimator	n_draws	observed_mean	predicted_mean	rel_err_mean	rel_err_sd	rel_err_p2_5	rel_err_p97_5	note
+Alu	A_increment_600_to_900_from_300	gravel_hi	200	2999.48	3074.80953	0.02591	0.10081	-0.21566	0.18524	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+Alu	A_increment_600_to_900_from_300	gravel_lo	200	2999.48	2889.73382	-0.03579	0.10865	-0.2609	0.1541	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+Alu	A_increment_600_to_900_from_300	sgt_b	200	2999.48	2803.82875	-0.06445	0.05318	-0.1753	0.05279	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+Alu	A_increment_600_to_900_from_300	sgt_p	200	2999.48	2430.44965	-0.18902	0.04697	-0.2845	-0.09798	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+Alu	A_increment_600_to_900_from_300	zou	200	2999.48	2870.76355	-0.04204	0.06152	-0.16618	0.08084	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+Alu	B_yield_at_908_from_454	sgt_b_two_chords (GT below t=1, SGT-b above)	200	8.94383	8.6794	-0.02957	0.02503	-0.07858	0.02384	observed = Y1 = Phi1/908 of the full cohort (fixed); draws differ only in the 454-genome subset
+Alu	B_yield_at_908_from_454	zou_chord_t0.8_to_1.2	200	8.94383	8.74181	-0.02259	0.02712	-0.07776	0.02566	observed = Y1 = Phi1/908 of the full cohort (fixed); draws differ only in the 454-genome subset
+L1	A_increment_600_to_900_from_300	gravel_hi	200	814.18	826.28473	0.01636	0.12563	-0.22775	0.2493	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+L1	A_increment_600_to_900_from_300	gravel_lo	200	814.18	772.02833	-0.0504	0.12609	-0.28216	0.21535	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+L1	A_increment_600_to_900_from_300	sgt_b	200	814.18	761.06938	-0.06384	0.08108	-0.21112	0.11083	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+L1	A_increment_600_to_900_from_300	sgt_p	200	814.18	646.34426	-0.20501	0.06986	-0.33224	-0.05893	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+L1	A_increment_600_to_900_from_300	zou	200	814.18	766.45225	-0.05718	0.08031	-0.20774	0.09449	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+L1	B_yield_at_908_from_454	sgt_b_two_chords (GT below t=1, SGT-b above)	200	2.47467	2.41653	-0.02349	0.04285	-0.10396	0.05832	observed = Y1 = Phi1/908 of the full cohort (fixed); draws differ only in the 454-genome subset
+L1	B_yield_at_908_from_454	zou_chord_t0.8_to_1.2	200	2.47467	2.41357	-0.02469	0.04098	-0.10995	0.05571	observed = Y1 = Phi1/908 of the full cohort (fixed); draws differ only in the 454-genome subset
+SVA	A_increment_600_to_900_from_300	gravel_hi	200	455.965	467.30625	0.02766	0.14159	-0.26729	0.24272	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+SVA	A_increment_600_to_900_from_300	gravel_lo	200	455.965	432.51068	-0.04902	0.14387	-0.33241	0.18995	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+SVA	A_increment_600_to_900_from_300	sgt_b	200	455.965	420.36438	-0.07547	0.10195	-0.2661	0.12313	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+SVA	A_increment_600_to_900_from_300	sgt_p	200	455.965	356.79031	-0.21525	0.09266	-0.3908	-0.03193	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+SVA	A_increment_600_to_900_from_300	zou	200	455.965	418.46008	-0.07973	0.09639	-0.24886	0.1127	observed = loci added going from 600 to 900 genomes; per-genome slope = increment/300
+SVA	B_yield_at_908_from_454	sgt_b_two_chords (GT below t=1, SGT-b above)	200	1.40749	1.36403	-0.03088	0.04938	-0.1262	0.07575	observed = Y1 = Phi1/908 of the full cohort (fixed); draws differ only in the 454-genome subset
+SVA	B_yield_at_908_from_454	zou_chord_t0.8_to_1.2	200	1.40749	1.34475	-0.04457	0.04107	-0.13093	0.02844	observed = Y1 = Phi1/908 of the full cohort (fixed); draws differ only in the 454-genome subset

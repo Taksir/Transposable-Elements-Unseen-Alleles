@@ -1,0 +1,7 @@
+family	origin	stratum	n_genomes	yield_mean	jackknife_se	lo	hi	interval_method
+Alu	all	ALL	908	8.9438	0.1359	8.6775	9.2101	delete-one-genome jackknife (908 deletions), point +- 1.96 SE
+Alu	ont_only	ALL	908	8.4659	0.1325	8.2061	8.7256	delete-one-genome jackknife (908 deletions), point +- 1.96 SE
+L1	all	ALL	908	2.4747	0.0664	2.3446	2.6048	delete-one-genome jackknife (908 deletions), point +- 1.96 SE
+L1	ont_only	ALL	908	2.3667	0.0641	2.2411	2.4924	delete-one-genome jackknife (908 deletions), point +- 1.96 SE
+SVA	all	ALL	908	1.4075	0.0468	1.3157	1.4993	delete-one-genome jackknife (908 deletions), point +- 1.96 SE
+SVA	ont_only	ALL	908	1.3612	0.0457	1.2717	1.4507	delete-one-genome jackknife (908 deletions), point +- 1.96 SE

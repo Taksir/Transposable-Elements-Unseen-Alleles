@@ -1,0 +1,19 @@
+key	value	formula	inputs
+plateau_cut_coverage_x	16.56911	a + b * 15 (median support 15)	phase4d/proxy_to_coverage_regression.tsv
+plateau_support10_cut_coverage_x	11.13861	a + b * 10 (median support 10)	phase4d/proxy_to_coverage_regression.tsv
+y1_cohort_mix_over_plateau_Alu	0.9263003086355821	Y1 cohort mix / Y1 plateau	phase5/loo_yield_overall_jackknife.tsv; phase5/loo_yield_by_depth_bin_jackknife.tsv
+y1_cohort_mix_over_plateau_L1	0.9728359147731739	Y1 cohort mix / Y1 plateau	phase5/loo_yield_overall_jackknife.tsv; phase5/loo_yield_by_depth_bin_jackknife.tsv
+y1_cohort_mix_over_plateau_SVA	0.9370838881491345	Y1 cohort mix / Y1 plateau	phase5/loo_yield_overall_jackknife.tsv; phase5/loo_yield_by_depth_bin_jackknife.tsv
+alu_share_of_summed_greedy_pct_budget100	77.17312893333816	100 * Alu greedy total / summed greedy total	phase6/allocation_main.tsv
+alu_share_of_summed_greedy_pct_budget500	71.77684032398113	100 * Alu greedy total / summed greedy total	phase6/allocation_main.tsv
+alu_share_of_summed_greedy_pct_budget1000	69.95877747336814	100 * Alu greedy total / summed greedy total	phase6/allocation_main.tsv
+slope_underprediction_min_pct	2.349	min |rel_err_mean| over SGT-b and Zou slope tests	phase5/slope_validation_summary.tsv
+slope_underprediction_max_pct	7.973	max |rel_err_mean| over SGT-b and Zou slope tests	phase5/slope_validation_summary.tsv
+max_abs_error_of_means_606to908_excl_sva_k2_5_pct	0.51369	max |validation_error_of_means_pct|, SVA k=2-5 excluded	phase5/new_loci_by_frequency_class_main.tsv
+trio_children_in_908_private_loci	29.0	sum over the two children of n_child_private_in_908	phase4b/child_private_in_parent.tsv
+trio_children_in_908_private_loci_in_parent	27.0	sum over the two children of n_in_either_parent	phase4b/child_private_in_parent.tsv
+forward_split_max_abs_mean_error_pct	1.529	max |rel_err_mean| over GT and SGT-b rows	phase5/validation_split_summary.tsv
+naive_bias_pct_sigma0.5_r0.90_t0.122	-5.411017051584999	100 * (R(r,t,sigma) - 1), power-law closed form	closed form in the supplement
+naive_bias_pct_sigma0.5_r0.90_t1	-7.011642494749726	100 * (R(r,t,sigma) - 1), power-law closed form	closed form in the supplement
+naive_bias_pct_sigma0.5_r0.90_t3	-9.366531837574332	100 * (R(r,t,sigma) - 1), power-law closed form	closed form in the supplement
+naive_bias_pct_sigma0.5_r0.90_t8.08	-12.633735261251955	100 * (R(r,t,sigma) - 1), power-law closed form	closed form in the supplement

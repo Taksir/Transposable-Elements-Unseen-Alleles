@@ -1,0 +1,5 @@
+quality_metric	subset	n	spearman_rho	spearman_p	pearson_r	pearson_p
+gt_missing_rate	all_908	908	-0.7349	5.4e-155	-0.4412	1.55e-44
+gt_missing_rate	excluding_3_low_depth_samples	905	-0.7323	7.777e-153	-0.4607	9.365e-49
+mean_gq_called	all_908	908	0.9832	0	0.9358	0
+mean_gq_called	excluding_3_low_depth_samples	905	0.983	0	0.9358	0

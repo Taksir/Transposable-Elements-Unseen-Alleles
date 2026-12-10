@@ -1,0 +1,15 @@
+pair	subset	n	pearson_r	spearman_rho	log_log
+median_dr_dv vs coverage_x	all	1019	0.9936	0.9898	False
+median_dr_dv vs coverage_x	all	1019	0.9916	0.9898	True
+cram_bytes vs coverage_x	all	1019	0.9696	0.955	True
+gaf_bytes vs coverage_x	all	1019	0.9671	0.9521	True
+median_dr_dv vs cram_bytes_s3	all	1019	0.9519	0.9329	True
+median_dr_dv vs gaf_bytes	all	1019	0.9516	0.9325	True
+cram_bytes_s3 vs gaf_bytes	all	1019	0.9933	0.9902	True
+median_dr_dv vs coverage_x	908	908	0.9926	0.9894	False
+median_dr_dv vs coverage_x	908	908	0.9912	0.9894	True
+cram_bytes vs coverage_x	908	908	0.97	0.9554	True
+gaf_bytes vs coverage_x	908	908	0.9677	0.9523	True
+median_dr_dv vs cram_bytes_s3	908	908	0.9516	0.9328	True
+median_dr_dv vs gaf_bytes	908	908	0.9514	0.932	True
+cram_bytes_s3 vs gaf_bytes	908	908	0.9936	0.9905	True

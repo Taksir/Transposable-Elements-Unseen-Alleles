@@ -1,0 +1,5 @@
+family	n_sites	n_sites_k_differs	sum_abs_diff_k	sum_k_unphased	sum_k_phased	n_sites_absent_from_phased_vcf
+Alu	23175	4230	22674	1217375	1236223	376
+L1	4851	711	7922	182988	182698	110
+SVA	3236	725	5046	127754	129312	76
+all	31262	5666	35642	1528117	1548233	562

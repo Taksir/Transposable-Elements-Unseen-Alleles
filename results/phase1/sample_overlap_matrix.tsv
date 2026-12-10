@@ -1,0 +1,8 @@
+set	vienna_sniffles_1027	vienna_genotyped_967	vienna_phased_908	gustafson_100	gustafson_500_meta	hprc_r2_231	kgp_panel_2504
+vienna_sniffles_1027	1027	967	908	2	15	43	915
+vienna_genotyped_967	967	967	908	2	15	42	908
+vienna_phased_908	908	908	908	2	14	40	908
+gustafson_100	2	2	2	100	100	2	98
+gustafson_500_meta	15	15	14	100	500	12	491
+hprc_r2_231	43	42	40	2	12	231	100
+kgp_panel_2504	915	908	908	98	491	100	2504

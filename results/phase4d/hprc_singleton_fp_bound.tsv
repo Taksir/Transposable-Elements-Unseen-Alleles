@@ -1,0 +1,3 @@
+interval	singleton_hit	singleton_n	singleton_precision	singleton_lo	singleton_hi	ceiling_precision	ceiling_lo	ceiling_hi	fp_share_point	fp_share_upper_bound	fp_share_upper_bound_conservative
+wilson	346	356	0.9719	0.9491	0.9847	0.971	0.9695	0.9724	-0.0009401	0.02258	0.02398
+sample_bootstrap	346	356	0.9719	0.9432	0.9923	0.971	0.9695	0.9724	-0.0009401	0.02867	0.03006

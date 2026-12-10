@@ -1,0 +1,7 @@
+source	n_genomes	mean_per_genome	cv	poisson_cv
+real Alu loci	908	1340	0.1574	0.02731
+real L1 loci	908	201.4	0.1467	0.07047
+real SVA loci	908	137.6	0.1609	0.08525
+simulated real_like, genome effect sd=0.0	908	1345	0.02018	0.02726
+simulated real_like, genome effect sd=0.1	908	1387	0.09062	0.02685
+simulated real_like, genome effect sd=0.13	908	1420	0.1102	0.02653

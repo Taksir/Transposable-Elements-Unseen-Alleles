@@ -1,0 +1,31 @@
+family	origin	genotype	k_class	depth_bin	nb_alpha	nb_valid	rate_ratio	ci_lo	ci_hi
+Alu	ont_only	any	k1	1-5	0.046399	True	0.26588	0.20436	0.34591
+Alu	ont_only	any	k1	6-9	0.046399	True	0.75942	0.68583	0.8409
+Alu	ont_only	any	k2	1-5	0.055115	True	0.76725	0.60403	0.97459
+Alu	ont_only	any	k2	6-9	0.055115	True	0.80274	0.70113	0.91908
+Alu	ont_only	any	k3-5	1-5	0.024587	True	0.667	0.55341	0.8039
+Alu	ont_only	any	k3-5	6-9	0.024587	True	0.93655	0.85363	1.0275
+Alu	ont_only	any	k6-20	1-5	0.028112	True	0.76073	0.66616	0.86872
+Alu	ont_only	any	k6-20	6-9	0.028112	True	0.93078	0.8672	0.99903
+Alu	ont_only	any	k>20	1-5	0.007088	True	0.7562	0.68029	0.84058
+Alu	ont_only	any	k>20	6-9	0.007088	True	0.94406	0.89059	1.0007
+Alu	panel_seeded	any	k1	1-5	2.8685	True	1.3214	0.51266	3.4059
+Alu	panel_seeded	any	k1	6-9	2.8685	True	0.52646	0.27064	1.0241
+Alu	panel_seeded	any	k2	1-5	0.76884	True	2.0561	1.127	3.7512
+Alu	panel_seeded	any	k2	6-9	0.76884	True	0.81662	0.53099	1.2559
+Alu	panel_seeded	any	k3-5	1-5	0.15512	True	1.462	1.0579	2.0205
+Alu	panel_seeded	any	k3-5	6-9	0.15512	True	1.0333	0.84898	1.2575
+Alu	panel_seeded	any	k6-20	1-5	0.045088	True	0.92041	0.79256	1.0689
+Alu	panel_seeded	any	k6-20	6-9	0.045088	True	0.95659	0.87978	1.0401
+Alu	panel_seeded	any	k>20	1-5	1.0513	False			
+Alu	panel_seeded	any	k>20	6-9	1.0513	False			
+Alu	all	any	k1	1-5	0.032164	True	0.30398	0.23964	0.38559
+Alu	all	any	k1	6-9	0.032164	True	0.74586	0.67733	0.82131
+Alu	all	any	k2	1-5	0.054961	True	0.86151	0.69266	1.0715
+Alu	all	any	k2	6-9	0.054961	True	0.79595	0.69946	0.90575
+Alu	all	any	k3-5	1-5	0.02307	True	0.80352	0.68704	0.93976
+Alu	all	any	k3-5	6-9	0.02307	True	0.95143	0.8754	1.0341
+Alu	all	any	k6-20	1-5	inf	False	0.0013651		
+Alu	all	any	k6-20	6-9	inf	False	0.052666		
+Alu	all	any	k>20	1-5	1.0513	False			
+Alu	all	any	k>20	6-9	1.0513	False			

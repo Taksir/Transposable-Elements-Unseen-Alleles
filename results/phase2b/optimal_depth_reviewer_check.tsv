@@ -1,0 +1,13 @@
+family	depth_bin	mean_proxy	mean_coverage	rate_ratio	ratio_per_unit_proxy	weibull_f_per_unit_proxy
+Alu	6-9	8.4568	9.6313	0.76278	0.090197	0.084844
+Alu	15+	21.255	23.336	1	0.047048	0.046897
+Alu	proxy 9 (point)	9	10.053	nan	nan	0.082596
+Alu	proxy 17 (point)	17	18.741	nan	nan	0.057687
+L1	6-9	8.4568	9.6313	0.949	0.11222	0.10573
+L1	15+	21.255	23.336	1	0.047048	0.047047
+L1	proxy 9 (point)	9	10.053	nan	nan	0.10133
+L1	proxy 17 (point)	17	18.741	nan	nan	0.058796
+SVA	6-9	8.4568	9.6313	0.80378	0.095046	0.098064
+SVA	15+	21.255	23.336	1	0.047048	0.046244
+SVA	proxy 9 (point)	9	10.053	nan	nan	0.093476
+SVA	proxy 17 (point)	17	18.741	nan	nan	0.056676

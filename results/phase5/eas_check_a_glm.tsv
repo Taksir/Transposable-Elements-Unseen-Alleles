@@ -1,0 +1,16 @@
+part	family	model	rate_ratio_EAS_vs_AFR	rate_ratio_AMR_vs_AFR	rate_ratio_EUR_vs_AFR	rate_ratio_SAS_vs_AFR	EAS_lo	EAS_hi	coef_ldepth	coef_lN50	coef_n_flow
+a_glm_EAS_vs_AFR	Alu	group	0.605	0.543	0.44	0.55	0.561	0.652			
+a_glm_EAS_vs_AFR	Alu	group+depth	0.602	0.544	0.428	0.566	0.561	0.645	0.308		
+a_glm_EAS_vs_AFR	Alu	group+depth+N50	0.601	0.544	0.427	0.567	0.56	0.645	0.307	0.009	
+a_glm_EAS_vs_AFR	Alu	group+depth+N50+nflow	0.6	0.544	0.427	0.567	0.56	0.643	0.314	0.008	-0.013
+a_glm_EAS_vs_AFR	Alu	group+depth+N50+flowcell_prefix	0.605	0.544	0.427	0.566	0.564	0.649	0.31	0.005	
+a_glm_EAS_vs_AFR	L1	group	1.357	0.752	0.648	1.053	1.208	1.525			
+a_glm_EAS_vs_AFR	L1	group+depth	1.353	0.754	0.636	1.071	1.204	1.52	0.181		
+a_glm_EAS_vs_AFR	L1	group+depth+N50	1.347	0.751	0.631	1.08	1.199	1.513	0.176	0.073	
+a_glm_EAS_vs_AFR	L1	group+depth+N50+nflow	1.358	0.75	0.633	1.078	1.209	1.526	0.154	0.078	0.056
+a_glm_EAS_vs_AFR	L1	group+depth+N50+flowcell_prefix	1.341	0.744	0.63	1.072	1.192	1.508	0.183	0.098	
+a_glm_EAS_vs_AFR	SVA	group	1.278	0.878	0.67	0.94	1.099	1.486			
+a_glm_EAS_vs_AFR	SVA	group+depth	1.274	0.88	0.657	0.957	1.097	1.48	0.202		
+a_glm_EAS_vs_AFR	SVA	group+depth+N50	1.262	0.874	0.647	0.973	1.088	1.464	0.191	0.139	
+a_glm_EAS_vs_AFR	SVA	group+depth+N50+nflow	1.268	0.873	0.647	0.972	1.092	1.472	0.179	0.142	0.03
+a_glm_EAS_vs_AFR	SVA	group+depth+N50+flowcell_prefix	1.271	0.877	0.646	0.975	1.094	1.475	0.198	0.127	

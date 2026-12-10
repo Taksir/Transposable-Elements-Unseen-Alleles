@@ -1,0 +1,25 @@
+family	origin	site_has_hom	kclass	n_sites	n_cells	n_hit	match_rate	wilson_lo	wilson_hi
+Alu	ont_only	no hom carrier at site	k6-20	571	696	682	0.9799	0.9665	0.988
+Alu	ont_only	no hom carrier at site	k>20	98	180	162	0.9	0.8475	0.9358
+Alu	ont_only	site has hom carrier(s)	k6-20	98	141	127	0.9007	0.8402	0.9399
+Alu	ont_only	site has hom carrier(s)	k>20	145	543	265	0.488	0.4462	0.53
+Alu	panel_seeded	no hom carrier at site	k6-20	638	835	812	0.9725	0.959	0.9816
+Alu	panel_seeded	no hom carrier at site	k>20	578	1108	1085	0.9792	0.969	0.9861
+Alu	panel_seeded	site has hom carrier(s)	k6-20	165	219	200	0.9132	0.8685	0.9438
+Alu	panel_seeded	site has hom carrier(s)	k>20	4620	49273	48125	0.9767	0.9753	0.978
+L1	ont_only	no hom carrier at site	k6-20	98	119	115	0.9664	0.9168	0.9869
+L1	ont_only	no hom carrier at site	k>20	17	49	47	0.9592	0.8629	0.9887
+L1	ont_only	site has hom carrier(s)	k6-20	15	23	18	0.7826	0.581	0.9034
+L1	ont_only	site has hom carrier(s)	k>20	23	56	46	0.8214	0.7016	0.9
+L1	panel_seeded	no hom carrier at site	k6-20	104	131	129	0.9847	0.946	0.9958
+L1	panel_seeded	no hom carrier at site	k>20	71	148	148	1	0.9747	1
+L1	panel_seeded	site has hom carrier(s)	k6-20	25	29	26	0.8966	0.7361	0.9642
+L1	panel_seeded	site has hom carrier(s)	k>20	651	7268	7005	0.9638	0.9593	0.9679
+SVA	ont_only	no hom carrier at site	k6-20	58	71	70	0.9859	0.9244	0.9975
+SVA	ont_only	no hom carrier at site	k>20	7	10	10	1	0.7225	1
+SVA	ont_only	site has hom carrier(s)	k6-20	17	22	21	0.9545	0.782	0.9919
+SVA	ont_only	site has hom carrier(s)	k>20	17	64	48	0.75	0.6318	0.8399
+SVA	panel_seeded	no hom carrier at site	k6-20	87	109	101	0.9266	0.8618	0.9623
+SVA	panel_seeded	no hom carrier at site	k>20	49	114	107	0.9386	0.8787	0.9699
+SVA	panel_seeded	site has hom carrier(s)	k6-20	47	63	54	0.8571	0.7503	0.923
+SVA	panel_seeded	site has hom carrier(s)	k>20	547	5084	3696	0.727	0.7146	0.7391

@@ -1,0 +1,28 @@
+family	quantity	value
+Alu	yield Phi1/n	8.943832599118943
+Alu	SE delete-one-genome jackknife	0.13587166158700723
+Alu	SE sub0.7 genome bootstrap (B=400)	0.10939603215326629
+Alu	SE spectrum bootstrap, multinomial fixed total	0.08152529765148599
+Alu	SE spectrum bootstrap, independent Poisson cells	0.09763084108866452
+Alu	SE resampling u_i (mean of per-genome singletons)	0.1549929594138163
+Alu	SE sqrt(Phi1)/n (Poisson)	0.0992473470784654
+Alu	VMR of per-genome singleton counts, all 908	2.438855828200453
+Alu	VMR within group x depth-bin strata (pooled, 28 strata with >=5 genomes)	1.3654838329230998
+L1	yield Phi1/n	2.4746696035242293
+L1	SE delete-one-genome jackknife	0.06636994356804513
+L1	SE sub0.7 genome bootstrap (B=400)	0.05504239216869725
+L1	SE spectrum bootstrap, multinomial fixed total	0.03706817091744823
+L1	SE spectrum bootstrap, independent Poisson cells	0.05150060183351973
+L1	SE resampling u_i (mean of per-genome singletons)	0.05753731674166174
+L1	SE sqrt(Phi1)/n (Poisson)	0.05220543125326578
+L1	VMR of per-genome singleton counts, all 908	1.2146966505383385
+L1	VMR within group x depth-bin strata (pooled, 28 strata with >=5 genomes)	1.0564961436479456
+SVA	yield Phi1/n	1.407488986784141
+SVA	SE delete-one-genome jackknife	0.04683054954865335
+SVA	SE sub0.7 genome bootstrap (B=400)	0.03890637510449769
+SVA	SE spectrum bootstrap, multinomial fixed total	0.027726434104651383
+SVA	SE spectrum bootstrap, independent Poisson cells	0.0399458855154321
+SVA	SE resampling u_i (mean of per-genome singletons)	0.04059569767167906
+SVA	SE sqrt(Phi1)/n (Poisson)	0.039371283990571534
+SVA	VMR of per-genome singleton counts, all 908	1.0631654683706797
+SVA	VMR within group x depth-bin strata (pooled, 28 strata with >=5 genomes)	1.0102582398803392

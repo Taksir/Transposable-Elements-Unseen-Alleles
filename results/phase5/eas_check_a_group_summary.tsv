@@ -1,0 +1,6 @@
+part	group	n	N50_median	N50_q25	N50_q75	coverage_median	proxy_median	n_flowcells_mean	u_Alu_mean	u_L1_mean	u_SVA_mean
+a_group_summary	AFR	245	20791.0	15459.0	24355.0	16.211	15.0	1.318	13.486	2.522	1.453
+a_group_summary	AMR	156	20689.5	14921.5	28139.25	17.708	16.0	1.333	7.327	1.897	1.276
+a_group_summary	EAS	182	21186.0	16380.5	27159.75	17.558	16.0	1.176	8.154	3.423	1.857
+a_group_summary	EUR	150	23812.0	15466.0	31125.25	17.777	16.0	1.313	5.94	1.633	0.973
+a_group_summary	SAS	175	17515.0	13615.0	22085.0	15.24	14.0	1.337	7.423	2.657	1.366

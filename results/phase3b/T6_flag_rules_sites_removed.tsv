@@ -1,0 +1,25 @@
+flag_rule	rule	family	site_origin	sites	removed	max_f_missing
+none	no sites removed	Alu	ont_only	14239	0	0.0475698
+none	no sites removed	Alu	panel_seeded	8936	0	0.0496381
+none	no sites removed	L1	ont_only	3491	0	0.0496381
+none	no sites removed	L1	panel_seeded	1360	0	0.0496381
+none	no sites removed	SVA	ont_only	2096	0	0.0496381
+none	no sites removed	SVA	panel_seeded	1140	0	0.0496381
+main	ont_only: flag_any (HWE or f_missing > 0.005, as built in phase 4e); panel_seeded: HWE flag only	Alu	ont_only	14239	267	0.0475698
+main	ont_only: flag_any (HWE or f_missing > 0.005, as built in phase 4e); panel_seeded: HWE flag only	Alu	panel_seeded	8936	126	0.0496381
+main	ont_only: flag_any (HWE or f_missing > 0.005, as built in phase 4e); panel_seeded: HWE flag only	L1	ont_only	3491	49	0.0496381
+main	ont_only: flag_any (HWE or f_missing > 0.005, as built in phase 4e); panel_seeded: HWE flag only	L1	panel_seeded	1360	25	0.0496381
+main	ont_only: flag_any (HWE or f_missing > 0.005, as built in phase 4e); panel_seeded: HWE flag only	SVA	ont_only	2096	170	0.0496381
+main	ont_only: flag_any (HWE or f_missing > 0.005, as built in phase 4e); panel_seeded: HWE flag only	SVA	panel_seeded	1140	153	0.0496381
+sens005	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.005	Alu	ont_only	14239	267	0.0475698
+sens005	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.005	Alu	panel_seeded	8936	3835	0.0496381
+sens005	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.005	L1	ont_only	3491	49	0.0496381
+sens005	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.005	L1	panel_seeded	1360	605	0.0496381
+sens005	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.005	SVA	ont_only	2096	170	0.0496381
+sens005	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.005	SVA	panel_seeded	1140	698	0.0496381
+sens05	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.05 (flags no extra site: max f_missing of panel_seeded is below 0.05)	Alu	ont_only	14239	267	0.0475698
+sens05	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.05 (flags no extra site: max f_missing of panel_seeded is below 0.05)	Alu	panel_seeded	8936	126	0.0496381
+sens05	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.05 (flags no extra site: max f_missing of panel_seeded is below 0.05)	L1	ont_only	3491	49	0.0496381
+sens05	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.05 (flags no extra site: max f_missing of panel_seeded is below 0.05)	L1	panel_seeded	1360	25	0.0496381
+sens05	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.05 (flags no extra site: max f_missing of panel_seeded is below 0.05)	SVA	ont_only	2096	170	0.0496381
+sens05	ont_only: flag_any; panel_seeded: HWE or f_missing > 0.05 (flags no extra site: max f_missing of panel_seeded is below 0.05)	SVA	panel_seeded	1140	153	0.0496381

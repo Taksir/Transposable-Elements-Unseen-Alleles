@@ -1,0 +1,7 @@
+family	origin	f1	f2	f3	f4	f5	f1_CC	f1_LB	obs_over_CC	obs_over_CC_se	obs_over_CC_lo	obs_over_CC_hi	sigma_fit_f2_f5	benchmark_obs_over_CC_powerlaw	benchmark_obs_over_CC_grid_sigma0.5	f1_PL	pi1_PL	pi1_PL_se	pi1_PL_lo	pi1_PL_hi	CC_direction_vs_1	CC_vs_powerlaw_benchmark
+Alu	ont_only	7811	1970	987	658	423	3765.19	2618.45	2.07453	0.171444	1.73707	2.40446	0.482093	2.09772	1.70846	7607.54	1.02675	0.0818805	0.865516	1.17906	above 1 (more singletons than CC)	interval contains benchmark
+Alu	panel_seeded	433	279	243	236	182	283.473	213.32	1.52748	0.321206	0.878457	2.16518	-0.562205	1.28062	1.70846	357.187	1.21225	0.159331	0.912834	1.52587	interval contains 1	interval contains benchmark
+L1	ont_only	2179	464	205	107	87	955.813	699.378	2.27973	0.41635	1.45433	3.09724	0.677716	2.86791	1.70846	2879.45	0.756742	0.168345	0.427593	1.08136	above 1 (more singletons than CC)	interval contains benchmark
+L1	panel_seeded	100	63	33	30	29	125.714	80.0934	0.795459	0.317159	0.189199	1.42162	-0.0565186	1.46666	1.70846	119.26	0.838507	0.248114	0.351106	1.30425	interval contains 1	below benchmark
+SVA	ont_only	1303	248	122	66	58	442.963	335.717	2.94156	0.72641	1.47048	4.34685	0.530745	2.22853	1.70846	1057	1.23274	0.289821	0.644789	1.78402	above 1 (more singletons than CC)	interval contains benchmark
+SVA	panel_seeded	57	48	36	33	27	59.1515	42.6196	0.963627	0.491477	8.36888e-06	1.90946	-0.363357	1.3362	1.70846	70.4144	0.809493	0.268281	0.273249	1.33465	interval contains 1	interval contains benchmark

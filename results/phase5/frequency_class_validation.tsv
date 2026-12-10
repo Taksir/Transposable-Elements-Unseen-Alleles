@@ -1,0 +1,37 @@
+family	design	t	method	frequency_class	n_draws	n_draws_observed_gt0	observed_mean	predicted_mean	error_of_means_pct	abs_error_mean	abs_error_sd	rel_err_mean	rel_err_sd	rel_err_p2_5	rel_err_p97_5	note
+Alu	454to908	1.0	zou	all new	200	200	4847.57	4822.14214	-0.52455	-25.42786	164.0186	-0.00457	0.03364	-0.0776	0.05681	Zou LP tails (interval unvalidated); smoothed version used for t=1
+Alu	454to908	1.0	zou	k=1	200	200	4058.115	3968.58956	-2.20608	-89.52544	152.30099	-0.02152	0.03703	-0.10213	0.04325	Zou LP tails (interval unvalidated); smoothed version used for t=1
+Alu	454to908	1.0	zou	k=2-5	200	200	775.715	838.77662	8.12948	63.06162	61.10284	0.08536	0.08375	-0.05878	0.24408	Zou LP tails (interval unvalidated); smoothed version used for t=1
+Alu	454to908	1.0	zou	k>=6	200	200	13.74	14.77596	7.53971	1.03596	4.66105	0.2113	0.4675	-0.37081	1.44161	Zou LP tails (interval unvalidated); smoothed version used for t=1
+Alu	606to908	0.498	linear	all new	200	200	2994.315	3005.9536	0.38869	11.6386	104.13596	0.0048	0.03477	-0.05978	0.0737	exact-count linear formula; t<=0.5
+Alu	606to908	0.498	linear	k=1	200	200	2693.45	2703.85197	0.38619	10.40197	93.8729	0.00464	0.03502	-0.06231	0.07688	exact-count linear formula; t<=0.5
+Alu	606to908	0.498	linear	k=2-5	200	200	299.92	301.46067	0.51369	1.54067	30.74136	0.01329	0.10504	-0.15258	0.24771	exact-count linear formula; t<=0.5
+Alu	606to908	0.498	linear	k>=6	200	121	0.945	0.64096	-32.17407	-0.30404	5.02359	-0.70806	4.19263	-9.9404	7.8519	exact-count linear formula; t<=0.5
+Alu	606to908	0.498	zou	all new	200	200	2994.315	2991.37688	-0.09812	-2.93812	102.61445	-8e-05	0.03413	-0.06331	0.06855	Zou LP tails (interval unvalidated); smoothed version used for t=1
+Alu	606to908	0.498	zou	k=1	200	200	2693.45	2667.47808	-0.96426	-25.97192	87.80995	-0.00891	0.03244	-0.06941	0.05648	Zou LP tails (interval unvalidated); smoothed version used for t=1
+Alu	606to908	0.498	zou	k=2-5	200	200	299.92	322.93353	7.67322	23.01353	27.96429	0.0852	0.10061	-0.08514	0.28985	Zou LP tails (interval unvalidated); smoothed version used for t=1
+Alu	606to908	0.498	zou	k>=6	200	121	0.945	0.96528	2.14561	0.02028	1.062	-0.23737	0.27477	-0.7701	0.042	Zou LP tails (interval unvalidated); smoothed version used for t=1
+L1	454to908	1.0	zou	all new	200	200	1300.365	1281.12823	-1.47934	-19.23677	58.70059	-0.01387	0.0449	-0.09987	0.07566	Zou LP tails (interval unvalidated); smoothed version used for t=1
+L1	454to908	1.0	zou	k=1	200	200	1125.57	1081.88055	-3.88154	-43.68945	58.4157	-0.03787	0.05138	-0.12973	0.06669	Zou LP tails (interval unvalidated); smoothed version used for t=1
+L1	454to908	1.0	zou	k=2-5	200	200	172.555	196.77174	14.03422	24.21674	19.21679	0.14807	0.1218	-0.04745	0.41719	Zou LP tails (interval unvalidated); smoothed version used for t=1
+L1	454to908	1.0	zou	k>=6	200	177	2.24	2.47594	10.5329	0.23594	1.60254	0.34251	0.79469	-0.58152	1.82888	Zou LP tails (interval unvalidated); smoothed version used for t=1
+L1	606to908	0.498	linear	all new	200	200	815.875	816.92087	0.12819	1.04587	41.00903	0.00297	0.05008	-0.09957	0.10232	exact-count linear formula; t<=0.5
+L1	606to908	0.498	linear	k=1	200	200	747.055	748.36361	0.17517	1.30861	39.77403	0.00344	0.05326	-0.10347	0.10955	exact-count linear formula; t<=0.5
+L1	606to908	0.498	linear	k=2-5	200	200	68.655	68.33762	-0.46228	-0.31738	12.00054	0.01479	0.18643	-0.27115	0.40272	exact-count linear formula; t<=0.5
+L1	606to908	0.498	linear	k>=6	200	30	0.165	0.21964	33.11424	0.05464	1.82406	-0.85342	1.56904	-3.60163	2.053	exact-count linear formula; t<=0.5
+L1	606to908	0.498	zou	all new	200	200	815.875	808.98667	-0.84429	-6.88833	40.69203	-0.00676	0.04932	-0.10369	0.08489	Zou LP tails (interval unvalidated); smoothed version used for t=1
+L1	606to908	0.498	zou	k=1	200	200	747.055	730.9547	-2.15517	-16.1003	37.82504	-0.0199	0.0498	-0.11859	0.08154	Zou LP tails (interval unvalidated); smoothed version used for t=1
+L1	606to908	0.498	zou	k=2-5	200	200	68.655	77.86441	13.41404	9.20941	9.4043	0.15376	0.16332	-0.1159	0.5495	Zou LP tails (interval unvalidated); smoothed version used for t=1
+L1	606to908	0.498	zou	k>=6	200	30	0.165	0.16755	1.54606	0.00255	0.41132	-0.84291	0.02731	-0.91627	-0.81222	Zou LP tails (interval unvalidated); smoothed version used for t=1
+SVA	454to908	1.0	zou	all new	200	200	720.165	710.00114	-1.41132	-10.16386	40.51301	-0.01265	0.05637	-0.10933	0.09857	Zou LP tails (interval unvalidated); smoothed version used for t=1
+SVA	454to908	1.0	zou	k=1	200	200	637.215	605.23238	-5.01913	-31.98262	40.63155	-0.04848	0.06297	-0.16099	0.07454	Zou LP tails (interval unvalidated); smoothed version used for t=1
+SVA	454to908	1.0	zou	k=2-5	200	200	81.67	103.45468	26.67403	21.78468	11.83546	0.28309	0.17303	-0.00374	0.65222	Zou LP tails (interval unvalidated); smoothed version used for t=1
+SVA	454to908	1.0	zou	k>=6	200	137	1.28	1.31409	2.66297	0.03409	1.23912	-0.10215	0.42367	-0.69074	0.54428	Zou LP tails (interval unvalidated); smoothed version used for t=1
+SVA	606to908	0.498	linear	all new	200	200	457.515	457.96825	0.09907	0.45325	25.11032	0.00287	0.05466	-0.09951	0.09988	exact-count linear formula; t<=0.5
+SVA	606to908	0.498	linear	k=1	200	200	425.395	426.24864	0.20067	0.85364	25.63852	0.00404	0.06022	-0.1042	0.12258	exact-count linear formula; t<=0.5
+SVA	606to908	0.498	linear	k=2-5	200	200	32.02	31.6322	-1.21113	-0.3878	7.80654	0.02441	0.2537	-0.40629	0.57706	exact-count linear formula; t<=0.5
+SVA	606to908	0.498	linear	k>=6	200	18	0.1	0.08741	-12.5895	-0.01259	1.4615	-1.03824	1.31002	-2.78539	1.40641	exact-count linear formula; t<=0.5
+SVA	606to908	0.498	zou	all new	200	200	457.515	448.82374	-1.89967	-8.69126	24.32864	-0.01717	0.05221	-0.11481	0.07308	Zou LP tails (interval unvalidated); smoothed version used for t=1
+SVA	606to908	0.498	zou	k=1	200	200	425.395	407.00187	-4.32378	-18.39313	23.3634	-0.04135	0.05305	-0.13995	0.05877	Zou LP tails (interval unvalidated); smoothed version used for t=1
+SVA	606to908	0.498	zou	k=2-5	200	200	32.02	41.72917	30.32219	9.70917	5.86411	0.34622	0.26153	-0.0257	1.07133	Zou LP tails (interval unvalidated); smoothed version used for t=1
+SVA	606to908	0.498	zou	k>=6	200	18	0.1	0.0927	-7.2985	-0.0073	0.33254	-0.91169	0.01761	-0.95548	-0.89095	Zou LP tails (interval unvalidated); smoothed version used for t=1

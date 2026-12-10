@@ -1,0 +1,13 @@
+family	origin	is_hom_cell	n_cells	n_hit	match_rate
+Alu	ont_only	False	1415	1215	0.8587
+Alu	ont_only	True	145	21	0.1448
+Alu	panel_seeded	False	38073	37342	0.9808
+Alu	panel_seeded	True	13362	12880	0.9639
+L1	ont_only	False	240	223	0.9292
+L1	ont_only	True	7	3	0.4286
+L1	panel_seeded	False	5476	5328	0.973
+L1	panel_seeded	True	2100	1980	0.9429
+SVA	ont_only	False	148	132	0.8919
+SVA	ont_only	True	19	17	0.8947
+SVA	panel_seeded	False	3633	2775	0.7638
+SVA	panel_seeded	True	1737	1183	0.6811

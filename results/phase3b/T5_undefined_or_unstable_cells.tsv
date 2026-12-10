@@ -1,0 +1,12 @@
+family	group	origin	statistic	issue
+L1	ALL	panel_seeded	gt_plain__t1	negative estimate
+Alu	AMR	ont_only	gravel_mid__t8	only 3 of 200 replicates valid
+L1	AFR	ont_only	gravel_mid__t8	only 125 of 200 replicates valid
+L1	AMR	ont_only	gravel_mid__t8	point estimate undefined (LP returned no optimum: infeasible or numerical failure)
+L1	EUR	ont_only	gravel_mid__t8	only 51 of 200 replicates valid
+L1	SAS	ont_only	gravel_mid__t8	point estimate finite, no valid bootstrap replicate
+SVA	AFR	ont_only	gravel_mid__t8	point estimate undefined (LP returned no optimum: infeasible or numerical failure)
+SVA	AMR	ont_only	gravel_mid__t8	point estimate undefined (LP returned no optimum: infeasible or numerical failure)
+SVA	EAS	ont_only	gravel_mid__t8	point estimate undefined (LP returned no optimum: infeasible or numerical failure)
+SVA	EUR	ont_only	gravel_mid__t8	point estimate finite, no valid bootstrap replicate
+SVA	SAS	ont_only	gravel_mid__t8	point estimate undefined (LP returned no optimum: infeasible or numerical failure)

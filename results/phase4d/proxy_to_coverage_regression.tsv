@@ -1,0 +1,3 @@
+model	a	b	b_lo	b_hi	r2	n
+coverage = a + b * proxy	0.27761	1.0861	1.0725	1.0998	0.9853	908
+log(coverage) = a + b * log(proxy)	0.23042	0.95277	0.93414	0.9714	0.98243	908

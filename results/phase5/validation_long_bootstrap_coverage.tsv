@@ -1,0 +1,28 @@
+family	n0	n_target	t	n_draws	interval_holds_share	rel_halfwidth	estimator	tier	note
+Alu	100	250	1.5	50	0.92	0.0429	sgt_b	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+Alu	100	500	4.0	50	0.46	0.0486	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+Alu	100	750	6.5	50	0.16	0.0506	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+Alu	100	908	8.08	50	0.04	0.0535	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+Alu	250	500	1.0	50	0.98	0.028	gt	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+Alu	250	750	2.0	50	0.86	0.0276	sgt_b	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+Alu	250	908	2.632	50	0.84	0.038	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+Alu	500	750	0.5	50	0.98	0.0163	gt	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+Alu	500	908	0.816	50	1.0	0.0172	gt	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+L1	100	250	1.5	50	0.98	0.0569	sgt_b	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+L1	100	500	4.0	50	0.56	0.0808	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+L1	100	750	6.5	50	0.38	0.0944	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+L1	100	908	8.08	50	0.16	0.0951	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+L1	250	500	1.0	50	1.0	0.0487	gt	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+L1	250	750	2.0	50	0.98	0.0493	sgt_b	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+L1	250	908	2.632	50	0.98	0.0743	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+L1	500	750	0.5	50	0.98	0.026	gt	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+L1	500	908	0.816	50	0.98	0.0303	gt	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+SVA	100	250	1.5	50	0.98	0.0687	sgt_b	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+SVA	100	500	4.0	50	0.78	0.1073	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+SVA	100	750	6.5	50	0.56	0.1246	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+SVA	100	908	8.08	50	0.36	0.128	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+SVA	250	500	1.0	50	0.96	0.062	gt	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+SVA	250	750	2.0	50	0.9	0.062	sgt_b	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+SVA	250	908	2.632	50	0.96	0.095	sgt_b	supplement, model-dependent (t>2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+SVA	500	750	0.5	50	0.96	0.0319	gt	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count
+SVA	500	908	0.816	50	0.96	0.0387	gt	main (t<=2)	sub0.7 bootstrap, B=100, plain draws, origin all; observed = mean rarefaction (n_target<908) or full count

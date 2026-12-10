@@ -1,0 +1,747 @@
+label	key	value	nth	source	where	col	relation	note
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	908	1	results/phase1/sample_overlap_matrix.tsv	R3	vienna_phased_908		
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	8.94	1	results/phase5/loo_yield_overall_jackknife.tsv	R1	yield_mean		
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	8.68	1	results/phase5/loo_yield_overall_jackknife.tsv	R1	lo		
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	9.21	1	results/phase5/loo_yield_overall_jackknife.tsv	R1	hi		
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	2.47	1	results/phase5/loo_yield_overall_jackknife.tsv	R3	yield_mean		
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	2.34	1	results/phase5/loo_yield_overall_jackknife.tsv	R3	lo		
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	2.60	1	results/phase5/loo_yield_overall_jackknife.tsv	R3	hi		
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	1.41	1	results/phase5/loo_yield_overall_jackknife.tsv	R5	yield_mean		
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	1.32	1	results/phase5/loo_yield_overall_jackknife.tsv	R5	lo		
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	1.50	1	results/phase5/loo_yield_overall_jackknife.tsv	R5	hi		
+main	Forwardsplitshadmeanerrorswithin2mainestimatoruptotripledcohortsbutunderpredicte	6	1	results/phase5/slope_validation_summary.tsv	R3	rel_err_mean	abs	
+main	Forwardsplitshadmeanerrorswithin2mainestimatoruptotripledcohortsbutunderpredicte	8	1	results/phase5/slope_validation_summary.tsv	R17	rel_err_mean	abs	
+main	Adding454genomesispredictedtogive796newAlulocipergenome714carriedonce	7.96	1	results/phase5/new_loci_by_frequency_class_main.tsv	R4	new_loci_per_added_genome		
+main	Adding454genomesispredictedtogive796newAlulocipergenome714carriedonce	7.14	1	results/phase5/new_loci_by_frequency_class_main.tsv	R1	new_loci_per_added_genome		
+main	Measuredpiraisetheyieldby3to17forAluandL1and06to80forSVAzeronotexcluded	0.6	1	results/phase5/yield_final_main.tsv	R3	Y2_rel_correction_pct_min_cohort_mix		
+main	Measuredpiraisetheyieldby3to17forAluandL1and06to80forSVAzeronotexcluded	8.0	1	results/phase5/yield_final_main.tsv	R3	Y2_rel_correction_pct_max_cohort_mix		
+main	ForAlulocifoundbythecohortonlygenomesat45xcarry027timesthesingletonsofgenomesat1	4.5	1	results/phase4d/proxy_bin_to_coverage.tsv	R1	coverage_median		
+main	ForAlulocifoundbythecohortonlygenomesat45xcarry027timesthesingletonsofgenomesat1	0.27	1	results/phase4d/depth_by_k_rate_ratios.tsv	R1	rate_ratio		
+main	ForAlulocifoundbythecohortonlygenomesat45xcarry027timesthesingletonsofgenomesat1	0.67	1	results/phase4d/depth_by_k_rate_ratios.tsv	R7	rate_ratio		
+main	ForAlulocifoundbythecohortonlygenomesat45xcarry027timesthesingletonsofgenomesat1	0.76	1	results/phase4d/depth_by_k_rate_ratios.tsv	R4	rate_ratio		
+main	Atthecohortsdepthmixagenomecarries89495CI868921Alu247234260L1and141132150SVAcata	8.94	1	results/phase5/loo_yield_overall_jackknife.tsv	R1	yield_mean		
+main	Atthecohortsdepthmixagenomecarries89495CI868921Alu247234260L1and141132150SVAcata	8.68	1	results/phase5/loo_yield_overall_jackknife.tsv	R1	lo		
+main	Atthecohortsdepthmixagenomecarries89495CI868921Alu247234260L1and141132150SVAcata	9.21	1	results/phase5/loo_yield_overall_jackknife.tsv	R1	hi		
+main	Atthecohortsdepthmixagenomecarries89495CI868921Alu247234260L1and141132150SVAcata	2.47	1	results/phase5/loo_yield_overall_jackknife.tsv	R3	yield_mean		
+main	Atthecohortsdepthmixagenomecarries89495CI868921Alu247234260L1and141132150SVAcata	2.34	1	results/phase5/loo_yield_overall_jackknife.tsv	R3	lo		
+main	Atthecohortsdepthmixagenomecarries89495CI868921Alu247234260L1and141132150SVAcata	2.60	1	results/phase5/loo_yield_overall_jackknife.tsv	R3	hi		
+main	Atthecohortsdepthmixagenomecarries89495CI868921Alu247234260L1and141132150SVAcata	1.41	1	results/phase5/loo_yield_overall_jackknife.tsv	R5	yield_mean		
+main	Atthecohortsdepthmixagenomecarries89495CI868921Alu247234260L1and141132150SVAcata	1.32	1	results/phase5/loo_yield_overall_jackknife.tsv	R5	lo		
+main	Atthecohortsdepthmixagenomecarries89495CI868921Alu247234260L1and141132150SVAcata	1.50	1	results/phase5/loo_yield_overall_jackknife.tsv	R5	hi		
+main	Thesearethesingletoncounts81212247and1278dividedby908	8,121	1	results/phase3b/yield_and_t1_by_family_group_main_loci.tsv	R7	estimate		
+main	Thesearethesingletoncounts81212247and1278dividedby908	2,247	1	results/phase3b/yield_and_t1_by_family_group_main_loci.tsv	R37	estimate		
+main	Thesearethesingletoncounts81212247and1278dividedby908	1,278	1	results/phase3b/yield_and_t1_by_family_group_main_loci.tsv	R67	estimate		
+main	Thesearethesingletoncounts81212247and1278dividedby908	908	1	results/phase1/sample_overlap_matrix.tsv	R3	vienna_phased_908		
+main	Foraplateaugenomethevaluesare9669261005254236273and150137163	9.66	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R7	yield_mean		
+main	Foraplateaugenomethevaluesare9669261005254236273and150137163	9.26	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R7	lo		
+main	Foraplateaugenomethevaluesare9669261005254236273and150137163	10.05	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R7	hi		
+main	Foraplateaugenomethevaluesare9669261005254236273and150137163	2.54	1	results/phase5/yield_final_main.tsv	R2	Y1_plateau		
+main	Foraplateaugenomethevaluesare9669261005254236273and150137163	2.36	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R21	lo		
+main	Foraplateaugenomethevaluesare9669261005254236273and150137163	2.73	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R21	hi		
+main	Foraplateaugenomethevaluesare9669261005254236273and150137163	1.50	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R35	yield_mean		
+main	Foraplateaugenomethevaluesare9669261005254236273and150137163	1.37	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R35	lo		
+main	Foraplateaugenomethevaluesare9669261005254236273and150137163	1.63	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R35	hi		
+main	Figureshowstheobservedmarginalyieldagainstcohortsizetogetherwiththepredictionsup	1,816	1	results/phase6/marginal_yield_predicted_monotone.tsv	R2	cohort_size		
+main	At1362genomesthepredictedmarginalyieldis713680744Alulociperaddedgenome	1,362	1	results/phase6/marginal_yield_predicted_monotone.tsv	R1	cohort_size		
+main	At1362genomesthepredictedmarginalyieldis713680744Alulociperaddedgenome	7.13	1	results/phase6/marginal_yield_predicted_monotone.tsv	R1	marginal_yield_raw		
+main	At1362genomesthepredictedmarginalyieldis713680744Alulociperaddedgenome	6.80	1	results/phase6/marginal_yield_predicted_monotone.tsv	R1	lo		
+main	At1362genomesthepredictedmarginalyieldis713680744Alulociperaddedgenome	7.44	1	results/phase6/marginal_yield_predicted_monotone.tsv	R1	hi		
+main	Withouttheruleitis901249and142andwiththestricterrule892247and140althoughthecatal	9.01	1	results/phase3b/flag_and_unit_sensitivity.tsv	R497	estimate		
+main	Withouttheruleitis901249and142andwiththestricterrule892247and140althoughthecatal	2.49	1	results/phase3b/flag_and_unit_sensitivity.tsv	R551	estimate		
+main	Withouttheruleitis901249and142andwiththestricterrule892247and140althoughthecatal	1.42	1	results/phase3b/flag_and_unit_sensitivity.tsv	R605	estimate		
+main	Withouttheruleitis901249and142andwiththestricterrule892247and140althoughthecatal	8.92	1	results/phase3b/flag_and_unit_sensitivity.tsv	R659	estimate		
+main	Withouttheruleitis901249and142andwiththestricterrule892247and140althoughthecatal	2.47	1	results/phase3b/flag_and_unit_sensitivity.tsv	R713	estimate		
+main	Withouttheruleitis901249and142andwiththestricterrule892247and140althoughthecatal	1.40	1	results/phase3b/flag_and_unit_sensitivity.tsv	R767	estimate		
+main	Withouttheruleitis901249and142andwiththestricterrule892247and140althoughthecatal	18,654	1	results/phase3b/flag_and_unit_sensitivity.tsv	R659	n_units_with_carrier		
+main	Withouttheruleitis901249and142andwiththestricterrule892247and140althoughthecatal	22,344	1	results/phase3b/flag_and_unit_sensitivity.tsv	R335	n_units_with_carrier		
+main	WithallelesastheunittheAluyieldis898from22414observedalleles	8.98	1	results/phase3b/flag_and_unit_sensitivity.tsv	R11	estimate		
+main	WithallelesastheunittheAluyieldis898from22414observedalleles	22,414	1	results/phase3b/flag_and_unit_sensitivity.tsv	R11	n_units_with_carrier		
+main	AmongAlusingletonlocifoundbythecohortonly346of356carriercellsintruthgenomesmatch	346	1	results/phase4b/hprc_precision_pooled.tsv	R4	n_hit		
+main	AmongAlusingletonlocifoundbythecohortonly346of356carriercellsintruthgenomesmatch	356	1	results/phase4b/hprc_precision_pooled.tsv	R4	n_cells		
+main	AmongAlusingletonlocifoundbythecohortonly346of356carriercellsintruthgenomesmatch	0.972	1	results/phase4b/hprc_precision_pooled.tsv	R4	share		
+main	AmongAlusingletonlocifoundbythecohortonly346of356carriercellsintruthgenomesmatch	0.949	1	results/phase4b/hprc_precision_pooled.tsv	R4	wilson_lo		
+main	AmongAlusingletonlocifoundbythecohortonly346of356carriercellsintruthgenomesmatch	0.985	1	results/phase4b/hprc_precision_pooled.tsv	R4	wilson_hi		
+main	Theceilingsetbymatchingatcommonlociis0971sothepointestimateisconsistentwithnofal	0.971	1	results/phase4d/hprc_singleton_fp_bound.tsv	R1	ceiling_precision		
+main	Thelowerlimit0949allowsuptoabout5	0.949	1	results/phase4b/hprc_precision_pooled.tsv	R4	wilson_lo		
+main	Thelowerlimit0949allowsuptoabout5	5	1	results/phase4b/hprc_precision_pooled.tsv	R4	wilson_lo	compl	
+main	Inthese45of88heterozygousAluallelesprivatetoaparentweretransmitted051040062again	45	1	results/phase4b/transmission_pooled.tsv	R1	n_child_carries		
+main	Inthese45of88heterozygousAluallelesprivatetoaparentweretransmitted051040062again	88	1	results/phase4b/transmission_pooled.tsv	R1	n_sites		
+main	Inthese45of88heterozygousAluallelesprivatetoaparentweretransmitted051040062again	0.51	1	results/phase4b/transmission_pooled.tsv	R1	transmission_rate		
+main	Inthese45of88heterozygousAluallelesprivatetoaparentweretransmitted051040062again	0.40	1	results/phase4b/transmission_pooled.tsv	R1	ci_lo		
+main	Inthese45of88heterozygousAluallelesprivatetoaparentweretransmitted051040062again	0.62	1	results/phase4b/transmission_pooled.tsv	R1	ci_hi		
+main	Inthese45of88heterozygousAluallelesprivatetoaparentweretransmitted051040062again	0.49	1	results/phase4b/transmission_pooled.tsv	R27	transmission_rate		
+main	Inthetwotriochildrenthatareamongthe90827of29singletonlociwerecarriedbyaparent	908	1	results/phase1/sample_overlap_matrix.tsv	R3	vienna_phased_908		
+main	Inthetwotriochildrenthatareamongthe90827of29singletonlociwerecarriedbyaparent	27	1	results/derived/derived_numbers.tsv	key=trio_children_in_908_private_loci_in_parent	value		
+main	Inthetwotriochildrenthatareamongthe90827of29singletonlociwerecarriedbyaparent	29	1	results/derived/derived_numbers.tsv	key=trio_children_in_908_private_loci	value		
+main	OfAlusingletonsfoundbythecohortonly995haveaDELLYrecordand986aDELLYcarriergenotyp	99.5	1	results/phase4b/support_summary.tsv	R1	delly_has_matched_record		
+main	OfAlusingletonsfoundbythecohortonly995haveaDELLYrecordand986aDELLYcarriergenotyp	98.6	1	results/phase4b/support_summary.tsv	R1	delly_gt_carrier_given_rec		
+main	Cohortmixthedepthmixofthe908genomes	908	1	results/phase1/sample_overlap_matrix.tsv	R3	vienna_phased_908		
+main	Plateau502genomesatabout166xormore	502	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R7	n_genomes		
+main	Plateau502genomesatabout166xormore	16.6	1	results/derived/derived_numbers.tsv	key=plateau_cut_coverage_x	value		
+main	Y1cohortmix894868921247234260141132150	8.94	1	results/phase5/loo_yield_overall_jackknife.tsv	R1	yield_mean		
+main	Y1cohortmix894868921247234260141132150	8.68	1	results/phase5/loo_yield_overall_jackknife.tsv	R1	lo		
+main	Y1cohortmix894868921247234260141132150	9.21	1	results/phase5/yield_final_main.tsv	R1	Y1_cohort_mix_hi		
+main	Y1cohortmix894868921247234260141132150	2.47	1	results/phase5/loo_yield_overall_jackknife.tsv	R3	yield_mean		
+main	Y1cohortmix894868921247234260141132150	2.34	1	results/phase5/loo_yield_overall_jackknife.tsv	R3	lo		
+main	Y1cohortmix894868921247234260141132150	2.60	1	results/phase5/loo_yield_overall_jackknife.tsv	R3	hi		
+main	Y1cohortmix894868921247234260141132150	1.41	1	results/phase5/loo_yield_overall_jackknife.tsv	R5	yield_mean		
+main	Y1cohortmix894868921247234260141132150	1.32	1	results/phase5/loo_yield_overall_jackknife.tsv	R5	lo		
+main	Y1cohortmix894868921247234260141132150	1.50	1	results/phase5/loo_yield_overall_jackknife.tsv	R5	hi		
+main	Y1plateau9669261005254236273150137163	9.66	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R7	yield_mean		
+main	Y1plateau9669261005254236273150137163	9.26	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R7	lo		
+main	Y1plateau9669261005254236273150137163	10.05	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R7	hi		
+main	Y1plateau9669261005254236273150137163	2.54	1	results/phase5/yield_final_main.tsv	R2	Y1_plateau		
+main	Y1plateau9669261005254236273150137163	2.36	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R21	lo		
+main	Y1plateau9669261005254236273150137163	2.73	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R21	hi		
+main	Y1plateau9669261005254236273150137163	1.50	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R35	yield_mean		
+main	Y1plateau9669261005254236273150137163	1.37	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R35	lo		
+main	Y1plateau9669261005254236273150137163	1.63	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R35	hi		
+main	Y2overY1cohortmix30to16727to16906to80	3.0	1	results/phase5/yield_final_main.tsv	R1	Y2_rel_correction_pct_min_cohort_mix		
+main	Y2overY1cohortmix30to16727to16906to80	16.7	1	results/phase5/yield_final_main.tsv	R1	Y2_rel_correction_pct_max_cohort_mix		
+main	Y2overY1cohortmix30to16727to16906to80	2.7	1	results/phase5/yield_final_main.tsv	R2	Y2_rel_correction_pct_min_cohort_mix		
+main	Y2overY1cohortmix30to16727to16906to80	16.9	1	results/phase5/yield_final_main.tsv	R2	Y2_rel_correction_pct_max_cohort_mix		
+main	Y2overY1cohortmix30to16727to16906to80	0.6	1	results/phase5/yield_final_main.tsv	R3	Y2_rel_correction_pct_min_cohort_mix		
+main	Y2overY1cohortmix30to16727to16906to80	8.0	1	results/phase5/yield_final_main.tsv	R3	Y2_rel_correction_pct_max_cohort_mix		
+main	Y2cohortmix9211043254289142152	9.21	1	results/phase5/yield_final_main.tsv	R1	Y2_cohort_mix_min		
+main	Y2cohortmix9211043254289142152	10.43	1	results/phase5/yield_final_main.tsv	R1	Y2_cohort_mix_max		
+main	Y2cohortmix9211043254289142152	2.54	1	results/phase5/yield_final_main.tsv	R2	Y2_cohort_mix_min		
+main	Y2cohortmix9211043254289142152	2.89	1	results/phase5/yield_final_main.tsv	R2	Y2_cohort_mix_max		
+main	Y2cohortmix9211043254289142152	1.42	1	results/phase5/yield_final_main.tsv	R3	Y2_cohort_mix_min		
+main	Y2cohortmix9211043254289142152	1.52	1	results/phase5/yield_final_main.tsv	R3	Y2_cohort_mix_max		
+main	Y2plateau9921119261297151162	9.92	1	results/phase5/yield_final_main.tsv	R1	Y2_plateau_min		
+main	Y2plateau9921119261297151162	11.19	1	results/phase5/yield_final_main.tsv	R1	Y2_plateau_max		
+main	Y2plateau9921119261297151162	2.61	1	results/phase5/yield_final_main.tsv	R2	Y2_plateau_min		
+main	Y2plateau9921119261297151162	2.97	1	results/phase5/yield_final_main.tsv	R2	Y2_plateau_max		
+main	Y2plateau9921119261297151162	1.51	1	results/phase5/yield_final_main.tsv	R3	Y2_plateau_min		
+main	Y2plateau9921119261297151162	1.62	1	results/phase5/yield_final_main.tsv	R3	Y2_plateau_max		
+main	Y3plateauwithouts10841456282423154197	10.84	1	results/phase5/yield_final_main.tsv	R1	Y3_plateau_without_s_min		
+main	Y3plateauwithouts10841456282423154197	14.56	1	results/phase5/yield_final_main.tsv	R1	Y3_plateau_without_s_max		
+main	Y3plateauwithouts10841456282423154197	2.82	1	results/phase5/yield_final_main.tsv	R2	Y3_plateau_without_s_min		
+main	Y3plateauwithouts10841456282423154197	4.23	1	results/phase5/yield_final_main.tsv	R2	Y3_plateau_without_s_max		
+main	Y3plateauwithouts10841456282423154197	1.54	1	results/phase5/yield_final_main.tsv	R3	Y3_plateau_without_s_min		
+main	Y3plateauwithouts10841456282423154197	1.97	1	results/phase5/yield_final_main.tsv	R3	Y3_plateau_without_s_max		
+main	Y3plateauwiths11371528303455161205	11.37	1	results/phase5/yield_final_main.tsv	R1	Y3_plateau_with_s_min		
+main	Y3plateauwiths11371528303455161205	15.28	1	results/phase5/yield_final_main.tsv	R1	Y3_plateau_with_s_max		
+main	Y3plateauwiths11371528303455161205	3.03	1	results/phase5/yield_final_main.tsv	R2	Y3_plateau_with_s_min		
+main	Y3plateauwiths11371528303455161205	4.55	1	results/phase5/yield_final_main.tsv	R2	Y3_plateau_with_s_max		
+main	Y3plateauwiths11371528303455161205	1.61	1	results/phase5/yield_final_main.tsv	R3	Y3_plateau_with_s_min		
+main	Y3plateauwiths11371528303455161205	2.05	1	results/phase5/yield_final_main.tsv	R3	Y3_plateau_with_s_max		
+main	s004900440054007300540091004100250057	0.049	1	results/phase4g/site_loss_s_estimates.tsv	R1	s		
+main	s004900440054007300540091004100250057	0.044	1	results/phase4g/site_loss_s_estimates.tsv	R1	s_lo		
+main	s004900440054007300540091004100250057	0.054	1	results/phase4g/site_loss_s_estimates.tsv	R1	s_hi		
+main	s004900440054007300540091004100250057	0.073	1	results/phase4g/site_loss_s_estimates.tsv	R2	s		
+main	s004900440054007300540091004100250057	0.054	2	results/phase4g/site_loss_s_estimates.tsv	R2	s_lo		
+main	s004900440054007300540091004100250057	0.091	1	results/phase4g/site_loss_s_estimates.tsv	R2	s_hi		
+main	s004900440054007300540091004100250057	0.041	1	results/phase4g/site_loss_s_estimates.tsv	R3	s		
+main	s004900440054007300540091004100250057	0.025	1	results/phase4g/site_loss_s_estimates.tsv	R3	s_lo		
+main	s004900440054007300540091004100250057	0.057	1	results/phase4g/site_loss_s_estimates.tsv	R3	s_hi		
+main	Lineobservedmarginalyieldfromrarefactionofthe908genomes	908	1	results/phase1/sample_overlap_matrix.tsv	R3	vienna_phased_908		
+main	FilledsymbolY1at908withitsjackknife95interval	908	1	results/phase1/sample_overlap_matrix.tsv	R3	vienna_phased_908		
+main	Opensymbolspredictedmarginalyieldat1362and1816genomesfromGTSGTbinomialandfromthe	1,362	1	results/phase6/marginal_yield_predicted_monotone.tsv	R1	cohort_size		
+main	Opensymbolspredictedmarginalyieldat1362and1816genomesfromGTSGTbinomialandfromthe	1,816	1	results/phase6/marginal_yield_predicted_monotone.tsv	R2	cohort_size		
+main	Opensymbolspredictedmarginalyieldat1362and1816genomesfromGTSGTbinomialandfromthe	70	1	notation (design constant or label in the text)				design constant or label in the text
+main	PredictedslopesareforcedtobenonincreasingincohortsizewithoutthistheSVAchordslope	1,816	1	results/phase6/marginal_yield_predicted_monotone.tsv	R146	cohort_size		
+main	PredictedslopesareforcedtobenonincreasingincohortsizewithoutthistheSVAchordslope	1,362	1	results/phase6/marginal_yield_predicted_monotone.tsv	R145	cohort_size		
+main	From300to600genomesthemeanrelativeerrorofGTwas007forAlu25975range19to19013forL1a	300	1	results/phase5/validation_split_summary.tsv	R1	n0		
+main	From300to600genomesthemeanrelativeerrorofGTwas007forAlu25975range19to19013forL1a	600	1	results/phase5/validation_split_summary.tsv	R1	n_target		
+main	From300to600genomesthemeanrelativeerrorofGTwas007forAlu25975range19to19013forL1a	-0.07	1	results/phase5/validation_split_summary.tsv	R1	rel_err_mean		
+main	From300to600genomesthemeanrelativeerrorofGTwas007forAlu25975range19to19013forL1a	2.5	1	notation (design constant or label in the text)				design constant or label in the text
+main	From300to600genomesthemeanrelativeerrorofGTwas007forAlu25975range19to19013forL1a	97.5	1	notation (design constant or label in the text)				design constant or label in the text
+main	From300to600genomesthemeanrelativeerrorofGTwas007forAlu25975range19to19013forL1a	-1.9	1	results/phase5/validation_split_summary.tsv	R1	rel_err_p2_5		
+main	From300to600genomesthemeanrelativeerrorofGTwas007forAlu25975range19to19013forL1a	1.9	1	results/phase5/validation_split_summary.tsv	R1	rel_err_p97_5		
+main	From300to600genomesthemeanrelativeerrorofGTwas007forAlu25975range19to19013forL1a	0.13	1	results/phase5/validation_split_summary.tsv	R11	rel_err_mean		
+main	From300to600genomesthemeanrelativeerrorofGTwas007forAlu25975range19to19013forL1a	-0.13	1	results/phase5/validation_split_summary.tsv	R21	rel_err_mean		
+main	Thebootstrapintervalheldtheobservedcountin995100and995ofsplits	99.5	1	results/phase5/validation_split_summary.tsv	R1	sub07_interval_holds_share		
+main	Thebootstrapintervalheldtheobservedcountin995100and995ofsplits	100	1	results/phase5/validation_split_summary.tsv	R11	sub07_interval_holds_share		
+main	Thebootstrapintervalheldtheobservedcountin995100and995ofsplits	99.5	2	results/phase5/validation_split_summary.tsv	R21	sub07_interval_holds_share		
+main	From450to908genomesSGTberredby014005and023	450	1	results/phase5/validation_split_summary.tsv	R29	n0		
+main	From450to908genomesSGTberredby014005and023	908	1	results/phase5/validation_split_summary.tsv	R29	n_target		
+main	From450to908genomesSGTberredby014005and023	-0.14	1	results/phase5/validation_split_summary.tsv	R9	rel_err_mean		
+main	From450to908genomesSGTberredby014005and023	-0.05	1	results/phase5/validation_split_summary.tsv	R19	rel_err_mean		
+main	From450to908genomesSGTberredby014005and023	0.23	1	results/phase5/validation_split_summary.tsv	R29	rel_err_mean		
+main	Att2theestimatorsspread	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	From300to900genomesthemeanerrorwas088Alu120L1and153SVAforSGTbbetween065and185for	300	1	results/phase5/validation_split_summary.tsv	R2	n0		
+main	From300to900genomesthemeanerrorwas088Alu120L1and153SVAforSGTbbetween065and185for	900	1	results/phase5/validation_split_summary.tsv	R2	n_target		
+main	From300to900genomesthemeanerrorwas088Alu120L1and153SVAforSGTbbetween065and185for	-0.88	1	results/phase5/validation_split_summary.tsv	R2	rel_err_mean		
+main	From300to900genomesthemeanerrorwas088Alu120L1and153SVAforSGTbbetween065and185for	-1.20	1	results/phase5/validation_split_summary.tsv	R12	rel_err_mean		
+main	From300to900genomesthemeanerrorwas088Alu120L1and153SVAforSGTbbetween065and185for	-1.53	1	results/phase5/validation_split_summary.tsv	R22	rel_err_mean		
+main	From300to900genomesthemeanerrorwas088Alu120L1and153SVAforSGTbbetween065and185for	-0.65	1	results/phase5/validation_split_summary.tsv	R4	rel_err_mean		
+main	From300to900genomesthemeanerrorwas088Alu120L1and153SVAforSGTbbetween065and185for	-1.85	1	results/phase5/validation_split_summary.tsv	R24	rel_err_mean		
+main	From300to900genomesthemeanerrorwas088Alu120L1and153SVAforSGTbbetween065and185for	-2.55	1	results/phase5/validation_split_summary.tsv	R3	rel_err_mean		
+main	From300to900genomesthemeanerrorwas088Alu120L1and153SVAforSGTbbetween065and185for	-3.90	1	results/phase5/validation_split_summary.tsv	R23	rel_err_mean		
+main	Thelowerandupperboundsofbracketedthemean055to029forAlu	-0.55	1	results/phase5/validation_split_summary.tsv	R5	rel_err_mean		
+main	Thelowerandupperboundsofbracketedthemean055to029forAlu	0.29	1	results/phase5/validation_split_summary.tsv	R6	rel_err_mean		
+main	Theirintervalheldtheobservedcountinonly170125and175ofsplitssotheboundsarenotconf	17.0	1	results/phase5/validation_split_summary.tsv	R7	sub07_interval_holds_share		
+main	Theirintervalheldtheobservedcountinonly170125and175ofsplitssotheboundsarenotconf	12.5	1	results/phase5/validation_split_summary.tsv	R17	sub07_interval_holds_share		
+main	Theirintervalheldtheobservedcountinonly170125and175ofsplitssotheboundsarenotconf	17.5	1	results/phase5/validation_split_summary.tsv	R27	sub07_interval_holds_share		
+main	Insimulationthebiasatt2rangedfrom17to60forSGTPandfrom19to15forthemidpointofthebo	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	Insimulationthebiasatt2rangedfrom17to60forSGTPandfrom19to15forthemidpointofthebo	-1.7	1	results/phase3/simulation_accuracy.tsv	R5	rel_bias		
+main	Insimulationthebiasatt2rangedfrom17to60forSGTPandfrom19to15forthemidpointofthebo	-6.0	1	results/phase3/simulation_accuracy.tsv	R159	rel_bias		
+main	Insimulationthebiasatt2rangedfrom17to60forSGTPandfrom19to15forthemidpointofthebo	-1.9	1	results/phase3/simulation_accuracy.tsv	R117	rel_bias		
+main	Insimulationthebiasatt2rangedfrom17to60forSGTPandfrom19to15forthemidpointofthebo	1.5	1	results/phase3/simulation_accuracy.tsv	R40	rel_bias		
+main	SGTbwasbiasedby01to31att2andby77to163att9	-0.1	1	results/phase3/simulation_accuracy.tsv	R10	rel_bias		
+main	SGTbwasbiasedby01to31att2andby77to163att9	-3.1	1	results/phase3/simulation_accuracy.tsv	R87	rel_bias		
+main	SGTbwasbiasedby01to31att2andby77to163att9	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	SGTbwasbiasedby01to31att2andby77to163att9	-7.7	1	results/phase3/simulation_accuracy.tsv	R12	rel_bias		
+main	SGTbwasbiasedby01to31att2andby77to163att9	-16.3	1	results/phase3/simulation_accuracy.tsv	R166	rel_bias		
+main	SGTbwasbiasedby01to31att2andby77to163att9	9	1	notation (design constant or label in the text)				design constant or label in the text
+main	IntherealdataSGTbfrom100genomesunderpredictedAlucountsby54att4and111att808Supple	100	1	results/phase5/validation_long_horizon_supplement_model_dependent.tsv	R13	n0		
+main	IntherealdataSGTbfrom100genomesunderpredictedAlucountsby54att4and111att808Supple	5.4	1	results/phase5/validation_long_horizon_supplement_model_dependent.tsv	R23	rel_err_mean	abs	
+main	IntherealdataSGTbfrom100genomesunderpredictedAlucountsby54att4and111att808Supple	4	1	notation (design constant or label in the text)				design constant or label in the text
+main	IntherealdataSGTbfrom100genomesunderpredictedAlucountsby54att4and111att808Supple	11.1	1	results/phase5/validation_long_horizon_supplement_model_dependent.tsv	R13	rel_err_mean	abs	
+main	IntherealdataSGTbfrom100genomesunderpredictedAlucountsby54att4and111att808Supple	8.08	1	notation (design constant or label in the text)				design constant or label in the text
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	600	1	notation (design constant or label in the text)				design constant or label in the text
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	900	1	notation (design constant or label in the text)				design constant or label in the text
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	2,999	1	results/phase5/slope_validation_summary.tsv	R1	observed_mean		
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	814	1	results/phase5/slope_validation_summary.tsv	R10	observed_mean		
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	456	1	results/phase5/slope_validation_summary.tsv	R16	observed_mean		
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	6.4	1	results/phase5/slope_validation_summary.tsv	R3	rel_err_mean	abs	
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	6.4	2	results/phase5/slope_validation_summary.tsv	R10	rel_err_mean	abs	
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	7.5	1	results/phase5/slope_validation_summary.tsv	R17	rel_err_mean	abs	
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	4.2	1	results/phase5/slope_validation_summary.tsv	R5	rel_err_mean	abs	
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	8.0	1	results/phase5/slope_validation_summary.tsv	R19	rel_err_mean	abs	
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	18.9	1	results/phase5/slope_validation_summary.tsv	R4	rel_err_mean	abs	
+main	Theincrementfrom600to900genomes2999Alu814L1and456SVAlociwasunderpredictedby6464a	21.5	1	results/phase5/slope_validation_summary.tsv	R18	rel_err_mean	abs	
+main	PredictingY1at908from454genomesgave868242and136errorsof3023and31	908	1	results/phase1/sample_overlap_matrix.tsv	R3	vienna_phased_908		
+main	PredictingY1at908from454genomesgave868242and136errorsof3023and31	454	1	notation (design constant or label in the text)				design constant or label in the text
+main	PredictingY1at908from454genomesgave868242and136errorsof3023and31	8.68	1	results/phase5/slope_validation_summary.tsv	R6	predicted_mean		
+main	PredictingY1at908from454genomesgave868242and136errorsof3023and31	2.42	1	results/phase5/slope_validation_summary.tsv	R13	predicted_mean		
+main	PredictingY1at908from454genomesgave868242and136errorsof3023and31	1.36	1	results/phase5/slope_validation_summary.tsv	R20	predicted_mean		
+main	PredictingY1at908from454genomesgave868242and136errorsof3023and31	-3.0	1	results/phase5/slope_validation_summary.tsv	R6	rel_err_mean		
+main	PredictingY1at908from454genomesgave868242and136errorsof3023and31	-2.3	1	results/phase5/slope_validation_summary.tsv	R13	rel_err_mean		
+main	PredictingY1at908from454genomesgave868242and136errorsof3023and31	-3.1	1	results/phase5/slope_validation_summary.tsv	R20	rel_err_mean		
+main	begintabletcenteringsmallsetlengthtabcolsep4ptcaptionForwardsplitvalidation200ra	4	1	notation (design constant or label in the text)				design constant or label in the text
+main	begintabletcenteringsmallsetlengthtabcolsep4ptcaptionForwardsplitvalidation200ra	200	1	results/phase5/validation_split_summary.tsv	R1	n_draws		
+main	Meanrelativeerrorofthepredictedcountoflocicarriedinthelargersetwiththe25975range	2.5	1	notation (design constant or label in the text)				design constant or label in the text
+main	Meanrelativeerrorofthepredictedcountoflocicarriedinthelargersetwiththe25975range	97.5	1	notation (design constant or label in the text)				design constant or label in the text
+main	Slopeincrementfrom600to900genomespredictedfrom300	600	1	notation (design constant or label in the text)				design constant or label in the text
+main	Slopeincrementfrom600to900genomespredictedfrom300	900	1	notation (design constant or label in the text)				design constant or label in the text
+main	Slopeincrementfrom600to900genomespredictedfrom300	300	1	notation (design constant or label in the text)				design constant or label in the text
+main	300to600t1GT007191901331330134833	300	1	results/phase5/validation_split_summary.tsv	R1	n0		
+main	300to600t1GT007191901331330134833	600	1	results/phase5/validation_split_summary.tsv	R1	n_target		
+main	300to600t1GT007191901331330134833	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	300to600t1GT007191901331330134833	-0.07	1	results/phase5/validation_split_summary.tsv	R1	rel_err_mean		
+main	300to600t1GT007191901331330134833	-1.9	1	results/phase5/validation_split_summary.tsv	R1	rel_err_p2_5		
+main	300to600t1GT007191901331330134833	1.9	1	results/phase5/validation_split_summary.tsv	R1	rel_err_p97_5		
+main	300to600t1GT007191901331330134833	0.13	1	results/phase5/validation_split_summary.tsv	R11	rel_err_mean		
+main	300to600t1GT007191901331330134833	-3.1	1	results/phase5/validation_split_summary.tsv	R11	rel_err_p2_5		
+main	300to600t1GT007191901331330134833	3.3	1	results/phase5/validation_split_summary.tsv	R11	rel_err_p97_5		
+main	300to600t1GT007191901331330134833	-0.13	1	results/phase5/validation_split_summary.tsv	R21	rel_err_mean		
+main	300to600t1GT007191901331330134833	-4.8	1	results/phase5/validation_split_summary.tsv	R21	rel_err_p2_5		
+main	300to600t1GT007191901331330134833	3.3	2	results/phase5/validation_split_summary.tsv	R21	rel_err_p97_5		
+main	holds995100995	99.5	1	results/phase5/validation_split_summary.tsv	R1	sub07_interval_holds_share		
+main	holds995100995	100	1	results/phase5/validation_split_summary.tsv	R11	sub07_interval_holds_share		
+main	holds995100995	99.5	2	results/phase5/validation_split_summary.tsv	R21	sub07_interval_holds_share		
+main	450to908t102SGTb0141713005023	450	1	results/phase5/validation_split_summary.tsv	R9	n0		
+main	450to908t102SGTb0141713005023	908	1	results/phase5/validation_split_summary.tsv	R9	n_target		
+main	450to908t102SGTb0141713005023	1.02	1	notation (design constant or label in the text)				design constant or label in the text
+main	450to908t102SGTb0141713005023	-0.14	1	results/phase5/validation_split_summary.tsv	R9	rel_err_mean		
+main	450to908t102SGTb0141713005023	-1.7	1	results/phase5/validation_split_summary.tsv	R9	rel_err_p2_5		
+main	450to908t102SGTb0141713005023	1.3	1	results/phase5/validation_split_summary.tsv	R9	rel_err_p97_5		
+main	450to908t102SGTb0141713005023	-0.05	1	results/phase5/validation_split_summary.tsv	R19	rel_err_mean		
+main	450to908t102SGTb0141713005023	0.23	1	results/phase5/validation_split_summary.tsv	R29	rel_err_mean		
+main	holds980980985	98.0	1	results/phase5/validation_split_summary.tsv	R9	sub07_interval_holds_share		
+main	holds980980985	98.0	2	results/phase5/validation_split_summary.tsv	R19	sub07_interval_holds_share		
+main	holds980980985	98.5	1	results/phase5/validation_split_summary.tsv	R29	sub07_interval_holds_share		
+main	300to900t2SGTb088281212058281537435	300	1	results/phase5/validation_split_summary.tsv	R2	n0		
+main	300to900t2SGTb088281212058281537435	900	1	results/phase5/validation_split_summary.tsv	R2	n_target		
+main	300to900t2SGTb088281212058281537435	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	300to900t2SGTb088281212058281537435	-0.88	1	results/phase5/validation_split_summary.tsv	R2	rel_err_mean		
+main	300to900t2SGTb088281212058281537435	-2.8	1	results/phase5/validation_split_summary.tsv	R2	rel_err_p2_5		
+main	300to900t2SGTb088281212058281537435	1.2	1	results/phase5/validation_split_summary.tsv	R2	rel_err_p97_5		
+main	300to900t2SGTb088281212058281537435	-1.20	1	results/phase5/validation_split_summary.tsv	R12	rel_err_mean		
+main	300to900t2SGTb088281212058281537435	-5.8	1	results/phase5/validation_split_summary.tsv	R12	rel_err_p2_5		
+main	300to900t2SGTb088281212058281537435	2.8	1	results/phase5/validation_split_summary.tsv	R12	rel_err_p97_5		
+main	300to900t2SGTb088281212058281537435	-1.53	1	results/phase5/validation_split_summary.tsv	R22	rel_err_mean		
+main	300to900t2SGTb088281212058281537435	-7.4	1	results/phase5/validation_split_summary.tsv	R22	rel_err_p2_5		
+main	300to900t2SGTb088281212058281537435	3.5	1	results/phase5/validation_split_summary.tsv	R22	rel_err_p97_5		
+main	holds970965970	97.0	1	results/phase5/validation_split_summary.tsv	R2	sub07_interval_holds_share		
+main	holds970965970	96.5	1	results/phase5/validation_split_summary.tsv	R12	sub07_interval_holds_share		
+main	holds970965970	97.0	2	results/phase5/validation_split_summary.tsv	R22	sub07_interval_holds_share		
+main	SGTP255357390	-2.55	1	results/phase5/validation_split_summary.tsv	R3	rel_err_mean		
+main	SGTP255357390	-3.57	1	results/phase5/validation_split_summary.tsv	R13	rel_err_mean		
+main	SGTP255357390	-3.90	1	results/phase5/validation_split_summary.tsv	R23	rel_err_mean		
+main	Zou065125185	-0.65	1	results/phase5/validation_split_summary.tsv	R4	rel_err_mean		
+main	Zou065125185	-1.25	1	results/phase5/validation_split_summary.tsv	R14	rel_err_mean		
+main	Zou065125185	-1.85	1	results/phase5/validation_split_summary.tsv	R24	rel_err_mean		
+main	Gravellower055066089	-0.55	1	results/phase5/validation_split_summary.tsv	R5	rel_err_mean		
+main	Gravellower055066089	-0.66	1	results/phase5/validation_split_summary.tsv	R15	rel_err_mean		
+main	Gravellower055066089	-0.89	1	results/phase5/validation_split_summary.tsv	R25	rel_err_mean		
+main	Gravelupper029048056	0.29	1	results/phase5/validation_split_summary.tsv	R6	rel_err_mean		
+main	Gravelupper029048056	0.48	1	results/phase5/validation_split_summary.tsv	R16	rel_err_mean		
+main	Gravelupper029048056	0.56	1	results/phase5/validation_split_summary.tsv	R26	rel_err_mean		
+main	boundshold170125175	17.0	1	results/phase5/validation_split_summary.tsv	R7	sub07_interval_holds_share		
+main	boundshold170125175	12.5	1	results/phase5/validation_split_summary.tsv	R17	sub07_interval_holds_share		
+main	boundshold170125175	17.5	1	results/phase5/validation_split_summary.tsv	R27	sub07_interval_holds_share		
+main	Slope600to900SGTb646475	600	1	notation (design constant or label in the text)				design constant or label in the text
+main	Slope600to900SGTb646475	900	1	notation (design constant or label in the text)				design constant or label in the text
+main	Slope600to900SGTb646475	-6.4	1	results/phase5/slope_validation_summary.tsv	R3	rel_err_mean		
+main	Slope600to900SGTb646475	-6.4	2	results/phase5/slope_validation_summary.tsv	R10	rel_err_mean		
+main	Slope600to900SGTb646475	-7.5	1	results/phase5/slope_validation_summary.tsv	R17	rel_err_mean		
+main	SGTP189205215	-18.9	1	results/phase5/slope_validation_summary.tsv	R4	rel_err_mean		
+main	SGTP189205215	-20.5	1	results/phase5/slope_validation_summary.tsv	R11	rel_err_mean		
+main	SGTP189205215	-21.5	1	results/phase5/slope_validation_summary.tsv	R18	rel_err_mean		
+main	Leftmeanrelativeerrorand25975rangeover200splitsforthreedesigns	2.5	1	notation (design constant or label in the text)				design constant or label in the text
+main	Leftmeanrelativeerrorand25975rangeover200splitsforthreedesigns	97.5	1	notation (design constant or label in the text)				design constant or label in the text
+main	Leftmeanrelativeerrorand25975rangeover200splitsforthreedesigns	200	1	results/phase5/validation_split_summary.tsv	R1	n_draws		
+main	Rightmeanrelativeerroroffiveestimatorsatt2300to900genomesendfigure	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	Rightmeanrelativeerroroffiveestimatorsatt2300to900genomesendfigure	300	1	results/phase5/validation_split_summary.tsv	R2	n0		
+main	Rightmeanrelativeerroroffiveestimatorsatt2300to900genomesendfigure	900	1	results/phase5/validation_split_summary.tsv	R2	n_target		
+main	Yieldrisessteeplywithcoverageuptoabout166xandisflataboveFigure	16.6	1	results/derived/derived_numbers.tsv	key=plateau_cut_coverage_x	value		
+main	AnAlugenomeat45xadds270167374lociat97x710at134x881andat183x977	4.5	1	results/phase4d/proxy_bin_to_coverage.tsv	R1	coverage_median		
+main	AnAlugenomeat45xadds270167374lociat97x710at134x881andat183x977	2.70	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R1	yield_mean		
+main	AnAlugenomeat45xadds270167374lociat97x710at134x881andat183x977	1.67	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R1	lo		
+main	AnAlugenomeat45xadds270167374lociat97x710at134x881andat183x977	3.74	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R1	hi		
+main	AnAlugenomeat45xadds270167374lociat97x710at134x881andat183x977	9.7	1	results/phase4d/proxy_bin_to_coverage.tsv	R2	coverage_median		
+main	AnAlugenomeat45xadds270167374lociat97x710at134x881andat183x977	7.10	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R2	yield_mean		
+main	AnAlugenomeat45xadds270167374lociat97x710at134x881andat183x977	13.4	1	results/phase4d/proxy_bin_to_coverage.tsv	R3	coverage_median		
+main	AnAlugenomeat45xadds270167374lociat97x710at134x881andat183x977	8.81	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R3	yield_mean		
+main	AnAlugenomeat45xadds270167374lociat97x710at134x881andat183x977	18.3	1	results/phase4d/proxy_bin_to_coverage.tsv	R4	coverage_median		
+main	AnAlugenomeat45xadds270167374lociat97x710at134x881andat183x977	9.77	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R4	yield_mean		
+main	Abovethatthevaluesare958and938	9.58	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R5	yield_mean		
+main	Abovethatthevaluesare958and938	9.38	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R6	yield_mean		
+main	L1risesfrom107at45xto236267at97xandaboveandSVAfrom081to120153	1.07	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R15	yield_mean		
+main	L1risesfrom107at45xto236267at97xandaboveandSVAfrom081to120153	4.5	1	results/phase4d/proxy_bin_to_coverage.tsv	R1	coverage_median		
+main	L1risesfrom107at45xto236267at97xandaboveandSVAfrom081to120153	2.36	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R19	yield_mean		
+main	L1risesfrom107at45xto236267at97xandaboveandSVAfrom081to120153	2.67	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R18	yield_mean		
+main	L1risesfrom107at45xto236267at97xandaboveandSVAfrom081to120153	9.7	1	results/phase4d/proxy_bin_to_coverage.tsv	R2	coverage_median		
+main	L1risesfrom107at45xto236267at97xandaboveandSVAfrom081to120153	0.81	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R29	yield_mean		
+main	L1risesfrom107at45xto236267at97xandaboveandSVAfrom081to120153	1.20	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R30	yield_mean		
+main	L1risesfrom107at45xto236267at97xandaboveandSVAfrom081to120153	1.53	1	results/phase5/loo_yield_by_depth_bin_jackknife.tsv	R32	yield_mean		
+main	TheratioofcohortmixtoplateauY109260973and0937agreeswiththesingletonshortfallfrom	0.926	1	results/derived/derived_numbers.tsv	key=y1_cohort_mix_over_plateau_Alu	value		
+main	TheratioofcohortmixtoplateauY109260973and0937agreeswiththesingletonshortfallfrom	0.973	1	results/derived/derived_numbers.tsv	key=y1_cohort_mix_over_plateau_L1	value		
+main	TheratioofcohortmixtoplateauY109260973and0937agreeswiththesingletonshortfallfrom	0.937	1	results/derived/derived_numbers.tsv	key=y1_cohort_mix_over_plateau_SVA	value		
+main	TheratioofcohortmixtoplateauY109260973and0937agreeswiththesingletonshortfallfrom	0.922	1	results/phase4d/shortfall_ont_only.tsv	R1	shortfall_share	compl	
+main	TheratioofcohortmixtoplateauY109260973and0937agreeswiththesingletonshortfallfrom	0.973	2	results/phase4d/shortfall_ont_only.tsv	R4	shortfall_share	compl	
+main	TheratioofcohortmixtoplateauY109260973and0937agreeswiththesingletonshortfallfrom	0.946	1	results/phase4d/shortfall_ont_only.tsv	R7	shortfall_share	compl	
+main	TheAlushortfallis7855101or660loci	7.8	1	results/phase4d/shortfall_ont_only.tsv	R1	shortfall_share		
+main	TheAlushortfallis7855101or660loci	5.5	1	results/phase4d/shortfall_ont_only.tsv	R1	shortfall_lo		
+main	TheAlushortfallis7855101or660loci	10.1	1	results/phase4d/shortfall_ont_only.tsv	R1	shortfall_hi		
+main	TheAlushortfallis7855101or660loci	660	1	results/phase4d/shortfall_ont_only.tsv	R1	shortfall_incidences		
+main	Itdependsonthechoiceofplateaucountedfrom1014mediansupportitis38	10	1	notation (design constant or label in the text)				design constant or label in the text
+main	Itdependsonthechoiceofplateaucountedfrom1014mediansupportitis38	14	1	notation (design constant or label in the text)				design constant or label in the text
+main	Itdependsonthechoiceofplateaucountedfrom1014mediansupportitis38	3.8	1	results/phase4d/shortfall_plateau_sensitivity.tsv	R1	shortfall_share		
+main	Forlociwith2carrierstheratiois076for35itis067andfor620andmorethan20itis076	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	Forlociwith2carrierstheratiois076for35itis067andfor620andmorethan20itis076	0.76	1	results/phase4d/depth_by_k_rate_ratios.tsv	R4	rate_ratio		
+main	Forlociwith2carrierstheratiois076for35itis067andfor620andmorethan20itis076	3	1	notation (design constant or label in the text)				design constant or label in the text
+main	Forlociwith2carrierstheratiois076for35itis067andfor620andmorethan20itis076	5	1	notation (design constant or label in the text)				design constant or label in the text
+main	Forlociwith2carrierstheratiois076for35itis067andfor620andmorethan20itis076	0.67	1	results/phase4d/depth_by_k_rate_ratios.tsv	R7	rate_ratio		
+main	Forlociwith2carrierstheratiois076for35itis067andfor620andmorethan20itis076	6	1	notation (design constant or label in the text)				design constant or label in the text
+main	Forlociwith2carrierstheratiois076for35itis067andfor620andmorethan20itis076	20	1	notation (design constant or label in the text)				design constant or label in the text
+main	Forlociwith2carrierstheratiois076for35itis067andfor620andmorethan20itis076	20	2	notation (design constant or label in the text)				design constant or label in the text
+main	Forlociwith2carrierstheratiois076for35itis067andfor620andmorethan20itis076	0.76	2	results/phase4d/depth_by_k_rate_ratios.tsv	R10	rate_ratio		
+main	At97xthesingletonratiois076andtheratiosforkge3are094096	9.7	1	results/phase4d/proxy_bin_to_coverage.tsv	R2	coverage_median		
+main	At97xthesingletonratiois076andtheratiosforkge3are094096	0.76	1	results/phase4d/depth_by_k_rate_ratios.tsv	R2	rate_ratio		
+main	At97xthesingletonratiois076andtheratiosforkge3are094096	0.94	1	results/phase4d/depth_by_k_rate_ratios.tsv	R8	rate_ratio		
+main	At97xthesingletonratiois076andtheratiosforkge3are094096	0.96	1	results/phase4d/depth_by_k_rate_ratios.tsv	R11	rate_ratio		
+main	Thesingletonratioat45xis036forL1and052forSVA	4.5	1	results/phase4d/proxy_bin_to_coverage.tsv	R1	coverage_median		
+main	Thesingletonratioat45xis036forL1and052forSVA	0.36	1	results/phase4d/depth_by_k_rate_ratios.tsv	R136	rate_ratio		
+main	Thesingletonratioat45xis036forL1and052forSVA	0.52	1	results/phase4d/depth_by_k_rate_ratios.tsv	R271	rate_ratio		
+main	Panellociwhichenterwhateverthecohortdiscoversshownosingletondepletionat45x099056	4.5	1	results/phase4d/proxy_bin_to_coverage.tsv	R1	coverage_median		
+main	Panellociwhichenterwhateverthecohortdiscoversshownosingletondepletionat45x099056	0.99	1	results/phase4d/depth_by_k_rate_ratios.tsv	R46	rate_ratio		
+main	Panellociwhichenterwhateverthecohortdiscoversshownosingletondepletionat45x099056	0.56	1	results/phase4d/depth_by_k_rate_ratios.tsv	R46	ci_lo		
+main	Panellociwhichenterwhateverthecohortdiscoversshownosingletondepletionat45x099056	1.77	1	results/phase4d/depth_by_k_rate_ratios.tsv	R46	ci_hi		
+main	Panellociwhichenterwhateverthecohortdiscoversshownosingletondepletionat45x099056	9.7	1	results/phase4d/proxy_bin_to_coverage.tsv	R2	coverage_median		
+main	Panellociwhichenterwhateverthecohortdiscoversshownosingletondepletionat45x099056	0.50	1	results/phase4d/depth_by_k_rate_ratios.tsv	R47	rate_ratio		
+main	Panellociwhichenterwhateverthecohortdiscoversshownosingletondepletionat45x099056	0.28	1	results/phase4d/depth_by_k_rate_ratios.tsv	R47	ci_lo		
+main	Panellociwhichenterwhateverthecohortdiscoversshownosingletondepletionat45x099056	0.89	1	results/phase4d/depth_by_k_rate_ratios.tsv	R47	ci_hi		
+main	Amodelinwhichalocuswithtwocarrierscanalsoenterthroughtheothercarrierpredictsarat	0.78	1	results/phase4d/k2_model_check.tsv	R1	predicted_k2_ratio		
+main	Amodelinwhichalocuswithtwocarrierscanalsoenterthroughtheothercarrierpredictsarat	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	Amodelinwhichalocuswithtwocarrierscanalsoenterthroughtheothercarrierpredictsarat	4.5	1	results/phase4d/proxy_bin_to_coverage.tsv	R1	coverage_median		
+main	Amodelinwhichalocuswithtwocarrierscanalsoenterthroughtheothercarrierpredictsarat	0.76	1	results/phase4d/k2_model_check.tsv	R1	observed_k2_ratio		
+main	Amodelinwhichalocuswithtwocarrierscanalsoenterthroughtheothercarrierpredictsarat	0.96	1	results/phase4d/k2_model_check.tsv	R2	predicted_k2_ratio		
+main	Amodelinwhichalocuswithtwocarrierscanalsoenterthroughtheothercarrierpredictsarat	9.7	1	results/phase4d/proxy_bin_to_coverage.tsv	R2	coverage_median		
+main	Amodelinwhichalocuswithtwocarrierscanalsoenterthroughtheothercarrierpredictsarat	0.82	1	results/phase4d/k2_model_check.tsv	R2	observed_k2_ratio		
+main	Amodelinwhichalocuswithtwocarrierscanalsoenterthroughtheothercarrierpredictsarat	0.69	1	results/phase4d/k2_model_check.tsv	R2	obs_lo		
+main	Amodelinwhichalocuswithtwocarrierscanalsoenterthroughtheothercarrierpredictsarat	0.95	1	results/phase4d/k2_model_check.tsv	R2	obs_hi		
+main	Thestepbetweenk1andk2isthepatternofcountdependententryonestagedetectionwouldthin	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	Thestepbetweenk1andk2isthepatternofcountdependententryonestagedetectionwouldthin	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	DashedlinecohortmeanY1endfigurebeginfiguretcenteringincludegraphicscaptionRatera	908	1	results/phase1/sample_overlap_matrix.tsv	R3	vienna_phased_908		
+main	piandcorrectedyieldsThedesignsgiveoverlappingrangesforpi1Table	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	ForAlutheassemblydesignwithalllossatKi0givesalowerboundof06500810	0	1	notation (design constant or label in the text)				design constant or label in the text
+main	ForAlutheassemblydesignwithalllossatKi0givesalowerboundof06500810	0.650	1	results/phase4g/yield_with_s_ranges.tsv	R10	pi1_min		
+main	ForAlutheassemblydesignwithalllossatKi0givesalowerboundof06500810	0.810	1	results/phase4g/yield_with_s_ranges.tsv	R10	pi1_max		
+main	TheDELLYcarriercountgives07120838andtheparentdesign08580885	0.712	1	results/phase4g/delly_K_pi_estimates.tsv	R6	pi1		
+main	TheDELLYcarriercountgives07120838andtheparentdesign08580885	0.838	1	results/phase4g/delly_K_pi_estimates.tsv	R1	pi1		
+main	TheDELLYcarriercountgives07120838andtheparentdesign08580885	0.858	1	results/phase4g/parent_design_pi_a_corrected.tsv	R2	pi_A		
+main	TheDELLYcarriercountgives07120838andtheparentdesign08580885	0.885	1	results/phase4g/parent_design_pi_a_corrected.tsv	R3	pi_B		
+main	TheDELLYtestplaces36of66AluCcellsatcountzero054504260660against0414forAcellsFish	36	1	notation (design constant or label in the text)				design constant or label in the text
+main	TheDELLYtestplaces36of66AluCcellsatcountzero054504260660against0414forAcellsFish	66	1	results/phase4g/loss_stage_by_family.tsv	R1	n_cells		
+main	TheDELLYtestplaces36of66AluCcellsatcountzero054504260660against0414forAcellsFish	0.545	1	results/phase4g/delly_K_test_C_vs_A.tsv	R1	C_share_dK0		
+main	TheDELLYtestplaces36of66AluCcellsatcountzero054504260660against0414forAcellsFish	0.426	1	results/phase4g/delly_K_implied_shares.tsv	R1	obs_wilson_lo		
+main	TheDELLYtestplaces36of66AluCcellsatcountzero054504260660against0414forAcellsFish	0.660	1	results/phase4g/delly_K_implied_shares.tsv	R1	obs_wilson_hi		
+main	TheDELLYtestplaces36of66AluCcellsatcountzero054504260660against0414forAcellsFish	0.414	1	results/phase4g/delly_K_test_C_vs_A.tsv	R1	A_share_dK0		
+main	TheDELLYtestplaces36of66AluCcellsatcountzero054504260660against0414forAcellsFish	0.047	1	results/phase4g/delly_K_test_C_vs_A.tsv	R1	fisher_p		
+main	Thisliesbetweenthepredictionsoflossindependentofk0406andofalllossatk10731	0.406	1	results/phase4g/delly_K_implied_shares.tsv	R1	implied_share_K0_loss_independent_of_K		
+main	Thisliesbetweenthepredictionsoflossindependentofk0406andofalllossatk10731	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	Thisliesbetweenthepredictionsoflossindependentofk0406andofalllossatk10731	0.731	1	results/phase4g/delly_K_implied_shares.tsv	R1	implied_share_K0_Kmi_identification		
+main	ForchildrenwithbothparentsinthecohorttheAluCshareis004700250083and0035whenaparen	0.047	1	results/phase4g/child_truth_corrected_C_share.tsv	R1	C_share		
+main	ForchildrenwithbothparentsinthecohorttheAluCshareis004700250083and0035whenaparen	0.025	1	results/phase4g/child_truth_corrected_C_share.tsv	R1	wilson_lo		
+main	ForchildrenwithbothparentsinthecohorttheAluCshareis004700250083and0035whenaparen	0.083	1	results/phase4g/child_truth_corrected_C_share.tsv	R1	wilson_hi		
+main	ForchildrenwithbothparentsinthecohorttheAluCshareis004700250083and0035whenaparen	0.035	1	results/phase4g/child_truth_corrected_C_share.tsv	R4	C_share		
+main	Y2dependsmainlyonpi1relativetopi2andnodesignmeasuresthisratiowell	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	Y2dependsmainlyonpi1relativetopi2andnodesignmeasuresthisratiowell	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	Theassemblydesigndoesnotidentifyitsowesetpi2to109or08	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	Theassemblydesigndoesnotidentifyitsowesetpi2to109or08	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	Theassemblydesigndoesnotidentifyitsowesetpi2to109or08	0.9	1	notation (design constant or label in the text)				design constant or label in the text
+main	Theassemblydesigndoesnotidentifyitsowesetpi2to109or08	0.8	1	notation (design constant or label in the text)				design constant or label in the text
+main	TheparentdesigngivesAluratiosof08381201overitsvariantswithintervalsthatinclude1	0.838	1	results/phase4g/parent_design_pi_a_corrected.tsv	R17	pi_A		
+main	TheparentdesigngivesAluratiosof08381201overitsvariantswithintervalsthatinclude1	1.201	1	results/phase4g/parent_design_pi_a_corrected.tsv	R16	pi_B		
+main	TheparentdesigngivesAluratiosof08381201overitsvariantswithintervalsthatinclude1	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	TheDELLYdesigngivesAlupointestimatesof07650900withintervalsthatreachabout1	0.765	1	results/phase4g/delly_K_pi_estimates.tsv	R2	ratio		
+main	TheDELLYdesigngivesAlupointestimatesof07650900withintervalsthatreachabout1	0.900	1	results/phase4g/delly_K_pi_estimates.tsv	R1	ratio		
+main	TheDELLYdesigngivesAlupointestimatesof07650900withintervalsthatreachabout1	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	TheSVAparentratiorestsonanunstableestimateofpi2andisnotused	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	Overtheassemblyandparentdesignsthepointestimatesraisetheyieldby30to167forAlu27to	3.0	1	results/phase5/yield_final_main.tsv	R1	Y2_rel_correction_pct_min_cohort_mix		
+main	Overtheassemblyandparentdesignsthepointestimatesraisetheyieldby30to167forAlu27to	16.7	1	results/phase5/yield_final_main.tsv	R1	Y2_rel_correction_pct_max_cohort_mix		
+main	Overtheassemblyandparentdesignsthepointestimatesraisetheyieldby30to167forAlu27to	2.7	1	results/phase5/yield_final_main.tsv	R2	Y1_plateau_hi		
+main	Overtheassemblyandparentdesignsthepointestimatesraisetheyieldby30to167forAlu27to	16.9	1	results/phase5/yield_final_main.tsv	R2	Y2_rel_correction_pct_max_cohort_mix		
+main	Overtheassemblyandparentdesignsthepointestimatesraisetheyieldby30to167forAlu27to	0.6	1	results/phase5/yield_final_main.tsv	R3	Y2_rel_correction_pct_min_cohort_mix		
+main	Overtheassemblyandparentdesignsthepointestimatesraisetheyieldby30to167forAlu27to	8.0	1	results/phase5/yield_final_main.tsv	R3	Y2_rel_correction_pct_max_cohort_mix		
+main	Y2rangesover9211043AlulociforthecohortmixTableFigureeachdesigninSupplementaryTab	9.21	1	results/phase5/yield_final_main.tsv	R1	Y1_cohort_mix_hi		
+main	Y2rangesover9211043AlulociforthecohortmixTableFigureeachdesigninSupplementaryTab	10.43	1	results/phase5/yield_final_main.tsv	R1	Y2_cohort_mix_max		
+main	Withoutthemonotoneconstraintthelowerendis873	8.73	1	results/phase5/yield_Y1_Y2_Y3_final.tsv	R1	Y2_min		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	9.54	1	results/phase5/yield_Y2_delly_design.tsv	R85	delly_Y2_min		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	10.11	1	results/phase5/yield_Y2_delly_design.tsv	R85	delly_Y2_max		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	6.7	1	results/phase5/yield_Y2_delly_design.tsv	R85	delly_rel_pct_min		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	13.1	1	results/phase5/yield_Y2_delly_design.tsv	R85	delly_rel_pct_max		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	2.57	1	results/phase5/yield_Y2_delly_design.tsv	R87	delly_Y2_min		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	2.78	1	results/phase5/yield_Y2_delly_design.tsv	R87	delly_Y2_max		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	3.7	1	results/phase5/yield_Y2_delly_design.tsv	R87	delly_rel_pct_min		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	12.4	1	results/phase5/yield_Y2_delly_design.tsv	R87	delly_rel_pct_max		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	1.43	1	results/phase5/yield_Y2_delly_design.tsv	R89	delly_Y2_min		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	1.48	1	results/phase5/yield_Y2_delly_design.tsv	R89	delly_Y2_max		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	1.8	1	results/phase5/yield_Y2_delly_design.tsv	R89	delly_rel_pct_min		
+main	TheDELLYcarriercountdesigncomputedwiththesameestimatorgivesY2of9541011Alu67to131	5.5	1	results/phase5/yield_Y2_delly_design.tsv	R89	delly_rel_pct_max		
+main	Of66AluCcellswithaDELLYcallinplateautruthgenomes24havenographrecordand20weregeno	66	1	results/phase4g/loss_stage_by_family.tsv	R1	n_cells		
+main	Of66AluCcellswithaDELLYcallinplateautruthgenomes24havenographrecordand20weregeno	24	1	results/phase4g/loss_stage_by_family.tsv	R1	no_panel_record		
+main	Of66AluCcellswithaDELLYcallinplateautruthgenomes24havenographrecordand20weregeno	20	1	results/phase4g/loss_stage_by_family.tsv	R1	genotyped_AC0		
+main	Fourhadcarriersbutarenotinthefinalreleaseand18areinthereleasewithalabelotherthan	18	1	results/phase4g/loss_stage_by_family.tsv	R1	in_final		
+main	Of50AluCcellswithoutaDELLYcall49havenographrecord	50	1	results/phase4g/loss_stage_by_family.tsv	R2	n_cells		
+main	Of50AluCcellswithoutaDELLYcall49havenographrecord	49	1	results/phase4g/loss_stage_by_family.tsv	R2	no_panel_record		
+main	Rawcallsexistat0523ofsingletonAluCcellsagainst0958ofAcells	0.523	1	results/phase4f/c_cells_rawcalls.tsv	R146	share		
+main	Rawcallsexistat0523ofsingletonAluCcellsagainst0958ofAcells	0.958	1	results/phase4g/C_decomposition_by_count_class.tsv	R1	call_A		
+main	Includingsandpi1thelatentyieldY3ofaplateaugenomeis10841456Alulociwithoutsand1137	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	Includingsandpi1thelatentyieldY3ofaplateaugenomeis10841456Alulociwithoutsand1137	10.84	1	results/phase5/yield_final_main.tsv	R1	Y3_plateau_without_s_min		
+main	Includingsandpi1thelatentyieldY3ofaplateaugenomeis10841456Alulociwithoutsand1137	14.56	1	results/phase5/yield_final_main.tsv	R1	Y3_plateau_without_s_max		
+main	Includingsandpi1thelatentyieldY3ofaplateaugenomeis10841456Alulociwithoutsand1137	11.37	1	results/phase5/yield_final_main.tsv	R1	Y3_plateau_with_s_min		
+main	Includingsandpi1thelatentyieldY3ofaplateaugenomeis10841456Alulociwithoutsand1137	15.28	1	results/phase5/yield_final_main.tsv	R1	Y3_plateau_with_s_max		
+main	Theassemblydesignwithpikge21givesalowerboundonpi1	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	Theassemblydesignwithpikge21givesalowerboundonpi1	1	2	notation (design constant or label in the text)				design constant or label in the text
+main	BottomfirststagewithoutarecordforCcellswithaDELLYcarriercallinplateautruthgenome	66	1	results/phase4g/loss_stage_by_family.tsv	R1	n_cells		
+main	pi1assemblydesignlowerbound065008100590089907540973	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	pi1assemblydesignlowerbound065008100590089907540973	0.650	1	results/phase4g/yield_with_s_ranges.tsv	R10	pi1_min		
+main	pi1assemblydesignlowerbound065008100590089907540973	0.810	1	results/phase4g/yield_with_s_ranges.tsv	R10	pi1_max		
+main	pi1assemblydesignlowerbound065008100590089907540973	0.590	1	results/phase4g/yield_with_s_ranges.tsv	R13	pi1_min		
+main	pi1assemblydesignlowerbound065008100590089907540973	0.899	1	results/phase4g/yield_with_s_ranges.tsv	R13	pi1_max		
+main	pi1assemblydesignlowerbound065008100590089907540973	0.754	1	results/phase4g/yield_with_s_ranges.tsv	R16	pi1_min		
+main	pi1assemblydesignlowerbound065008100590089907540973	0.973	1	results/phase4g/yield_with_s_ranges.tsv	R16	pi1_max		
+main	pi1DELLYcarriercount071208380650087807850920	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	pi1DELLYcarriercount071208380650087807850920	0.712	1	results/phase4g/delly_K_pi_estimates.tsv	R6	pi1		
+main	pi1DELLYcarriercount071208380650087807850920	0.838	1	results/phase4g/delly_K_pi_estimates.tsv	R1	pi1		
+main	pi1DELLYcarriercount071208380650087807850920	0.650	1	results/phase4g/delly_K_pi_estimates.tsv	R14	pi1		
+main	pi1DELLYcarriercount071208380650087807850920	0.878	1	results/phase4g/delly_K_pi_estimates.tsv	R9	pi1		
+main	pi1DELLYcarriercount071208380650087807850920	0.785	1	results/phase4g/delly_K_pi_estimates.tsv	R22	pi1		
+main	pi1DELLYcarriercount071208380650087807850920	0.920	1	results/phase4g/delly_K_pi_estimates.tsv	R17	pi1		
+main	pi1parentdesign085808850701078807630921	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	pi1parentdesign085808850701078807630921	0.858	1	results/phase4g/parent_design_pi_a_corrected.tsv	R2	pi_A		
+main	pi1parentdesign085808850701078807630921	0.885	1	results/phase4g/parent_design_pi_a_corrected.tsv	R3	pi_B		
+main	pi1parentdesign085808850701078807630921	0.701	1	results/phase4g/parent_design_pi_a_corrected.tsv	R22	pi_A		
+main	pi1parentdesign085808850701078807630921	0.788	1	results/phase4g/parent_design_pi_a_corrected.tsv	R23	pi_B		
+main	pi1parentdesign085808850701078807630921	0.763	1	results/phase4g/parent_design_pi_a_corrected.tsv	R42	pi_A		
+main	pi1parentdesign085808850701078807630921	0.921	1	results/phase4g/parent_design_pi_a_corrected.tsv	R43	pi_B		
+main	pi1pi2DELLYcarriercount076509000744093309451024	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	pi1pi2DELLYcarriercount076509000744093309451024	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	pi1pi2DELLYcarriercount076509000744093309451024	0.765	1	results/phase4g/delly_K_pi_estimates.tsv	R2	ratio		
+main	pi1pi2DELLYcarriercount076509000744093309451024	0.900	1	results/phase4g/delly_K_pi_estimates.tsv	R1	ratio		
+main	pi1pi2DELLYcarriercount076509000744093309451024	0.744	1	results/phase4g/delly_K_pi_estimates.tsv	R10	ratio		
+main	pi1pi2DELLYcarriercount076509000744093309451024	0.933	1	results/phase4g/delly_K_pi_estimates.tsv	R9	ratio		
+main	pi1pi2DELLYcarriercount076509000744093309451024	0.945	1	results/phase4g/delly_K_pi_estimates.tsv	R18	ratio		
+main	pi1pi2DELLYcarriercount076509000744093309451024	1.024	1	results/phase4g/delly_K_pi_estimates.tsv	R17	ratio		
+main	pi1pi2parentdesign0838120108350976notused	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	pi1pi2parentdesign0838120108350976notused	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	pi1pi2parentdesign0838120108350976notused	0.838	1	results/phase4g/parent_design_pi_a_corrected.tsv	R17	pi_A		
+main	pi1pi2parentdesign0838120108350976notused	1.201	1	results/phase4g/parent_design_pi_a_corrected.tsv	R16	pi_B		
+main	pi1pi2parentdesign0838120108350976notused	0.835	1	results/phase4g/parent_design_pi_a_corrected.tsv	R35	pi_A		
+main	pi1pi2parentdesign0838120108350976notused	0.976	1	results/phase4g/parent_design_pi_a_corrected.tsv	R38	pi_B		
+main	Matchingerrormcommonrare009800280183001201600036	0.098	1	results/phase4f/m_range_and_u.tsv	R1	m_common		
+main	Matchingerrormcommonrare009800280183001201600036	0.028	1	results/phase4f/m_range_and_u.tsv	R1	m_rare		
+main	Matchingerrormcommonrare009800280183001201600036	0.183	1	results/phase4f/m_range_and_u.tsv	R5	m_common		
+main	Matchingerrormcommonrare009800280183001201600036	0.012	1	results/phase4f/m_range_and_u.tsv	R5	m_rare		
+main	Matchingerrormcommonrare009800280183001201600036	0.160	1	results/phase4f/m_range_and_u.tsv	R9	m_common		
+main	Matchingerrormcommonrare009800280183001201600036	0.036	1	results/phase4f/m_range_and_u.tsv	R9	m_rare		
+main	CcellswithaDELLYcall661710	66	1	results/phase4g/loss_stage_by_family.tsv	R1	n_cells		
+main	CcellswithaDELLYcall661710	17	1	results/phase4g/loss_stage_by_family.tsv	R5	n_cells		
+main	CcellswithaDELLYcall661710	10	1	results/phase4g/loss_stage_by_family.tsv	R9	n_cells		
+main	quadnographrecord2484	24	1	results/phase4g/loss_stage_by_family.tsv	R1	no_panel_record		
+main	quadnographrecord2484	8	1	results/phase4g/loss_stage_by_family.tsv	R5	no_panel_record		
+main	quadnographrecord2484	4	1	results/phase4g/loss_stage_by_family.tsv	R9	no_panel_record		
+main	quadgenotypednocarrier2055	20	1	results/phase4g/loss_stage_by_family.tsv	R1	genotyped_AC0		
+main	quadgenotypednocarrier2055	5	1	results/phase4g/loss_stage_by_family.tsv	R5	genotyped_AC0		
+main	quadgenotypednocarrier2055	5	2	results/phase4g/loss_stage_by_family.tsv	R9	genotyped_AC0		
+main	quadcarriersnotinrelease410	4	1	results/phase4g/loss_stage_by_family.tsv	R1	genotyped_with_carriers_not_in_final		
+main	quadcarriersnotinrelease410	1	1	results/phase4g/loss_stage_by_family.tsv	R5	genotyped_with_carriers_not_in_final		
+main	quadcarriersnotinrelease410	0	1	results/phase4g/loss_stage_by_family.tsv	R9	genotyped_with_carriers_not_in_final		
+main	quadinreleaseotherlabel1831	18	1	results/phase4g/loss_stage_by_family.tsv	R1	in_final		
+main	quadinreleaseotherlabel1831	3	1	results/phase4g/loss_stage_by_family.tsv	R5	in_final		
+main	quadinreleaseotherlabel1831	1	1	results/phase4g/loss_stage_by_family.tsv	R9	no_panel_record_hi		
+main	Ccellswithoutacallnographrecord49of508of103of3	49	1	results/phase4g/loss_stage_by_family.tsv	R2	no_panel_record		
+main	Ccellswithoutacallnographrecord49of508of103of3	50	1	results/phase4g/loss_stage_by_family.tsv	R2	n_cells		
+main	Ccellswithoutacallnographrecord49of508of103of3	8	1	results/phase4g/loss_stage_by_family.tsv	R6	no_panel_record		
+main	Ccellswithoutacallnographrecord49of508of103of3	10	1	results/phase4g/loss_stage_by_family.tsv	R6	n_cells		
+main	Ccellswithoutacallnographrecord49of508of103of3	3	1	results/phase4g/loss_stage_by_family.tsv	R10	n_cells		
+main	Ccellswithoutacallnographrecord49of508of103of3	3	2	results/phase4g/loss_stage_by_family.tsv	R10	n_cells		
+main	Adding454genomest05yields796763830newAlulociperaddedgenomeTable	454	1	results/phase5/new_loci_by_frequency_class_main.tsv	R4	added_genomes		
+main	Adding454genomest05yields796763830newAlulociperaddedgenomeTable	0.5	1	notation (design constant or label in the text)				design constant or label in the text
+main	Adding454genomest05yields796763830newAlulociperaddedgenomeTable	7.96	1	results/phase5/new_loci_by_frequency_class_main.tsv	R4	new_loci_per_added_genome		
+main	Adding454genomest05yields796763830newAlulociperaddedgenomeTable	7.63	1	results/phase5/new_loci_by_frequency_class_main.tsv	R4	lo_per_added_genome		
+main	Adding454genomest05yields796763830newAlulociperaddedgenomeTable	8.30	1	results/phase5/new_loci_by_frequency_class_main.tsv	R4	hi_per_added_genome		
+main	Ofthese714arecarriedonceamongtheaddedgenomesand082twotofivetimes	7.14	1	results/phase5/new_loci_by_frequency_class_main.tsv	R1	new_loci_per_added_genome		
+main	Ofthese714arecarriedonceamongtheaddedgenomesand082twotofivetimes	0.82	1	results/phase5/new_loci_by_frequency_class_main.tsv	R2	new_loci_per_added_genome		
+main	On606to908splitstheerrorsofthemeanwerebelow06foreveryfamilyandclassshownexceptSV	606	1	notation (design constant or label in the text)				design constant or label in the text
+main	On606to908splitstheerrorsofthemeanwerebelow06foreveryfamilyandclassshownexceptSV	908	1	notation (design constant or label in the text)				design constant or label in the text
+main	On606to908splitstheerrorsofthemeanwerebelow06foreveryfamilyandclassshownexceptSV	0.6	1	results/derived/derived_numbers.tsv	key=max_abs_error_of_means_606to908_excl_sva_k2_5_pct	value	ub	
+main	On606to908splitstheerrorsofthemeanwerebelow06foreveryfamilyandclassshownexceptSV	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	On606to908splitstheerrorsofthemeanwerebelow06foreveryfamilyandclassshownexceptSV	5	1	notation (design constant or label in the text)				design constant or label in the text
+main	On606to908splitstheerrorsofthemeanwerebelow06foreveryfamilyandclassshownexceptSV	-1.21	1	results/phase5/new_loci_by_frequency_class_main.tsv	R18	validation_error_of_means_pct		
+main	Themethodofatt1isinSupplementaryTableS6	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	begintabletcenteringsmallcaptionNewlociperaddedgenomewhen454genomesareaddedtothe	454	1	results/phase5/new_loci_by_frequency_class_main.tsv	R1	added_genomes		
+main	begintabletcenteringsmallcaptionNewlociperaddedgenomewhen454genomesareaddedtothe	908	1	results/phase1/sample_overlap_matrix.tsv	R3	vienna_phased_908		
+main	begintabletcenteringsmallcaptionNewlociperaddedgenomewhen454genomesareaddedtothe	0.5	1	notation (design constant or label in the text)				design constant or label in the text
+main	Validationmeanerroron606to908splits	606	1	notation (design constant or label in the text)				design constant or label in the text
+main	Validationmeanerroron606to908splits	908	1	results/phase1/sample_overlap_matrix.tsv	R3	vienna_phased_908		
+main	k1k25allnew	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	k1k25allnew	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	k1k25allnew	5	1	notation (design constant or label in the text)				design constant or label in the text
+main	Alu714666762082057106796763830	7.14	1	results/phase5/new_loci_by_frequency_class_main.tsv	R1	new_loci_per_added_genome		
+main	Alu714666762082057106796763830	6.66	1	results/phase5/new_loci_by_frequency_class_main.tsv	R1	lo_per_added_genome		
+main	Alu714666762082057106796763830	7.62	1	results/phase5/new_loci_by_frequency_class_main.tsv	R1	hi_per_added_genome		
+main	Alu714666762082057106796763830	0.82	1	results/phase5/new_loci_by_frequency_class_main.tsv	R2	new_loci_per_added_genome		
+main	Alu714666762082057106796763830	0.57	1	results/phase5/new_loci_by_frequency_class_main.tsv	R2	lo_per_added_genome		
+main	Alu714666762082057106796763830	1.06	1	results/phase5/new_loci_by_frequency_class_main.tsv	R2	hi_per_added_genome		
+main	Alu714666762082057106796763830	7.96	1	results/phase5/new_loci_by_frequency_class_main.tsv	R4	new_loci_per_added_genome		
+main	Alu714666762082057106796763830	7.63	1	results/phase5/new_loci_by_frequency_class_main.tsv	R4	lo_per_added_genome		
+main	Alu714666762082057106796763830	8.30	1	results/phase5/new_loci_by_frequency_class_main.tsv	R4	hi_per_added_genome		
+main	quadvalidation039051039	0.39	1	results/phase5/new_loci_by_frequency_class_main.tsv	R1	validation_error_of_means_pct		
+main	quadvalidation039051039	0.51	1	results/phase5/new_loci_by_frequency_class_main.tsv	R2	validation_error_of_means_pct		
+main	quadvalidation039051039	0.39	2	results/phase5/new_loci_by_frequency_class_main.tsv	R4	validation_error_of_means_pct		
+main	L1205182227020009030224208240	2.05	1	results/phase5/new_loci_by_frequency_class_main.tsv	R9	new_loci_per_added_genome		
+main	L1205182227020009030224208240	1.82	1	results/phase5/new_loci_by_frequency_class_main.tsv	R9	lo_per_added_genome		
+main	L1205182227020009030224208240	2.27	1	results/phase5/new_loci_by_frequency_class_main.tsv	R9	hi_per_added_genome		
+main	L1205182227020009030224208240	0.20	1	results/phase5/new_loci_by_frequency_class_main.tsv	R10	new_loci_per_added_genome		
+main	L1205182227020009030224208240	0.09	1	results/phase5/new_loci_by_frequency_class_main.tsv	R10	lo_per_added_genome		
+main	L1205182227020009030224208240	0.30	1	results/phase5/new_loci_by_frequency_class_main.tsv	R10	hi_per_added_genome		
+main	L1205182227020009030224208240	2.24	1	results/phase5/new_loci_by_frequency_class_main.tsv	R12	new_loci_per_added_genome		
+main	L1205182227020009030224208240	2.08	1	results/phase5/new_loci_by_frequency_class_main.tsv	R12	lo_per_added_genome		
+main	L1205182227020009030224208240	2.40	1	results/phase5/new_loci_by_frequency_class_main.tsv	R12	hi_per_added_genome		
+main	quadvalidation018046013	0.18	1	results/phase5/new_loci_by_frequency_class_main.tsv	R9	validation_error_of_means_pct		
+main	quadvalidation018046013	-0.46	1	results/phase5/new_loci_by_frequency_class_main.tsv	R10	validation_error_of_means_pct		
+main	quadvalidation018046013	0.13	1	results/phase5/new_loci_by_frequency_class_main.tsv	R12	validation_error_of_means_pct		
+main	SVA121106136009002016130119141	1.21	1	results/phase5/new_loci_by_frequency_class_main.tsv	R17	new_loci_per_added_genome		
+main	SVA121106136009002016130119141	1.06	1	results/phase5/new_loci_by_frequency_class_main.tsv	R17	lo_per_added_genome		
+main	SVA121106136009002016130119141	1.36	1	results/phase5/new_loci_by_frequency_class_main.tsv	R17	hi_per_added_genome		
+main	SVA121106136009002016130119141	0.09	1	results/phase5/new_loci_by_frequency_class_main.tsv	R18	new_loci_per_added_genome		
+main	SVA121106136009002016130119141	0.02	1	results/phase5/new_loci_by_frequency_class_main.tsv	R18	lo_per_added_genome		
+main	SVA121106136009002016130119141	0.16	1	results/phase5/new_loci_by_frequency_class_main.tsv	R18	hi_per_added_genome		
+main	SVA121106136009002016130119141	1.30	1	results/phase5/new_loci_by_frequency_class_main.tsv	R20	new_loci_per_added_genome		
+main	SVA121106136009002016130119141	1.19	1	results/phase5/new_loci_by_frequency_class_main.tsv	R20	lo_per_added_genome		
+main	SVA121106136009002016130119141	1.41	1	results/phase5/new_loci_by_frequency_class_main.tsv	R20	hi_per_added_genome		
+main	quadvalidation020121010	0.20	1	results/phase5/new_loci_by_frequency_class_main.tsv	R17	validation_error_of_means_pct		
+main	quadvalidation020121010	-1.21	1	results/phase5/new_loci_by_frequency_class_main.tsv	R18	validation_error_of_means_pct		
+main	quadvalidation020121010	0.10	1	results/phase5/new_loci_by_frequency_class_main.tsv	R20	validation_error_of_means_pct		
+main	WiththepredictedslopesforcedtobenonincreasingtheAluyieldfallsbelowfivenewlociper	2,353	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R1	cohort_size_at_crossing		
+main	WiththepredictedslopesforcedtobenonincreasingtheAluyieldfallsbelowfivenewlociper	1,666	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R1	lo		
+main	WiththepredictedslopesforcedtobenonincreasingtheAluyieldfallsbelowfivenewlociper	2,657	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R1	hi		
+main	WiththepredictedslopesforcedtobenonincreasingtheAluyieldfallsbelowfivenewlociper	2,348	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R5	cohort_size_at_crossing		
+main	L1fallsbelowtwoatabout143212551765andSVAbelowoneatabout206016322644Table	1,432	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R50	cohort_size_at_crossing		
+main	L1fallsbelowtwoatabout143212551765andSVAbelowoneatabout206016322644Table	1,255	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R50	lo		
+main	L1fallsbelowtwoatabout143212551765andSVAbelowoneatabout206016322644Table	1,765	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R50	hi		
+main	L1fallsbelowtwoatabout143212551765andSVAbelowoneatabout206016322644Table	2,060	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R99	cohort_size_at_crossing		
+main	L1fallsbelowtwoatabout143212551765andSVAbelowoneatabout206016322644Table	1,632	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R99	lo		
+main	L1fallsbelowtwoatabout143212551765andSVAbelowoneatabout206016322644Table	2,644	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R99	hi		
+main	WithouttheconstrainttheSVAchordsloperisesfrom121at1362genomesto135at1816andSVAcr	1,362	1	results/phase6/marginal_yield_predicted_monotone.tsv	R145	cohort_size		
+main	WithouttheconstrainttheSVAchordsloperisesfrom121at1362genomesto135at1816andSVAcr	1,816	1	results/phase6/marginal_yield_predicted_monotone.tsv	R146	cohort_size		
+main	TheL1yieldisalreadybelowfiveandtheSVAyieldbelowfiveandtwoat908genomes	908	1	results/phase1/sample_overlap_matrix.tsv	R3	vienna_phased_908		
+main	Predictedslopeswere28belowobservedslopesinthesplittestssothesesizesarelikelylowe	2	1	results/derived/derived_numbers.tsv	key=slope_underprediction_min_pct	value		
+main	Predictedslopeswere28belowobservedslopesinthesplittestssothesesizesarelikelylowe	8	1	results/derived/derived_numbers.tsv	key=slope_underprediction_max_pct	value		
+main	Thresholdsthatarecrossedonlybeyondt2aregivenaslowerlimitsinSupplementarySectionS	2	1	notation (design constant or label in the text)				design constant or label in the text
+main	ThecohortyieldofanAlugenomeis134912441453forAFR815forEAS742forSAS733forAMRand594	13.49	1	results/phase5/loo_yield_by_group_cohort_jackknife.tsv	R1	yield_mean		
+main	ThecohortyieldofanAlugenomeis134912441453forAFR815forEAS742forSAS733forAMRand594	12.44	1	results/phase5/loo_yield_by_group_cohort_jackknife.tsv	R1	lo		
+main	ThecohortyieldofanAlugenomeis134912441453forAFR815forEAS742forSAS733forAMRand594	14.53	1	results/phase5/loo_yield_by_group_cohort_jackknife.tsv	R1	hi		
+main	ThecohortyieldofanAlugenomeis134912441453forAFR815forEAS742forSAS733forAMRand594	8.15	1	results/phase5/loo_yield_by_group_cohort_jackknife.tsv	R3	yield_mean		
+main	ThecohortyieldofanAlugenomeis134912441453forAFR815forEAS742forSAS733forAMRand594	7.42	1	results/phase5/loo_yield_by_group_cohort_jackknife.tsv	R5	yield_mean		
+main	ThecohortyieldofanAlugenomeis134912441453forAFR815forEAS742forSAS733forAMRand594	7.33	1	results/phase5/loo_yield_by_group_cohort_jackknife.tsv	R2	yield_mean		
+main	ThecohortyieldofanAlugenomeis134912441453forAFR815forEAS742forSAS733forAMRand594	5.94	1	results/phase5/loo_yield_by_group_cohort_jackknife.tsv	R4	yield_mean		
+main	Withingroupyieldsat150genomesare229522262364forAFRand214220322252forAMRagainst12	150	1	notation (design constant or label in the text)				design constant or label in the text
+main	Withingroupyieldsat150genomesare229522262364forAFRand214220322252forAMRagainst12	22.95	1	results/phase5/within_group_yield_n150_jackknife.tsv	R1	within_group_yield_n150		
+main	Withingroupyieldsat150genomesare229522262364forAFRand214220322252forAMRagainst12	22.26	1	results/phase5/within_group_yield_n150_jackknife.tsv	R1	lo		
+main	Withingroupyieldsat150genomesare229522262364forAFRand214220322252forAMRagainst12	23.64	1	results/phase5/within_group_yield_n150_jackknife.tsv	R1	hi		
+main	Withingroupyieldsat150genomesare229522262364forAFRand214220322252forAMRagainst12	21.42	1	results/phase5/within_group_yield_n150_jackknife.tsv	R2	within_group_yield_n150		
+main	Withingroupyieldsat150genomesare229522262364forAFRand214220322252forAMRagainst12	20.32	1	results/phase5/within_group_yield_n150_jackknife.tsv	R2	lo		
+main	Withingroupyieldsat150genomesare229522262364forAFRand214220322252forAMRagainst12	22.52	1	results/phase5/within_group_yield_n150_jackknife.tsv	R2	hi		
+main	Withingroupyieldsat150genomesare229522262364forAFRand214220322252forAMRagainst12	12.31	1	results/phase5/within_group_yield_n150_jackknife.tsv	R4	within_group_yield_n150		
+main	Withingroupyieldsat150genomesare229522262364forAFRand214220322252forAMRagainst12	13.24	1	results/phase5/within_group_yield_n150_jackknife.tsv	R5	within_group_yield_n150		
+main	ForL1andSVAthecohortyieldofanEASgenomeisthehighestofthefivegroupsL1342309376SVA1	3.42	1	results/phase5/loo_yield_by_group_cohort_jackknife.tsv	R13	yield_mean		
+main	ForL1andSVAthecohortyieldofanEASgenomeisthehighestofthefivegroupsL1342309376SVA1	3.09	1	results/phase5/loo_yield_by_group_cohort_jackknife.tsv	R13	lo		
+main	ForL1andSVAthecohortyieldofanEASgenomeisthehighestofthefivegroupsL1342309376SVA1	3.76	1	results/phase5/loo_yield_by_group_cohort_jackknife.tsv	R13	hi		
+main	ForL1andSVAthecohortyieldofanEASgenomeisthehighestofthefivegroupsL1342309376SVA1	1.86	1	results/phase5/loo_yield_by_group_cohort_jackknife.tsv	R23	yield_mean		
+main	Agreedyallocationof100AlugenomesalltoAFRgives390344433morenewlocithanallocationp	100	1	results/phase6/allocation_main.tsv	R1	budget		
+main	Agreedyallocationof100AlugenomesalltoAFRgives390344433morenewlocithanallocationp	39.0	1	results/phase6/allocation_main.tsv	R1	gain_over_proportional_pct		
+main	Agreedyallocationof100AlugenomesalltoAFRgives390344433morenewlocithanallocationp	34.4	1	results/phase6/allocation_main.tsv	R1	gain_over_proportional_lo		
+main	Agreedyallocationof100AlugenomesalltoAFRgives390344433morenewlocithanallocationp	43.3	1	results/phase6/allocation_main.tsv	R1	gain_over_proportional_hi		
+main	Thegainfallsto131for500genomesand63for1000	13.1	1	results/phase6/allocation_main.tsv	R2	gain_over_proportional_pct		
+main	Thegainfallsto131for500genomesand63for1000	500	1	results/phase6/allocation_main.tsv	R2	budget		
+main	Thegainfallsto131for500genomesand63for1000	6.3	1	results/phase6/allocation_main.tsv	R3	gain_over_proportional_pct		
+main	Thegainfallsto131for500genomesand63for1000	1,000	1	results/phase6/allocation_main.tsv	R3	budget		
+main	Summingthethreefamilieswitheachnewlocuscountedoncegivesgainsof25494and50	25.4	1	results/phase6/allocation_main.tsv	R10	gain_over_proportional_pct		
+main	Summingthethreefamilieswitheachnewlocuscountedoncegivesgainsof25494and50	9.4	1	results/phase6/allocation_main.tsv	R11	gain_over_proportional_pct		
+main	Summingthethreefamilieswitheachnewlocuscountedoncegivesgainsof25494and50	5.0	1	results/phase6/allocation_main.tsv	R12	gain_over_proportional_pct		
+main	Alumakesup7772and70ofthatsum	77	1	results/derived/derived_numbers.tsv	key=alu_share_of_summed_greedy_pct_budget100	value		
+main	Alumakesup7772and70ofthatsum	72	1	results/derived/derived_numbers.tsv	key=alu_share_of_summed_greedy_pct_budget500	value		
+main	Alumakesup7772and70ofthatsum	70	1	results/derived/derived_numbers.tsv	key=alu_share_of_summed_greedy_pct_budget1000	value		
+main	Atabudgetof100L1andSVAgenomesgotoEAS	100	1	results/phase6/allocation_main.tsv	R4	budget		
+main	Withnofixedcostpergenomethebestof5x10x15x20xand30xis10xforAluand5xforL1andSVA	5	1	notation (design constant or label in the text)				design constant or label in the text
+main	Withnofixedcostpergenomethebestof5x10x15x20xand30xis10xforAluand5xforL1andSVA	10	1	notation (design constant or label in the text)				design constant or label in the text
+main	Withnofixedcostpergenomethebestof5x10x15x20xand30xis10xforAluand5xforL1andSVA	15	1	notation (design constant or label in the text)				design constant or label in the text
+main	Withnofixedcostpergenomethebestof5x10x15x20xand30xis10xforAluand5xforL1andSVA	20	1	notation (design constant or label in the text)				design constant or label in the text
+main	Withnofixedcostpergenomethebestof5x10x15x20xand30xis10xforAluand5xforL1andSVA	30	1	notation (design constant or label in the text)				design constant or label in the text
+main	Withnofixedcostpergenomethebestof5x10x15x20xand30xis10xforAluand5xforL1andSVA	10	2	notation (design constant or label in the text)				design constant or label in the text
+main	Withnofixedcostpergenomethebestof5x10x15x20xand30xis10xforAluand5xforL1andSVA	5	2	notation (design constant or label in the text)				design constant or label in the text
+main	Withafixedcostequalto10xofsequencingitis15xforAluand10xforL1andSVA	10	1	notation (design constant or label in the text)				design constant or label in the text
+main	Withafixedcostequalto10xofsequencingitis15xforAluand10xforL1andSVA	15	1	notation (design constant or label in the text)				design constant or label in the text
+main	Withafixedcostequalto10xofsequencingitis15xforAluand10xforL1andSVA	10	2	notation (design constant or label in the text)				design constant or label in the text
+main	ThefittedWeibullcurvesgivecontinuousoptimaof124x96xand76xatthatfixedcostSuppleme	12.4	1	results/phase2b/optimal_depth.tsv	R4	x_opt_coverage		
+main	ThefittedWeibullcurvesgivecontinuousoptimaof124x96xand76xatthatfixedcostSuppleme	9.6	1	results/phase2b/optimal_depth.tsv	R22	x_opt_coverage		
+main	ThefittedWeibullcurvesgivecontinuousoptimaof124x96xand76xatthatfixedcostSuppleme	7.6	1	results/phase2b/optimal_depth.tsv	R40	x_opt_coverage		
+main	Sequencingeverygenomeat30xthencosts1518and17timesasmuchpersingleton	30	1	notation (design constant or label in the text)				design constant or label in the text
+main	Sequencingeverygenomeat30xthencosts1518and17timesasmuchpersingleton	1.5	1	results/phase2b/optimal_depth.tsv	R4	cost_per_singleton_vs_opt_at_30x		
+main	Sequencingeverygenomeat30xthencosts1518and17timesasmuchpersingleton	1.8	1	results/phase2b/optimal_depth.tsv	R22	cost_per_singleton_vs_opt_at_30x		
+main	Sequencingeverygenomeat30xthencosts1518and17timesasmuchpersingleton	1.7	1	results/phase2b/optimal_depth.tsv	R40	cost_per_singleton_vs_opt_at_30x		
+main	TheAlucurveisuncertainat5xfractionofplateauyield034028039	5	1	notation (design constant or label in the text)				design constant or label in the text
+main	TheAlucurveisuncertainat5xfractionofplateauyield034028039	0.34	1	results/phase6/depth_vs_number.tsv	R1	f_fraction_of_plateau		
+main	TheAlucurveisuncertainat5xfractionofplateauyield034028039	0.28	1	results/phase6/depth_vs_number.tsv	R1	f_lo		
+main	TheAlucurveisuncertainat5xfractionofplateauyield034028039	0.39	1	results/phase6/depth_vs_number.tsv	R1	f_hi		
+main	Acallerthatfinds10morenewlociisworthabout105extraAlugenomesinastudythatadds100ge	10	1	results/phase6/genome_equivalents.tsv	R3	delta		
+main	Acallerthatfinds10morenewlociisworthabout105extraAlugenomesinastudythatadds100ge	10.5	1	results/phase6/genome_equivalents.tsv	R3	extra_genomes_equivalent		
+main	Acallerthatfinds10morenewlociisworthabout105extraAlugenomesinastudythatadds100ge	100	1	results/phase6/genome_equivalents.tsv	R3	study_size_m0		
+main	Inastudythatadds908genomesitisworth10984148Alu9973158L1and17697319SVAgenomesagai	908	1	results/phase6/genome_equivalents.tsv	R15	n_cohort		
+main	Inastudythatadds908genomesitisworth10984148Alu9973158L1and17697319SVAgenomesagai	109	1	results/phase6/genome_equivalents.tsv	R15	extra_genomes_equivalent		
+main	Inastudythatadds908genomesitisworth10984148Alu9973158L1and17697319SVAgenomesagai	84	1	results/phase6/genome_equivalents.tsv	R15	lo		
+main	Inastudythatadds908genomesitisworth10984148Alu9973158L1and17697319SVAgenomesagai	148	1	results/phase6/genome_equivalents.tsv	R15	hi		
+main	Inastudythatadds908genomesitisworth10984148Alu9973158L1and17697319SVAgenomesagai	99	1	results/phase6/genome_equivalents.tsv	R47	extra_genomes_equivalent		
+main	Inastudythatadds908genomesitisworth10984148Alu9973158L1and17697319SVAgenomesagai	73	1	results/phase6/genome_equivalents.tsv	R47	lo		
+main	Inastudythatadds908genomesitisworth10984148Alu9973158L1and17697319SVAgenomesagai	158	1	results/phase6/genome_equivalents.tsv	R47	hi		
+main	Inastudythatadds908genomesitisworth10984148Alu9973158L1and17697319SVAgenomesagai	176	1	results/phase6/genome_equivalents.tsv	R79	extra_genomes_equivalent		
+main	Inastudythatadds908genomesitisworth10984148Alu9973158L1and17697319SVAgenomesagai	97	1	results/phase6/genome_equivalents.tsv	R79	lo		
+main	Inastudythatadds908genomesitisworth10984148Alu9973158L1and17697319SVAgenomesagai	319	1	results/phase6/genome_equivalents.tsv	R79	hi		
+main	Inastudythatadds908genomesitisworth10984148Alu9973158L1and17697319SVAgenomesagai	90.8	1	results/phase6/genome_equivalents.tsv	R79	linear_limit_delta_x_m0		
+main	Thesevaluescomparepredictednumbersofnewlocifrommorethan908addedgenomesthatisbeyo	908	1	notation (design constant or label in the text)				design constant or label in the text
+main	Thesevaluescomparepredictednumbersofnewlocifrommorethan908addedgenomesthatisbeyo	1	1	notation (design constant or label in the text)				design constant or label in the text
+main	ThereGTdoesnotapplyandthepredictiondependsontheextrapolationmodeltheestimatorofg	114	1	results/phase6/genome_equivalents.tsv	R31	extra_genomes_equivalent		
+main	ThereGTdoesnotapplyandthepredictiondependsontheextrapolationmodeltheestimatorofg	110	1	results/phase6/genome_equivalents.tsv	R63	extra_genomes_equivalent		
+main	ThereGTdoesnotapplyandthepredictiondependsontheextrapolationmodeltheestimatorofg	106	1	results/phase6/genome_equivalents.tsv	R95	extra_genomes_equivalent		
+main	TopcohortsizeatwhichthepredictedmarginalyieldSGTbinomialZouinbracketsfallsbelowa	70	1	notation (design constant or label in the text)				design constant or label in the text
+main	multicolumn4lStoppingsizegenomes	4	1	notation (design constant or label in the text)				design constant or label in the text
+main	Alu5pergenomeL12pergenomeSVA1pergenome	5	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R1	threshold_new_loci_per_genome		
+main	Alu5pergenomeL12pergenomeSVA1pergenome	2	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R50	threshold_new_loci_per_genome		
+main	Alu5pergenomeL12pergenomeSVA1pergenome	1	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R99	threshold_new_loci_per_genome		
+main	235316662657234814321255176514092060163226442089	2,353	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R1	cohort_size_at_crossing		
+main	235316662657234814321255176514092060163226442089	1,666	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R1	lo		
+main	235316662657234814321255176514092060163226442089	2,657	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R1	hi		
+main	235316662657234814321255176514092060163226442089	2,348	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R5	cohort_size_at_crossing		
+main	235316662657234814321255176514092060163226442089	1,432	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R50	cohort_size_at_crossing		
+main	235316662657234814321255176514092060163226442089	1,255	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R50	lo		
+main	235316662657234814321255176514092060163226442089	1,765	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R50	hi		
+main	235316662657234814321255176514092060163226442089	1,409	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R54	cohort_size_at_crossing		
+main	235316662657234814321255176514092060163226442089	2,060	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R99	cohort_size_at_crossing		
+main	235316662657234814321255176514092060163226442089	1,632	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R99	lo		
+main	235316662657234814321255176514092060163226442089	2,644	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R99	hi		
+main	235316662657234814321255176514092060163226442089	2,089	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R103	cohort_size_at_crossing		
+main	multicolumn4lAllocationgain	4	1	notation (design constant or label in the text)				design constant or label in the text
+main	Budget1005001000	100	1	results/phase6/allocation_main.tsv	R1	budget		
+main	Budget1005001000	500	1	results/phase6/allocation_main.tsv	R5	budget		
+main	Budget1005001000	1,000	1	results/phase6/allocation_main.tsv	R9	budget		
+main	Alu390344433131672166309114	39.0	1	results/phase6/allocation_main.tsv	R1	gain_over_proportional_pct		
+main	Alu390344433131672166309114	34.4	1	results/phase6/allocation_main.tsv	R1	gain_over_proportional_lo		
+main	Alu390344433131672166309114	43.3	1	results/phase6/allocation_main.tsv	R1	gain_over_proportional_hi		
+main	Alu390344433131672166309114	13.1	1	results/phase6/allocation_main.tsv	R2	gain_over_proportional_pct		
+main	Alu390344433131672166309114	6.7	1	results/phase6/allocation_main.tsv	R2	gain_over_proportional_lo		
+main	Alu390344433131672166309114	21.6	1	results/phase6/allocation_main.tsv	R2	gain_over_proportional_hi		
+main	Alu390344433131672166309114	6.3	1	results/phase6/allocation_main.tsv	R3	gain_over_proportional_pct		
+main	Alu390344433131672166309114	0.9	1	results/phase6/allocation_main.tsv	R3	gain_over_proportional_lo		
+main	Alu390344433131672166309114	11.4	1	results/phase6/allocation_main.tsv	R3	gain_over_proportional_hi		
+main	L1309160101	30.9	1	results/phase6/allocation_main.tsv	R4	gain_over_proportional_pct		
+main	L1309160101	16.0	1	results/phase6/allocation_main.tsv	R5	gain_over_proportional_pct		
+main	L1309160101	10.1	1	results/phase6/allocation_main.tsv	R6	gain_over_proportional_pct		
+main	SVA25613771	25.6	1	results/phase6/allocation_main.tsv	R7	gain_over_proportional_pct		
+main	SVA25613771	13.7	1	results/phase6/allocation_main.tsv	R8	gain_over_proportional_pct		
+main	SVA25613771	7.1	1	results/phase6/allocation_main.tsv	R9	gain_over_proportional_pct		
+main	Summed2542192899471137501770	25.4	1	results/phase6/allocation_main.tsv	R10	gain_over_proportional_pct		
+main	Summed2542192899471137501770	21.9	1	results/phase6/allocation_main.tsv	R10	gain_over_proportional_lo		
+main	Summed2542192899471137501770	28.9	1	results/phase6/allocation_main.tsv	R10	gain_over_proportional_hi		
+main	Summed2542192899471137501770	9.4	1	results/phase6/allocation_main.tsv	R11	gain_over_proportional_pct		
+main	Summed2542192899471137501770	7.1	1	results/phase6/allocation_main.tsv	R11	gain_over_proportional_lo		
+main	Summed2542192899471137501770	13.7	1	results/phase6/allocation_main.tsv	R11	gain_over_proportional_hi		
+main	Summed2542192899471137501770	5.0	1	results/phase6/allocation_main.tsv	R12	gain_over_proportional_pct		
+main	Summed2542192899471137501770	1.7	1	results/phase6/allocation_main.tsv	R12	gain_over_proportional_lo		
+main	Summed2542192899471137501770	7.0	1	results/phase6/allocation_main.tsv	R12	gain_over_proportional_hi		
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	1000	1	notation (design constant or label in the text)				confidence level or name in the text
+main	In908unrelated1000GenomesOxfordNanoporegenomesagenomecarries89495CI868921Alu2472	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	Forwardsplitshadmeanerrorswithin2mainestimatoruptotripledcohortsbutunderpredicte	2	1	results/derived/derived_numbers.tsv	key=forward_split_max_abs_mean_error_pct	value	ub	
+main	Adding454genomesispredictedtogive796newAlulocipergenome714carriedonce	454	1	notation (design constant or label in the text)				confidence level or name in the text
+main	Measuredpiraisetheyieldby3to17forAluandL1and06to80forSVAzeronotexcluded	3	1	results/phase5/yield_final_main.tsv	R1	Y2_rel_correction_pct_min_cohort_mix		
+main	Measuredpiraisetheyieldby3to17forAluandL1and06to80forSVAzeronotexcluded	17	1	results/phase5/yield_final_main.tsv	R1	Y2_rel_correction_pct_max_cohort_mix		
+main	Atthecohortsdepthmixagenomecarries89495CI868921Alu247234260L1and141132150SVAcata	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	Ifpiriseswithkthesearelowerboundsoncataloguegrowthdiscoveryingenomesoutsidetheco	-2	1	results/phase2b/README.md				line 48: outside-genome effect, opposite sign, -2.1% (Alu), -1.3% (L1), -2.0% (SVA); no table holds it
+main	AmongAlusingletonlocifoundbythecohortonly346of356carriercellsintruthgenomesmatch	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	ForL1andSVAthecountsare83of84and53of55	83	1	results/phase4b/hprc_precision_pooled.tsv	R113	n_hit		
+main	ForL1andSVAthecountsare83of84and53of55	84	1	results/phase4b/hprc_precision_pooled.tsv	R113	n_cells_used		
+main	ForL1andSVAthecountsare83of84and53of55	53	1	results/phase4b/hprc_precision_pooled.tsv	R221	n_hit		
+main	ForL1andSVAthecountsare83of84and53of55	55	1	results/phase4b/hprc_precision_pooled.tsv	R221	n_cells_used		
+main	Sixcompletetrioshavethechildandbothparentsamongthe967genotypedgenomes	967	1	results/phase1/sample_overlap_matrix.tsv	R2	vienna_genotyped_967		
+main	Y1withdeleteonegenomejackknife95intervals	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	scountindependentsitelosswith95interval	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	FilledsymbolY1at908withitsjackknife95interval	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	PredictedslopesareforcedtobenonincreasingincohortsizewithoutthistheSVAchordslope	1.35	1	results/phase6/marginal_yield_predicted_monotone.tsv	R146	marginal_yield_raw		
+main	PredictedslopesareforcedtobenonincreasingincohortsizewithoutthistheSVAchordslope	1.21	1	results/phase6/marginal_yield_predicted_monotone.tsv	R145	marginal_yield_raw		
+main	Zou425780	-4.2	1	results/phase5/slope_validation_summary.tsv	R5	rel_err_mean		
+main	Zou425780	-5.7	1	results/phase5/slope_validation_summary.tsv	R12	rel_err_mean		
+main	Zou425780	-8.0	1	results/phase5/slope_validation_summary.tsv	R19	rel_err_mean		
+main	ForAlulocifoundbythecohortonlygenomesat45xcarry027020036timesasmanysingletonloci	4.5	1	results/phase4d/proxy_bin_to_coverage.tsv	R1	coverage_median		
+main	ForAlulocifoundbythecohortonlygenomesat45xcarry027020036timesasmanysingletonloci	0.27	1	results/phase4d/depth_by_k_rate_ratios.tsv	R1	rate_ratio		
+main	ForAlulocifoundbythecohortonlygenomesat45xcarry027020036timesasmanysingletonloci	0.20	1	results/phase4d/depth_by_k_rate_ratios.tsv	R1	ci_lo		
+main	ForAlulocifoundbythecohortonlygenomesat45xcarry027020036timesasmanysingletonloci	0.36	1	results/phase4d/depth_by_k_rate_ratios.tsv	R1	ci_hi		
+main	beginfiguretcenteringincludegraphicscaptionLeaveoneoutyieldbycoveragebinbinmedia	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	RatiosfromPoissonmodelswithgroupasacovariatewith95intervalsendfigure	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	TheCshareofsingletontruthallelesatabout111xormoreis021601880242forAlu0268forL1an	11.1	1	results/derived/derived_numbers.tsv	key=plateau_support10_cut_coverage_x	value		
+main	TheCshareofsingletontruthallelesatabout111xormoreis021601880242forAlu0268forL1an	0.216	1	results/phase4c/three_way_pooled.tsv	R4	C_share		
+main	TheCshareofsingletontruthallelesatabout111xormoreis021601880242forAlu0268forL1an	0.188	1	results/phase4c/three_way_pooled.tsv	R4	C_share_lo		
+main	TheCshareofsingletontruthallelesatabout111xormoreis021601880242forAlu0268forL1an	0.242	1	results/phase4c/three_way_pooled.tsv	R4	C_share_hi		
+main	TheCshareofsingletontruthallelesatabout111xormoreis021601880242forAlu0268forL1an	0.268	1	results/phase4f/m_range_and_u.tsv	R7	C_count1		
+main	TheCshareofsingletontruthallelesatabout111xormoreis021601880242forAlu0268forL1an	0.236	1	results/phase4f/m_range_and_u.tsv	R11	C_count1		
+main	Among129singletonAluCcellsinchildassemblies85weregenotypedwithnocarrierwhichmake	129	1	results/phase4g/loss_stage_child_C_cells.tsv	R1	n_C_cells		
+main	Among129singletonAluCcellsinchildassemblies85weregenotypedwithnocarrierwhichmake	85	1	results/phase4g/loss_stage_child_C_cells.tsv	R1	genotyped_AC0		
+main	endtablebeginfiguretcenteringincludegraphicscaptionY1withjackknife95intervalssym	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	Linearexactcountformulawithjackknife95intervals	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	WithouttheconstrainttheSVAchordsloperisesfrom121at1362genomesto135at1816andSVAcr	1.21	1	results/phase6/marginal_yield_predicted_monotone.tsv	R145	marginal_yield_raw		
+main	WithouttheconstrainttheSVAchordsloperisesfrom121at1362genomesto135at1816andSVAcr	1.35	1	results/phase6/marginal_yield_predicted_monotone.tsv	R146	marginal_yield_raw		
+main	WithouttheconstrainttheSVAchordsloperisesfrom121at1362genomesto135at1816andSVAcr	2,113	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R99	cohort_size_at_crossing_unconstrained		
+main	Theconstraintmovesthisto2060andleavestheAlucrossingunchanged	2,060	1	results/phase6/stopping_thresholds_v3_monotone.tsv	R99	cohort_size_at_crossing		
+main	ItpersistedafteradjustmentforreadlengthdepthandflowcellandEASsingletonsmatchedas	24	1	results/phase5/eas_check_c_hprc_precision_by_group.tsv	R15	n_hit		
+main	ItpersistedafteradjustmentforreadlengthdepthandflowcellandEASsingletonsmatchedas	25	1	results/phase5/eas_check_c_hprc_precision_by_group.tsv	R15	n_cells		
+main	Bottomgainofagreedyallocationoverallocationproportionaltogroupsizewith95interval	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	FractionofplateauyieldfromthefittedWeibullcurvetimesplateauY1bootstrap95interval	95	1	notation (design constant or label in the text)				confidence level or name in the text
+main	Atsigma05andr09itis54att012270att194att3and126att808SupplementaryTableS1	-5.4	1	results/derived/derived_numbers.tsv	key=naive_bias_pct_sigma0.5_r0.90_t0.122	value		
+main	Atsigma05andr09itis54att012270att194att3and126att808SupplementaryTableS1	-7.0	1	results/derived/derived_numbers.tsv	key=naive_bias_pct_sigma0.5_r0.90_t1	value		
+main	Atsigma05andr09itis54att012270att194att3and126att808SupplementaryTableS1	-9.4	1	results/derived/derived_numbers.tsv	key=naive_bias_pct_sigma0.5_r0.90_t3	value		
+main	Atsigma05andr09itis54att012270att194att3and126att808SupplementaryTableS1	-12.6	1	results/derived/derived_numbers.tsv	key=naive_bias_pct_sigma0.5_r0.90_t8.08	value		
+supplement	05090547094126	-5.4	1	results/derived/derived_numbers.tsv	key=naive_bias_pct_sigma0.5_r0.90_t0.122	value		
+supplement	05090547094126	-7.0	1	results/derived/derived_numbers.tsv	key=naive_bias_pct_sigma0.5_r0.90_t1	value		
+supplement	05090547094126	-9.4	1	results/derived/derived_numbers.tsv	key=naive_bias_pct_sigma0.5_r0.90_t3	value		
+supplement	05090547094126	-12.6	1	results/derived/derived_numbers.tsv	key=naive_bias_pct_sigma0.5_r0.90_t8.08	value		
+supplement	endtableparagraphPredictedslopesPredictingY1at908genomesfromrandomsetsof454gave8	-3.0	1	results/phase5/slope_validation_summary.tsv	R6	rel_err_mean		
+supplement	endtableparagraphPredictedslopesPredictingY1at908genomesfromrandomsetsof454gave8	-2.3	1	results/phase5/slope_validation_summary.tsv	R13	rel_err_mean		
+supplement	endtableparagraphPredictedslopesPredictingY1at908genomesfromrandomsetsof454gave8	-3.1	1	results/phase5/slope_validation_summary.tsv	R20	rel_err_mean		
+supplement	90810984148114997315817697319106	114	1	results/phase6/genome_equivalents.tsv	R31	extra_genomes_equivalent		
+supplement	90810984148114997315817697319106	106	1	results/phase6/genome_equivalents.tsv	R95	extra_genomes_equivalent		
+main	ForAlulocifoundbythecohortonlygenomesat45xcarry027timesthesingletonsofgenomesat1	16.6	1	results/derived/derived_numbers.tsv	key=plateau_cut_coverage_x	value		

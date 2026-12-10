@@ -1,0 +1,241 @@
+unit	family	origin	n0	scheme	n_target	t	estimator	observed	predicted_mean	n_draws	rel_err_mean	rel_err_sd	rel_err_p2_5	rel_err_p97_5	rel_err_rmse	tier	note
+locus	Alu	all	100	plain	500	4.0	gravel_hi	18087.44876	18555.82084	200	0.02589	0.05671	-0.08875	0.11901	0.06221	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	plain	500	4.0	gravel_lo	18087.44876	17586.85911	200	-0.02768	0.06038	-0.11895	0.08914	0.06628	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	plain	500	4.0	sgt_b	18087.44876	17120.32222	200	-0.05347	0.02126	-0.10475	-0.01436	0.05752	supplement, model-dependent (t>2)	
+locus	Alu	all	100	plain	500	4.0	sgt_p	18087.44876	16110.00876	200	-0.10933	0.02023	-0.1574	-0.07037	0.11117	supplement, model-dependent (t>2)	
+locus	Alu	all	100	plain	500	4.0	zou	18087.44876	17514.5718	200	-0.03167	0.04414	-0.10729	0.05387	0.05424	supplement, model-dependent (t>2)	
+locus	Alu	all	100	plain	750	6.5	gravel_hi	20857.17354	22423.22595	200	0.07508	0.10603	-0.15149	0.2336	0.12971	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	plain	750	6.5	gravel_lo	20857.17354	19135.82988	200	-0.08253	0.11402	-0.22308	0.17907	0.14052	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	plain	750	6.5	sgt_b	20857.17354	19153.51462	200	-0.08168	0.03136	-0.14281	-0.01935	0.08747	supplement, model-dependent (t>2)	
+locus	Alu	all	100	plain	750	6.5	sgt_p	20857.17354	16941.07265	200	-0.18776	0.0197	-0.23121	-0.14828	0.18878	supplement, model-dependent (t>2)	
+locus	Alu	all	100	plain	750	6.5	zou	20857.17354	19195.28467	200	-0.07968	0.07416	-0.1898	0.05531	0.10873	supplement, model-dependent (t>2)	
+locus	Alu	all	100	plain	908	8.08	gravel_hi	22344.0	24848.64913	200	0.11209	0.13461	-0.18024	0.30875	0.17491	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	plain	908	8.08	gravel_lo	22344.0	19638.95397	200	-0.12106	0.1423	-0.27458	0.24219	0.18656	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	plain	908	8.08	sgt_b	22344.0	19865.48981	200	-0.11093	0.03318	-0.17519	-0.045	0.11576	supplement, model-dependent (t>2)	
+locus	Alu	all	100	plain	908	8.08	sgt_p	22344.0	17277.9463	200	-0.22673	0.01944	-0.26758	-0.18609	0.22756	supplement, model-dependent (t>2)	
+locus	Alu	all	100	plain	908	8.08	zou	22344.0	19848.17267	200	-0.1117	0.08928	-0.2368	0.05404	0.14285	supplement, model-dependent (t>2)	
+locus	Alu	all	250	plain	908	2.632	gravel_hi	22344.0	22489.40676	200	0.00651	0.03301	-0.07189	0.0531	0.03357	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	250	plain	908	2.632	gravel_lo	22344.0	22026.93444	200	-0.01419	0.03389	-0.08151	0.04293	0.03666	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	250	plain	908	2.632	sgt_b	22344.0	21929.99725	200	-0.01853	0.01432	-0.04559	0.00746	0.0234	supplement, model-dependent (t>2)	
+locus	Alu	all	250	plain	908	2.632	sgt_p	22344.0	21185.8122	200	-0.05183	0.0132	-0.07835	-0.0292	0.05348	supplement, model-dependent (t>2)	
+locus	Alu	all	250	plain	908	2.632	zou	22344.0	22036.18612	199	-0.01378	0.01974	-0.04986	0.02249	0.02403	supplement, model-dependent (t>2)	
+locus	Alu	all	100	strat	500	4.0	gravel_hi	18087.44876	18509.1775	200	0.02332	0.05459	-0.08803	0.11658	0.05924	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	strat	500	4.0	gravel_lo	18087.44876	17509.24039	200	-0.03197	0.05465	-0.11803	0.08715	0.0632	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	strat	500	4.0	sgt_b	18087.44876	17109.23519	200	-0.05408	0.01518	-0.08027	-0.02384	0.05616	supplement, model-dependent (t>2)	
+locus	Alu	all	100	strat	500	4.0	sgt_p	18087.44876	16103.20224	200	-0.1097	0.01394	-0.13536	-0.08553	0.11058	supplement, model-dependent (t>2)	
+locus	Alu	all	100	strat	500	4.0	zou	18087.44876	17502.7672	200	-0.03233	0.04219	-0.10064	0.04515	0.05307	supplement, model-dependent (t>2)	
+locus	Alu	all	100	strat	750	6.5	gravel_hi	20857.17354	22311.14703	200	0.06971	0.10333	-0.14782	0.23646	0.12443	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	strat	750	6.5	gravel_lo	20857.17354	18910.12295	200	-0.09335	0.1005	-0.22495	0.16575	0.13698	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	strat	750	6.5	sgt_b	20857.17354	19127.84669	200	-0.08291	0.02838	-0.13375	-0.02653	0.08761	supplement, model-dependent (t>2)	
+locus	Alu	all	100	strat	750	6.5	sgt_p	20857.17354	16927.367	200	-0.18842	0.01474	-0.21307	-0.16182	0.18899	supplement, model-dependent (t>2)	
+locus	Alu	all	100	strat	750	6.5	zou	20857.17354	19164.36017	200	-0.08116	0.07232	-0.18558	0.06916	0.10859	supplement, model-dependent (t>2)	
+locus	Alu	all	100	strat	908	8.08	gravel_hi	22344.0	24691.29704	200	0.10505	0.13128	-0.17486	0.31279	0.16788	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	strat	908	8.08	gravel_lo	22344.0	19302.08355	200	-0.13614	0.12235	-0.27633	0.20987	0.18284	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	100	strat	908	8.08	sgt_b	22344.0	19834.70524	200	-0.1123	0.03057	-0.16584	-0.05327	0.11637	supplement, model-dependent (t>2)	
+locus	Alu	all	100	strat	908	8.08	sgt_p	22344.0	17261.18233	200	-0.22748	0.01497	-0.25238	-0.1998	0.22797	supplement, model-dependent (t>2)	
+locus	Alu	all	100	strat	908	8.08	zou	22344.0	19804.79855	200	-0.11364	0.08698	-0.23275	0.07091	0.14298	supplement, model-dependent (t>2)	
+locus	Alu	all	250	strat	908	2.632	gravel_hi	22344.0	22497.62201	200	0.00688	0.03127	-0.05979	0.057	0.03194	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	250	strat	908	2.632	gravel_lo	22344.0	22009.72223	200	-0.01496	0.03212	-0.07917	0.04286	0.03536	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	all	250	strat	908	2.632	sgt_b	22344.0	21976.50462	200	-0.01645	0.01342	-0.04076	0.01331	0.02121	supplement, model-dependent (t>2)	
+locus	Alu	all	250	strat	908	2.632	sgt_p	22344.0	21236.33685	200	-0.04957	0.0117	-0.07286	-0.02514	0.05093	supplement, model-dependent (t>2)	
+locus	Alu	all	250	strat	908	2.632	zou	22344.0	22089.18283	200	-0.0114	0.01895	-0.05086	0.02693	0.02208	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	plain	500	4.0	gravel_hi	9588.2388	12161.58601	153	0.26839	0.19048	-0.01619	0.5752	0.32875	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	plain	500	4.0	gravel_lo	9588.2388	7006.83594	153	-0.26923	0.16363	-0.48001	-0.05012	0.31478	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	plain	500	4.0	sgt_b	9588.2388	8608.83074	200	-0.10215	0.02787	-0.15531	-0.04986	0.10586	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	plain	500	4.0	sgt_p	9588.2388	7727.52871	200	-0.19406	0.02594	-0.24669	-0.14496	0.19578	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	plain	500	4.0	zou	9588.2388	9262.41821	200	-0.03398	0.05007	-0.12277	0.06424	0.06041	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	plain	750	6.5	gravel_hi	12155.52024	17456.96069	153	0.43613	0.26341	0.01345	0.84145	0.50906	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	plain	750	6.5	gravel_lo	12155.52024	7340.86459	153	-0.39609	0.16207	-0.58939	-0.1664	0.42776	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	plain	750	6.5	sgt_b	12155.52024	10555.81764	200	-0.1316	0.03266	-0.19697	-0.06972	0.13557	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	plain	750	6.5	sgt_p	12155.52024	8429.44409	200	-0.30653	0.02274	-0.35306	-0.26379	0.30737	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	plain	750	6.5	zou	12155.52024	11068.68211	200	-0.08941	0.07557	-0.21545	0.06291	0.11695	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	plain	908	8.08	gravel_hi	13557.0	20800.43599	153	0.53429	0.30125	0.04154	0.98922	0.61289	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	plain	908	8.08	gravel_lo	13557.0	7384.9711	153	-0.45527	0.1551	-0.63184	-0.24233	0.4808	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	plain	908	8.08	sgt_b	13557.0	11213.09795	200	-0.17289	0.03237	-0.23698	-0.11038	0.17588	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	plain	908	8.08	sgt_p	13557.0	8717.65714	200	-0.35696	0.02133	-0.40098	-0.31715	0.3576	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	plain	908	8.08	zou	13557.0	11828.24952	200	-0.12752	0.08855	-0.27312	0.05246	0.15512	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	250	plain	908	2.632	gravel_hi	13557.0	13700.80717	200	0.01061	0.03899	-0.07671	0.07893	0.04031	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	250	plain	908	2.632	gravel_lo	13557.0	13388.61555	200	-0.01242	0.04167	-0.09686	0.06507	0.04338	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	250	plain	908	2.632	sgt_b	13557.0	13204.39381	200	-0.02601	0.02038	-0.06618	0.01628	0.03301	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	250	plain	908	2.632	sgt_p	13557.0	12458.11555	200	-0.08106	0.01831	-0.11749	-0.04313	0.08309	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	250	plain	908	2.632	zou	13557.0	13323.11064	200	-0.01725	0.02562	-0.06973	0.03275	0.03083	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	strat	500	4.0	gravel_hi	9588.2388	12121.04159	161	0.26416	0.17502	-0.00478	0.54351	0.31658	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	strat	500	4.0	gravel_lo	9588.2388	6971.85598	161	-0.27287	0.16442	-0.47804	0.01193	0.31832	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	strat	500	4.0	sgt_b	9588.2388	8573.11481	200	-0.10587	0.02285	-0.14993	-0.06097	0.1083	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	strat	500	4.0	sgt_p	9588.2388	7697.37967	200	-0.19721	0.02027	-0.23588	-0.15745	0.19824	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	strat	500	4.0	zou	9588.2388	9210.86509	200	-0.03936	0.05096	-0.12794	0.06039	0.06429	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	strat	750	6.5	gravel_hi	12155.52024	17419.97932	161	0.43309	0.24233	0.04525	0.80303	0.49591	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	strat	750	6.5	gravel_lo	12155.52024	7320.53067	161	-0.39776	0.16827	-0.58794	-0.08435	0.43169	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	strat	750	6.5	sgt_b	12155.52024	10489.9506	200	-0.13702	0.03192	-0.19075	-0.06974	0.14067	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	strat	750	6.5	sgt_p	12155.52024	8393.73093	200	-0.30947	0.01859	-0.34336	-0.27271	0.31003	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	strat	750	6.5	zou	12155.52024	10997.40835	200	-0.09527	0.08135	-0.22392	0.06494	0.12515	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	strat	908	8.08	gravel_hi	13557.0	20767.07795	161	0.53183	0.27693	0.08205	0.94801	0.59922	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	strat	908	8.08	gravel_lo	13557.0	7376.88352	161	-0.45586	0.16403	-0.63054	-0.16019	0.4843	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	100	strat	908	8.08	sgt_b	13557.0	11138.617	200	-0.17839	0.03244	-0.23364	-0.10998	0.1813	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	strat	908	8.08	sgt_p	13557.0	8679.40449	200	-0.35978	0.01776	-0.39183	-0.32486	0.36022	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	100	strat	908	8.08	zou	13557.0	11751.25004	200	-0.1332	0.09621	-0.28384	0.05942	0.16417	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	250	strat	908	2.632	gravel_hi	13557.0	13677.02198	200	0.00885	0.03741	-0.06426	0.07701	0.03835	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	250	strat	908	2.632	gravel_lo	13557.0	13382.25763	200	-0.01289	0.04072	-0.09259	0.06341	0.04262	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	Alu	ont_only	250	strat	908	2.632	sgt_b	13557.0	13215.14301	200	-0.02522	0.01935	-0.06108	0.01108	0.03176	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	250	strat	908	2.632	sgt_p	13557.0	12477.51704	200	-0.07963	0.01692	-0.11465	-0.04515	0.0814	supplement, model-dependent (t>2)	
+locus	Alu	ont_only	250	strat	908	2.632	zou	13557.0	13319.7013	200	-0.0175	0.02476	-0.06408	0.02814	0.03027	supplement, model-dependent (t>2)	
+locus	L1	all	100	plain	500	4.0	gravel_hi	3518.04131	3636.30101	200	0.03362	0.08098	-0.11439	0.16661	0.08749	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	plain	500	4.0	gravel_lo	3518.04131	3367.7554	200	-0.04272	0.0843	-0.18823	0.11687	0.09432	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	plain	500	4.0	sgt_b	3518.04131	3223.33963	200	-0.08377	0.03163	-0.14479	-0.02307	0.08951	supplement, model-dependent (t>2)	
+locus	L1	all	100	plain	500	4.0	sgt_p	3518.04131	2987.32159	200	-0.15086	0.02904	-0.20753	-0.09894	0.15361	supplement, model-dependent (t>2)	
+locus	L1	all	100	plain	500	4.0	zou	3518.04131	3370.12207	200	-0.04205	0.07207	-0.17258	0.09216	0.08328	supplement, model-dependent (t>2)	
+locus	L1	all	100	plain	750	6.5	gravel_hi	4254.86774	4619.03488	200	0.08559	0.13823	-0.1891	0.29775	0.16229	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	plain	750	6.5	gravel_lo	4254.86774	3766.29222	200	-0.11483	0.14338	-0.31545	0.19487	0.18341	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	plain	750	6.5	sgt_b	4254.86774	3764.07431	200	-0.11535	0.05708	-0.22808	-0.00865	0.12864	supplement, model-dependent (t>2)	
+locus	L1	all	100	plain	750	6.5	sgt_p	4254.86774	3181.10976	200	-0.25236	0.02942	-0.31145	-0.20028	0.25406	supplement, model-dependent (t>2)	
+locus	L1	all	100	plain	750	6.5	zou	4254.86774	3841.49441	200	-0.09715	0.11399	-0.28298	0.11909	0.14956	supplement, model-dependent (t>2)	
+locus	L1	all	100	plain	908	8.08	gravel_hi	4663.0	5235.47088	200	0.12277	0.16943	-0.21799	0.37629	0.20889	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	plain	908	8.08	gravel_lo	4663.0	3897.46232	200	-0.16417	0.17194	-0.37515	0.25098	0.23742	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	plain	908	8.08	sgt_b	4663.0	3945.73325	200	-0.15382	0.06025	-0.27054	-0.04282	0.16514	supplement, model-dependent (t>2)	
+locus	L1	all	100	plain	908	8.08	sgt_p	4663.0	3260.65884	200	-0.30074	0.02928	-0.35973	-0.24888	0.30215	supplement, model-dependent (t>2)	
+locus	L1	all	100	plain	908	8.08	zou	4663.0	4044.06672	200	-0.13273	0.13368	-0.33956	0.13166	0.18815	supplement, model-dependent (t>2)	
+locus	L1	all	250	plain	908	2.632	gravel_hi	4663.0	4704.78108	200	0.00896	0.04645	-0.09156	0.08787	0.04719	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	250	plain	908	2.632	gravel_lo	4663.0	4569.38669	200	-0.02008	0.04744	-0.11467	0.06505	0.05141	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	250	plain	908	2.632	sgt_b	4663.0	4552.39138	200	-0.02372	0.02707	-0.07274	0.02492	0.03594	supplement, model-dependent (t>2)	
+locus	L1	all	250	plain	908	2.632	sgt_p	4663.0	4333.4098	200	-0.07068	0.02411	-0.1184	-0.02097	0.07466	supplement, model-dependent (t>2)	
+locus	L1	all	250	plain	908	2.632	zou	4663.0	4573.85679	200	-0.01912	0.03115	-0.07847	0.04315	0.03649	supplement, model-dependent (t>2)	
+locus	L1	all	100	strat	500	4.0	gravel_hi	3518.04131	3634.55205	200	0.03312	0.08091	-0.13246	0.16925	0.08724	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	strat	500	4.0	gravel_lo	3518.04131	3346.2703	200	-0.04883	0.08182	-0.18092	0.12764	0.0951	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	strat	500	4.0	sgt_b	3518.04131	3233.15074	200	-0.08098	0.0305	-0.1378	-0.02478	0.08651	supplement, model-dependent (t>2)	
+locus	L1	all	100	strat	500	4.0	sgt_p	3518.04131	2995.44534	200	-0.14855	0.02835	-0.20385	-0.09239	0.15121	supplement, model-dependent (t>2)	
+locus	L1	all	100	strat	500	4.0	zou	3518.04131	3348.8534	200	-0.04809	0.06698	-0.16676	0.07743	0.08232	supplement, model-dependent (t>2)	
+locus	L1	all	100	strat	750	6.5	gravel_hi	4254.86774	4605.17525	200	0.08233	0.13959	-0.22043	0.29609	0.16176	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	strat	750	6.5	gravel_lo	4254.86774	3703.65378	200	-0.12955	0.13855	-0.30335	0.20814	0.18943	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	strat	750	6.5	sgt_b	4254.86774	3760.48017	200	-0.11619	0.05471	-0.21663	-0.01176	0.12837	supplement, model-dependent (t>2)	
+locus	L1	all	100	strat	750	6.5	sgt_p	4254.86774	3188.13812	200	-0.25071	0.029	-0.30794	-0.19353	0.25237	supplement, model-dependent (t>2)	
+locus	L1	all	100	strat	750	6.5	zou	4254.86774	3783.42233	200	-0.1108	0.10628	-0.27544	0.08976	0.15335	supplement, model-dependent (t>2)	
+locus	L1	all	100	strat	908	8.08	gravel_hi	4663.0	5213.80079	200	0.11812	0.17164	-0.27822	0.37418	0.20801	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	strat	908	8.08	gravel_lo	4663.0	3813.5947	200	-0.18216	0.16557	-0.36415	0.25572	0.24588	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	100	strat	908	8.08	sgt_b	4663.0	3939.09807	200	-0.15524	0.0577	-0.26016	-0.04559	0.16557	supplement, model-dependent (t>2)	
+locus	L1	all	100	strat	908	8.08	sgt_p	4663.0	3267.10318	200	-0.29936	0.02897	-0.35599	-0.24258	0.30075	supplement, model-dependent (t>2)	
+locus	L1	all	100	strat	908	8.08	zou	4663.0	3963.91522	200	-0.14992	0.12498	-0.33117	0.10873	0.19499	supplement, model-dependent (t>2)	
+locus	L1	all	250	strat	908	2.632	gravel_hi	4663.0	4713.61333	200	0.01085	0.04728	-0.10411	0.08839	0.04839	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	250	strat	908	2.632	gravel_lo	4663.0	4581.40011	200	-0.0175	0.04817	-0.11501	0.06949	0.05114	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	all	250	strat	908	2.632	sgt_b	4663.0	4556.08078	200	-0.02293	0.02738	-0.07448	0.02618	0.03566	supplement, model-dependent (t>2)	
+locus	L1	all	250	strat	908	2.632	sgt_p	4663.0	4338.21955	200	-0.06965	0.02474	-0.1151	-0.02404	0.07389	supplement, model-dependent (t>2)	
+locus	L1	all	250	strat	908	2.632	zou	4663.0	4580.03757	200	-0.01779	0.03094	-0.08138	0.03444	0.03562	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	plain	500	4.0	gravel_hi	2248.72108	3046.50338	9	0.35477	0.08661	0.21705	0.44419	0.36405	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	plain	500	4.0	gravel_lo	2248.72108	1164.45964	9	-0.48217	0.02387	-0.52417	-0.45495	0.48269	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	plain	500	4.0	sgt_b	2248.72108	1962.57944	200	-0.12725	0.04228	-0.20845	-0.05814	0.13405	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	plain	500	4.0	sgt_p	2248.72108	1745.79177	200	-0.22365	0.03695	-0.2915	-0.16362	0.22667	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	plain	500	4.0	zou	2248.72108	2127.35119	200	-0.05397	0.0711	-0.19671	0.07144	0.08912	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	plain	750	6.5	gravel_hi	2942.99117	4498.79367	9	0.52865	0.10654	0.35701	0.6386	0.5381	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	plain	750	6.5	gravel_lo	2942.99117	1166.52813	9	-0.60362	0.01839	-0.63592	-0.58249	0.60387	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	plain	750	6.5	sgt_b	2942.99117	2468.62212	200	-0.16119	0.05586	-0.27114	-0.06597	0.17054	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	plain	750	6.5	sgt_p	2942.99117	1915.96896	200	-0.34897	0.03296	-0.41055	-0.29617	0.35052	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	plain	750	6.5	zou	2942.99117	2586.92272	200	-0.12099	0.09929	-0.30437	0.06844	0.15635	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	plain	908	8.08	gravel_hi	3332.0	5416.64105	9	0.62564	0.1167	0.43697	0.746	0.63524	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	plain	908	8.08	gravel_lo	3332.0	1166.52946	9	-0.6499	0.01625	-0.67843	-0.63123	0.65008	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	plain	908	8.08	sgt_b	3332.0	2636.73347	200	-0.20866	0.05582	-0.3191	-0.11152	0.21597	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	plain	908	8.08	sgt_p	3332.0	1986.39499	200	-0.40384	0.03105	-0.46235	-0.3544	0.40503	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	plain	908	8.08	zou	3332.0	2786.37426	200	-0.16375	0.1125	-0.36547	0.05301	0.19852	supplement, model-dependent (t>2)	
+locus	L1	ont_only	250	plain	908	2.632	gravel_hi	3332.0	3895.54519	157	0.16913	0.1264	-0.04079	0.36346	0.2109	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	250	plain	908	2.632	gravel_lo	3332.0	2497.66209	157	-0.2504	0.1878	-0.46898	0.0691	0.31264	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	250	plain	908	2.632	sgt_b	3332.0	3226.15389	200	-0.03177	0.03303	-0.09571	0.02695	0.04576	supplement, model-dependent (t>2)	
+locus	L1	ont_only	250	plain	908	2.632	sgt_p	3332.0	3013.43265	200	-0.09561	0.0283	-0.15441	-0.04191	0.09969	supplement, model-dependent (t>2)	
+locus	L1	ont_only	250	plain	908	2.632	zou	3332.0	3237.84346	200	-0.02826	0.03667	-0.10168	0.03761	0.04622	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	strat	500	4.0	gravel_hi	2248.72108	3182.25069	1	0.41514		0.41514	0.41514	0.41514	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	strat	500	4.0	gravel_lo	2248.72108	1174.41932	1	-0.47774		-0.47774	-0.47774	0.47774	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	strat	500	4.0	sgt_b	2248.72108	1962.88352	200	-0.12711	0.04178	-0.20475	-0.04298	0.13377	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	strat	500	4.0	sgt_p	2248.72108	1747.18616	200	-0.22303	0.03655	-0.29393	-0.14917	0.22599	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	strat	500	4.0	zou	2248.72108	2129.25633	200	-0.05313	0.07459	-0.18756	0.10828	0.09142	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	strat	750	6.5	gravel_hi	2942.99117	4716.63449	1	0.60267		0.60267	0.60267	0.60267	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	strat	750	6.5	gravel_lo	2942.99117	1176.23919	1	-0.60033		-0.60033	-0.60033	0.60033	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	strat	750	6.5	sgt_b	2942.99117	2469.59282	200	-0.16086	0.0575	-0.26419	-0.03449	0.17078	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	strat	750	6.5	sgt_p	2942.99117	1917.40726	200	-0.34848	0.03301	-0.41239	-0.28087	0.35004	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	strat	750	6.5	zou	2942.99117	2589.57785	200	-0.12009	0.10423	-0.29432	0.10062	0.15884	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	strat	908	8.08	gravel_hi	3332.0	5686.36505	1	0.70659		0.70659	0.70659	0.70659	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	strat	908	8.08	gravel_lo	3332.0	1176.24	1	-0.64699		-0.64699	-0.64699	0.64699	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	100	strat	908	8.08	sgt_b	3332.0	2637.72465	200	-0.20837	0.05766	-0.31026	-0.08088	0.21616	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	strat	908	8.08	sgt_p	3332.0	1987.87335	200	-0.4034	0.03126	-0.46492	-0.33931	0.4046	supplement, model-dependent (t>2)	
+locus	L1	ont_only	100	strat	908	8.08	zou	3332.0	2789.58339	200	-0.16279	0.11771	-0.3571	0.09144	0.20072	supplement, model-dependent (t>2)	
+locus	L1	ont_only	250	strat	908	2.632	gravel_hi	3332.0	3923.50048	144	0.17752	0.11468	-0.01406	0.35917	0.21112	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	250	strat	908	2.632	gravel_lo	3332.0	2450.87971	144	-0.26444	0.17231	-0.47328	0.01778	0.3153	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	L1	ont_only	250	strat	908	2.632	sgt_b	3332.0	3226.55773	200	-0.03165	0.0321	-0.09222	0.03033	0.04502	supplement, model-dependent (t>2)	
+locus	L1	ont_only	250	strat	908	2.632	sgt_p	3332.0	3015.13279	200	-0.0951	0.02826	-0.14681	-0.04364	0.09919	supplement, model-dependent (t>2)	
+locus	L1	ont_only	250	strat	908	2.632	zou	3332.0	3239.1796	200	-0.02786	0.03605	-0.10225	0.03844	0.04549	supplement, model-dependent (t>2)	
+locus	SVA	all	100	plain	500	4.0	gravel_hi	1934.5234	2004.80504	200	0.03633	0.0879	-0.14236	0.18246	0.09491	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	plain	500	4.0	gravel_lo	1934.5234	1827.027	200	-0.05557	0.0862	-0.2157	0.1112	0.10237	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	plain	500	4.0	sgt_b	1934.5234	1774.62	200	-0.08266	0.04058	-0.17429	-0.00333	0.09203	supplement, model-dependent (t>2)	
+locus	SVA	all	100	plain	500	4.0	sgt_p	1934.5234	1645.1795	200	-0.14957	0.03723	-0.22694	-0.077	0.15411	supplement, model-dependent (t>2)	
+locus	SVA	all	100	plain	500	4.0	zou	1934.5234	1823.91498	200	-0.05718	0.07675	-0.20572	0.07666	0.09555	supplement, model-dependent (t>2)	
+locus	SVA	all	100	plain	750	6.5	gravel_hi	2342.57055	2548.91466	200	0.08808	0.13984	-0.2021	0.30672	0.16498	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	plain	750	6.5	gravel_lo	2342.57055	2009.73925	200	-0.14208	0.13281	-0.34522	0.15573	0.19426	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	plain	750	6.5	sgt_b	2342.57055	2058.40658	200	-0.1213	0.07091	-0.26764	0.01994	0.14042	supplement, model-dependent (t>2)	
+locus	SVA	all	100	plain	750	6.5	sgt_p	2342.57055	1747.53274	200	-0.25401	0.03786	-0.33125	-0.17804	0.2568	supplement, model-dependent (t>2)	
+locus	SVA	all	100	plain	750	6.5	zou	2342.57055	2045.62089	200	-0.12676	0.11387	-0.31814	0.09031	0.17021	supplement, model-dependent (t>2)	
+locus	SVA	all	100	plain	908	8.08	gravel_hi	2573.0	2891.72982	200	0.12387	0.16719	-0.21954	0.37954	0.20774	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	plain	908	8.08	gravel_lo	2573.0	2061.38259	200	-0.19884	0.15132	-0.40381	0.1826	0.24964	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	plain	908	8.08	sgt_b	2573.0	2154.66643	200	-0.16259	0.07454	-0.31363	-0.0139	0.17878	supplement, model-dependent (t>2)	
+locus	SVA	all	100	plain	908	8.08	sgt_p	2573.0	1789.47173	200	-0.30452	0.03769	-0.38032	-0.22875	0.30683	supplement, model-dependent (t>2)	
+locus	SVA	all	100	plain	908	8.08	zou	2573.0	2136.1234	200	-0.16979	0.13009	-0.37562	0.08998	0.2137	supplement, model-dependent (t>2)	
+locus	SVA	all	250	plain	908	2.632	gravel_hi	2573.0	2598.59003	200	0.00995	0.05317	-0.09971	0.10114	0.05396	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	250	plain	908	2.632	gravel_lo	2573.0	2515.14908	200	-0.02248	0.05612	-0.13909	0.08144	0.06032	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	250	plain	908	2.632	sgt_b	2573.0	2506.98028	200	-0.02566	0.0346	-0.09331	0.0413	0.04301	supplement, model-dependent (t>2)	
+locus	SVA	all	250	plain	908	2.632	sgt_p	2573.0	2383.68707	200	-0.07358	0.03051	-0.13236	-0.01534	0.07962	supplement, model-dependent (t>2)	
+locus	SVA	all	250	plain	908	2.632	zou	2573.0	2514.32923	200	-0.0228	0.03837	-0.09806	0.04334	0.04456	supplement, model-dependent (t>2)	
+locus	SVA	all	100	strat	500	4.0	gravel_hi	1934.5234	1996.77644	200	0.03218	0.09281	-0.15795	0.20754	0.09801	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	strat	500	4.0	gravel_lo	1934.5234	1827.24797	200	-0.05545	0.08894	-0.213	0.13696	0.10463	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	strat	500	4.0	sgt_b	1934.5234	1769.97611	200	-0.08506	0.0386	-0.16153	-0.00646	0.09337	supplement, model-dependent (t>2)	
+locus	SVA	all	100	strat	500	4.0	sgt_p	1934.5234	1645.44558	200	-0.14943	0.03489	-0.21982	-0.07494	0.15343	supplement, model-dependent (t>2)	
+locus	SVA	all	100	strat	500	4.0	zou	1934.5234	1820.01709	200	-0.05919	0.07746	-0.20049	0.09803	0.09733	supplement, model-dependent (t>2)	
+locus	SVA	all	100	strat	750	6.5	gravel_hi	2342.57055	2530.1646	200	0.08008	0.15247	-0.23818	0.34264	0.17189	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	strat	750	6.5	gravel_lo	2342.57055	2020.32713	200	-0.13756	0.14401	-0.34261	0.20003	0.19889	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	strat	750	6.5	sgt_b	2342.57055	2054.71901	200	-0.12288	0.07084	-0.25796	0.03152	0.14175	supplement, model-dependent (t>2)	
+locus	SVA	all	100	strat	750	6.5	sgt_p	2342.57055	1747.77954	200	-0.25391	0.03584	-0.32343	-0.18016	0.25641	supplement, model-dependent (t>2)	
+locus	SVA	all	100	strat	750	6.5	zou	2342.57055	2040.72236	200	-0.12885	0.11776	-0.31359	0.12124	0.17436	supplement, model-dependent (t>2)	
+locus	SVA	all	100	strat	908	8.08	gravel_hi	2573.0	2865.88366	200	0.11383	0.18389	-0.28568	0.42116	0.21588	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	strat	908	8.08	gravel_lo	2573.0	2082.5972	200	-0.1906	0.16907	-0.40142	0.25935	0.2545	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	100	strat	908	8.08	sgt_b	2573.0	2150.58597	200	-0.16417	0.07471	-0.30668	-0.00261	0.1803	supplement, model-dependent (t>2)	
+locus	SVA	all	100	strat	908	8.08	sgt_p	2573.0	1789.80741	200	-0.30439	0.0358	-0.37384	-0.22974	0.30648	supplement, model-dependent (t>2)	
+locus	SVA	all	100	strat	908	8.08	zou	2573.0	2131.83949	200	-0.17146	0.13596	-0.3706	0.12914	0.21861	supplement, model-dependent (t>2)	
+locus	SVA	all	250	strat	908	2.632	gravel_hi	2573.0	2600.49001	200	0.01068	0.05595	-0.11909	0.1199	0.05683	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	250	strat	908	2.632	gravel_lo	2573.0	2509.3913	200	-0.02472	0.06135	-0.15218	0.09345	0.066	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	all	250	strat	908	2.632	sgt_b	2573.0	2499.83324	200	-0.02844	0.03677	-0.10113	0.05364	0.04641	supplement, model-dependent (t>2)	
+locus	SVA	all	250	strat	908	2.632	sgt_p	2573.0	2380.60902	200	-0.07477	0.03273	-0.133	-0.00346	0.08159	supplement, model-dependent (t>2)	
+locus	SVA	all	250	strat	908	2.632	zou	2573.0	2503.66326	200	-0.02695	0.03935	-0.10687	0.05078	0.04761	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	plain	500	4.0	gravel_hi	1168.09869		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	plain	500	4.0	gravel_lo	1168.09869		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	plain	500	4.0	sgt_b	1168.09869	1003.80574	200	-0.14065	0.05379	-0.24601	-0.04512	0.15054	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	plain	500	4.0	sgt_p	1168.09869	889.09562	200	-0.23885	0.04637	-0.33431	-0.15331	0.24329	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	plain	500	4.0	zou	1168.09869	1077.54499	200	-0.07752	0.08831	-0.24861	0.09875	0.11734	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	plain	750	6.5	gravel_hi	1555.13789		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	plain	750	6.5	gravel_lo	1555.13789		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	plain	750	6.5	sgt_b	1555.13789	1272.37963	200	-0.18182	0.06985	-0.31983	-0.05243	0.19471	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	plain	750	6.5	sgt_p	1555.13789	978.45562	200	-0.37082	0.04075	-0.45241	-0.29459	0.37304	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	plain	750	6.5	zou	1555.13789	1307.53096	200	-0.15922	0.1144	-0.36971	0.0719	0.19589	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	plain	908	8.08	gravel_hi	1777.0		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	plain	908	8.08	gravel_lo	1777.0		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	plain	908	8.08	sgt_b	1777.0	1361.46329	200	-0.23384	0.06917	-0.36768	-0.10542	0.24381	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	plain	908	8.08	sgt_p	1777.0	1015.4796	200	-0.42854	0.03805	-0.50341	-0.35869	0.43022	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	plain	908	8.08	zou	1777.0	1405.62126	200	-0.20899	0.12526	-0.43101	0.04526	0.24349	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	250	plain	908	2.632	gravel_hi	1777.0	2027.37386	99	0.1409	0.09945	-0.01859	0.30199	0.17217	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	250	plain	908	2.632	gravel_lo	1777.0	1275.08805	99	-0.28245	0.17648	-0.49419	0.02922	0.33258	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	250	plain	908	2.632	sgt_b	1777.0	1697.61876	200	-0.04467	0.04614	-0.12093	0.05344	0.06414	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	250	plain	908	2.632	sgt_p	1777.0	1578.58432	200	-0.11166	0.04	-0.18191	-0.03487	0.11857	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	250	plain	908	2.632	zou	1777.0	1696.70419	200	-0.04519	0.04756	-0.12915	0.04744	0.06551	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	strat	500	4.0	gravel_hi	1168.09869		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	strat	500	4.0	gravel_lo	1168.09869		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	strat	500	4.0	sgt_b	1168.09869	1006.49222	200	-0.13835	0.05344	-0.23469	-0.03844	0.14826	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	strat	500	4.0	sgt_p	1168.09869	892.09897	200	-0.23628	0.0468	-0.32541	-0.14781	0.24085	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	strat	500	4.0	zou	1168.09869	1081.29204	200	-0.07431	0.08484	-0.22567	0.09536	0.11262	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	strat	750	6.5	gravel_hi	1555.13789		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	strat	750	6.5	gravel_lo	1555.13789		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	strat	750	6.5	sgt_b	1555.13789	1279.45573	200	-0.17727	0.07073	-0.30163	-0.03646	0.1908	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	strat	750	6.5	sgt_p	1555.13789	982.32255	200	-0.36834	0.04135	-0.44467	-0.28985	0.37064	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	strat	750	6.5	zou	1555.13789	1314.18213	200	-0.15494	0.11005	-0.3499	0.07267	0.18989	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	strat	908	8.08	gravel_hi	1777.0		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	strat	908	8.08	gravel_lo	1777.0		0						supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	100	strat	908	8.08	sgt_b	1777.0	1369.65938	200	-0.22923	0.07004	-0.3482	-0.08803	0.23964	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	strat	908	8.08	sgt_p	1777.0	1019.76849	200	-0.42613	0.03869	-0.4982	-0.35283	0.42787	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	100	strat	908	8.08	zou	1777.0	1413.89373	200	-0.20434	0.12056	-0.41471	0.04557	0.2371	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	250	strat	908	2.632	gravel_hi	1777.0	2093.24004	112	0.17796	0.10616	-0.00806	0.33765	0.20698	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	250	strat	908	2.632	gravel_lo	1777.0	1189.68384	112	-0.33051	0.17006	-0.49592	-0.01208	0.37135	supplement, model-dependent (t>2)	bound; unvalidated interval
+locus	SVA	ont_only	250	strat	908	2.632	sgt_b	1777.0	1707.26226	200	-0.03924	0.04335	-0.12359	0.04305	0.05839	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	250	strat	908	2.632	sgt_p	1777.0	1587.83297	200	-0.10645	0.0374	-0.17537	-0.0316	0.1128	supplement, model-dependent (t>2)	
+locus	SVA	ont_only	250	strat	908	2.632	zou	1777.0	1705.88952	200	-0.04002	0.04498	-0.12745	0.05248	0.06012	supplement, model-dependent (t>2)	

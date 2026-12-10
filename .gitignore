@@ -1,0 +1,14 @@
+data/
+*.vcf.gz
+*.bcf
+*.tbi
+*.csi
+__pycache__/
+*.pyc
+logs/
+.ipynb_checkpoints/
+*.aux
+*.log
+*.out
+*.blg
+*.idx

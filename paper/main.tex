@@ -1,0 +1,386 @@
+\documentclass[USenglish]{article}
+\usepackage[utf8]{inputenc}
+% dgruyter.sty tests for the language ngerman; a current babel stops with an
+% error if that language is not installed. The next line registers a placeholder.
+\makeatletter\@ifundefined{l@ngerman}{\chardef\l@ngerman=254 }{}\makeatother
+\usepackage[big,online]{dgruyter}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[round,authoryear]{natbib}
+
+\theoremstyle{dgthm}
+\newtheorem{proposition}{Proposition}
+\newcommand{\E}{\mathrm{E}}
+\newcommand{\Pois}{\mathrm{Pois}}
+\newcommand{\Bin}{\mathrm{Bin}}
+\newcommand{\GT}{\mathrm{GT}}
+\newcommand{\declaration}[1]{\par\medskip\noindent\textbf{#1:} }
+
+\setcounter{secnumdepth}{2}
+
+\begin{document}
+
+\articletype{Research Article}
+\journalname{Statistical Applications in Genetics and Molecular Biology}
+
+\title{Predicting new mobile-element insertion loci from additional long-read genomes when catalogue entry depends on carrier count}
+\runningtitle{New insertion loci from additional long-read genomes}
+
+\author*[1]{Md Taksir Hasan Majumder}
+\runningauthor{M.~T.~H.~Majumder}
+\affil[1]{\protect\raggedright
+Department of Genetics, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA, e-mail: taksir@cs.unc.edu. ORCID: 0009-0009-0936-5835}
+
+\abstract{Estimators of new sites in a larger cohort assume a fixed detection probability per carrier. In long-read insertion catalogues, sites are discovered in some carriers and genotyped in all, so the entry probability $\pi(k)$ depends on carrier count $k$. The spectrum cannot identify $\pi$, so we measure it with assemblies and pedigrees and reweight the estimator. In 908 unrelated 1000 Genomes Oxford Nanopore genomes, a genome carries 8.94 (95\% CI 8.68--9.21) Alu, 2.47 (2.34--2.60) L1 and 1.41 (1.32--1.50) SVA catalogued loci that no other genome carries. This plain yield holds the catalogue fixed and is a lower bound on growth of a rebuilt catalogue if $\pi$ rises with $k$. Forward splits had mean errors within 2\% (main estimator) up to tripled cohorts but under-predicted slopes by 6--8\%. Adding 454 genomes is predicted to give 7.96 new Alu loci per genome, 7.14 carried once. Measured $\pi$ raise the yield by $+3\%$ to $+17\%$ for Alu and L1 and $+0.6\%$ to $+8.0\%$ for SVA (zero not excluded). For Alu loci found by the cohort only, genomes at 4.5x carry 0.27 times the singletons of genomes at 16.6x or more, against 0.67--0.76 at other carrier counts. Rules for stopping, depth and allocation follow.}
+
+\keywords{unseen species, Good--Toulmin estimator, mobile-element insertions, ascertainment, long-read sequencing, study design}
+
+\maketitle
+
+\section{Introduction}
+
+Long-read sequencing of population cohorts now produces catalogues of structural variants at the scale of a thousand genomes. \citet{schloissnig2025} sequenced 1,019 genomes of the 1000 Genomes Project with Oxford Nanopore reads (median 16.9x, read N50 20.3 kb) and genotyped 967 of them against a graph. They reported 31,302 mobile-element insertions (MEIs): 23,212 Alu, 4,851 L1 and 3,239 SVA. The second release of the Human Pangenome Reference Consortium lists 23,531 MEIs, including 77 LTR elements, and singletons are the modal frequency class of its Alu, L1HS and SVA insertions (34\%) \citep{hprc2_2026}. \citet{lin2026} built a structural-variant resource from 1,218 genomes and described its discovery curve for all structural variants as ``beginning to plateau''. Two planning questions follow. How many new insertion loci will the next genome add, and how should a fixed budget be divided between more genomes, more depth and different populations?
+
+The statistical tools for the first question come from the unseen-species problem. The Good--Toulmin series predicts the number of new species in a larger sample from the observed frequency counts \citep{goodtoulmin1956,efronthisted1976}. Smoothed versions extend it beyond a doubling of the sample \citep{orlitsky2016}, and related estimators bound the number of unseen classes \citep{chao1984,burnhamoverton1978}. In genetics they have been used to design discovery studies \citep{ionitalaza2009,ionitalaza2010}, to bound discovery rates by linear programming \citep{gravel2014} and to estimate the frequency distribution of unobserved coding variants \citep{zou2016}. \citet{masoero2022} gave a Bayesian nonparametric treatment with a constant per-carrier detection probability and used it to trade depth against the number of samples. Extensions handle several populations \citep{raghunathan2017,shen2024} and sequential stopping based on the largest unseen probability \citep{colombi2026}.
+
+These methods treat each carrier in the cohort as either observed or detected with a fixed probability. Under fixed detection the observed counts are a binomial thinning of the true counts, and extrapolation of detected sites remains unbiased for the number of detected sites (Supplementary Proposition~S1; the detection model of \citet{masoero2022}). Long-read catalogues are built differently. A site enters the catalogue only if a discovery step finds it in at least one carrier. All genomes are then genotyped at the catalogued sites. A site with one carrier enters only if that carrier is discovered. A site with many carriers enters if any one of them is discovered. The probability of entry, $\pi(k)$, therefore rises with the carrier count $k$. This resembles SNP ascertainment in a discovery panel \citep{nielsen2004,clark2005} and the rare-variant bias of low-coverage multisample calling \citep{han2014}. Here, however, entry depends on the count in the cohort that is genotyped, and the target is catalogue growth rather than the spectrum of sites already seen.
+
+This paper makes four contributions. (i) We state the model with a general $\pi(k)$ and show that naive extrapolation under-predicts catalogue growth, that $\pi$ is not identified by the spectrum, and that weights $a_l(t)/\pi(l)$ give an unbiased linear estimator for any known $\pi$. (ii) We show how $\pi$ can be identified from assemblies of cohort genomes, with the catalogue split by its assembly-panel origin and with an explicit model of matching error. We also identify $\pi$ from parents of assembled children. (iii) We show that per-genome coverage leaves a signature in the spectrum: low-coverage genomes lose singleton loci much more than loci with two or more carriers. (iv) We apply standard design rules for stopping, depth and allocation \citep{ionitalaza2010,raghunathan2017,masoero2022,colombi2026} to the plain and corrected yields. Every step is elementary. What may be new is the combination of ascertainment weights with unseen-site extrapolation, and the identification of $\pi$ from assemblies.
+
+We apply the methods to Alu, L1 and SVA insertions in 908 unrelated genomes. The plain yield $Y_1$, the number of catalogued loci private to one genome, is a lower bound on catalogue growth if $\pi$ rises with $k$ (Section~\ref{sec:target}). We report corrected yields only as ranges over measured designs for $\pi$. In \emph{Drosophila}, a study of 32 long-read genomes found that combining populations raised the number of detected transposable-element insertions by 58\%, and that 26--57\% of long-read insertions were missed by short-read methods \citep{rech2022}. SVhound ranks genomic regions by their chance of holding undetected structural variation \citep{paulin2023}. Neither addresses catalogue growth under count-dependent entry.
+
+\section{Data}\label{sec:data}
+
+\paragraph{Genomes and variant calls.} We used the 1000 Genomes Oxford Nanopore cohort of \citet{schloissnig2025}. In that study, structural variants were called per sample with Sniffles \citep{smolka2024} and DELLY \citep{rausch2012}, merged across samples, and combined with SVarp calls from graph alignments \citep{soylev2024}. These calls augmented a pangenome graph that already held the alleles of a panel of assemblies. The multi-sample discovery call set lists 1,027 genomes, the panel size given in the data provider's reuse statement. Of these, 1,019 passed quality control and 8 were excluded for cross-contamination \citep{schloissnig2025}. All 967 genomes that also have high-coverage short-read data \citep{byrskabishop2022} were genotyped against the graph with Giggles \citep{pani2024giggles}. The other 52 of the 1,019 lack such data. Sites with no genotyped carrier were removed. Insertions were labelled by family with SVAN \citep{svan}. The released call set is in CHM13 coordinates \citep{nurk2022}. We analysed the 908 genomes of the final release that belong to the unrelated set of phase 3 of the 1000 Genomes Project; we call them unrelated. The other 59 genotyped genomes are related to them. Two of the 908 are children whose parents are both among these 59. By continental group, these are AFR 245, AMR 156, EAS 182, EUR 150 and SAS 175. The released files contain the merged call sets that entered the graph, but no per-sample discovery calls. This fact shapes the methods below.
+
+\paragraph{Insertion loci.} The unit of analysis is the insertion locus: sites of the same family within 50 bp are merged, and a genome carries a locus if it carries any member site. A carrier is a genome with dosage at least one. We repeated the main analyses with single alleles as the unit (Supplementary Table~S4). Each locus is labelled by origin. A locus is \emph{in the assembly panel} if any member allele came from the panel assemblies. Otherwise it was \emph{found by the cohort only}. A main quality rule removes sites that fail a test for heterozygote deficit, and, for loci found by the cohort only, sites with more than 0.5\% missing genotypes. After this rule the cohort carries 22,344 Alu, 4,663 L1 and 2,573 SVA loci. Without it the counts are 22,670, 4,717 and 2,644. A stricter rule gives 18,654, 4,090 and 2,203 (Supplementary Table~S4). Among the catalogued sites, 538 (370 Alu, 102 L1, 66 SVA) have no carrier among the 908. Their carriers are among the 59 related genomes that were genotyped but are not in the unrelated set.
+
+\paragraph{Coverage per genome.} For each genome we computed the median read support of its insertion calls. On the 908 genomes this tracks read-mass coverage from Supplementary Table~1 of \citet{schloissnig2025}: coverage $=0.28+1.09\times$ median support ($R^2=0.985$). We report depth in coverage units throughout. Six bins of median support (1--5, 6--9, 10--14, 15--19, 20--29, 30 or more) have median coverages of 4.5x, 9.7x, 13.4x, 18.3x, 24.8x and 37.8x. They hold 27, 81, 298, 259, 193 and 50 genomes. The 502 genomes with median support of at least 15 (about 16.6x or more) form the \emph{plateau} set, where yield no longer rises with depth.
+
+\paragraph{Genomes with assemblies.} Forty of the 908 genomes have phased assemblies in the second release of the Human Pangenome Reference Consortium \citep{hprc2_2026} and are not among the panel assemblies. We call them truth genomes. Of these, 26 have coverage in the plateau set and 38 have median support of at least 10. Separately, 25 panel assemblies are children of 33 parents in the 908. Eight of these children have both parents in the 908.
+
+\section{Methods}\label{sec:methods}
+
+\subsection{Estimators of new loci}\label{sec:target}
+
+For $n$ genomes and a catalogued locus $j$, let $K_j$ be its number of carriers and $\Phi_k=\#\{j:K_j=k\}$ the incidence spectrum. The number of loci first seen in $tn$ further genomes is predicted by linear estimators $\sum_k h_k\Phi_k$. Good--Toulmin (GT) has $h_k=-(-t)^k$. We use it for $t\le1$ and cut the series at $k\le n/2$, because a locus carried by more than half of the cohort cannot be missed by the larger cohort. For $t>1$ we use the smoothed estimator of \citet{orlitsky2016}, $h_k=-(-t)^k\Pr(L\ge k)$, with $L$ binomial (SGT-b) or Poisson (SGT-P). We also use the linear-programming estimator of \citet{zou2016} and the lower and upper bounds of \citet{gravel2014}.
+
+The main quantity is the plain \emph{yield} $Y_1$ of one more genome: the mean number of catalogued loci that one genome carries and no other genome carries,
+\begin{equation}\label{eq:y1}
+Y_1=\Phi_1/n .
+\end{equation}
+This is the leave-one-out count with the catalogue held fixed. It equals the growth of a catalogue rebuilt with one more genome if $\pi(k)$, defined below, is flat for $k\ge1$. If $\pi$ rises with $k$ it is a lower bound, because every term $l\{\pi(l)-\pi(l-1)\}$ in \eqref{eq:ypi} is then non-negative. A rebuilt catalogue also gains loci with two or more carriers that only the added genome would have discovered. Split tests hold the catalogue fixed and cannot see this gap; $Y_2$ below measures it. We report $Y_1$ for the cohort mix of depths and for the plateau genomes. By group, we use two named quantities. The \emph{cohort yield of a group genome} is the mean of the leave-one-out count over genomes of that group in the whole cohort. The \emph{within-group yield} is the yield of one more genome within the group, rarefied to 150 genomes.
+
+\subsection{Catalogue entry by carrier count}\label{sec:pi}
+
+\paragraph{One-stage detection.} Let locus $j$ have carrier frequency $\theta_j$, and let each carrier be reported independently with probability $\phi$. The reported counts are then binomial with frequency $\theta_j\phi$. Every function of the spectrum has the law it would have in an error-free problem with frequencies $\theta_j\phi$ (Supplementary Proposition~S1). Homogeneous one-stage detection therefore does not bias the prediction of the number of detected loci. It changes only the target, as in the thinning argument of \citet{masoero2022}.
+
+\paragraph{Two-stage detection.} Let $G_{ij}=1$ if carrier $i$ of locus $j$ is genotyped as a carrier (probability $g$), and $K_j=\sum_iG_{ij}$ the latent count, defined for every locus. Let $C_j=1$ if locus $j$ is in the catalogue. We assume
+\begin{itemize}
+\item[(A1)] $\Pr(C_j=1\mid K_j=k,\theta_j)=\pi(k)$, the same function for all loci, with entry independent across loci given the counts;
+\item[(A2)] the pipeline run on a larger cohort of the same kind has the same $\pi$.
+\end{itemize}
+No form is assumed for $\pi$. A nested special case has a per-carrier discovery rate $r$ and an external source that misses the locus with probability $\delta$: $\pi(k)=1-\delta(1-r)^k$. Under (A1), $\E\Phi^{\rm obs}_k=\pi(k)\,\E\Phi^{\rm lat}_k$.
+
+\begin{proposition}[Corrected estimators]\label{prop:corr}
+Assume (A1), (A2), a known $\pi$ with $\pi(k)>0$ for $k\ge1$, and the Poisson regime ($n\to\infty$ with $n\theta_j$ fixed). Let
+\[
+a_l(t)=\sum_{k=0}^{l}\pi(k)\binom lk(1+t)^k(-t)^{l-k}-\pi(l).
+\]
+Then $\hat G_t=\sum_{l\ge1}\{a_l(t)/\pi(l)\}\Phi^{\rm obs}_l$ is unbiased for the expected catalogue growth from $tn$ further genomes. The yield of one more genome is estimated without bias, to first order, by
+\begin{equation}\label{eq:ypi}
+\hat Y_\pi=\frac1n\sum_{l\ge1}l\,\{\pi(l)-\pi(l-1)\}\,\frac{\Phi^{\rm obs}_l}{\pi(l)} .
+\end{equation}
+If $\pi(k)$ is constant for $k\ge1$ and $\pi(0)=0$, $\hat G_t$ is GT and $\hat Y_\pi=Y_1$. Naive GT on the observed spectrum has bias $\sum_l\E\Phi^{\rm lat}_l\{-(-t)^l\pi(l)-a_l(t)\}$.
+\end{proposition}
+
+The proof uses the identity $\Pois((1+t)\lambda)(k)=\sum_{l\ge k}\binom lk(1+t)^k(-t)^{l-k}\Pois(\lambda)(l)$ (Supplementary Section~S2). The weights are inverse-probability weights. Given the latent counts, the variance of $\hat G_t$ is estimated without bias by $\sum_lh_l^2(1-\pi(l))\Phi^{\rm obs}_l$ with $h_l=a_l/\pi(l)$. The remaining parts of the variance need a bootstrap over genomes and over the data used to estimate $\pi$.
+
+\begin{proposition}[Naive under-prediction]\label{prop:naive}
+In the nested model with $\delta=1$ and $\lambda_j=n\theta_jg$, the ratio of the expected naive GT prediction to the expected catalogue growth is $e^{-(1-r)(1+t)\lambda_j}\le1$ for each locus. If loci have density $c\lambda^{-1-\sigma}$, $0<\sigma<1$, the ratio of the naive to the true yield is $r^{1-\sigma}$, and the ratio for growth is
+\[
+R(r,t,\sigma)=\frac{(1+t)^\sigma-(1+t-tr)^\sigma}{r^\sigma\{(1+t)^\sigma-1\}} .
+\]
+\end{proposition}
+
+The bias grows with $t$ and falls with $\sigma$. At $\sigma=0.5$ and $r=0.9$ it is $-5.4\%$ at $t=0.122$, $-7.0\%$ at $t=1$, $-9.4\%$ at $t=3$ and $-12.6\%$ at $t=8.08$ (Supplementary Table~S1). Loci with one or a few carriers drive growth, and each of them needed its few carriers to be discovered.
+
+\begin{proposition}[Non-identifiability]\label{prop:nonid}
+Let loci form a Poisson process with intensity $\nu(\lambda)$, nested detection with rate $r\in(0,1)$ and $\delta=1$. If
+$\tilde\nu(\lambda)=\nu(\lambda)-(1-r)^{-1}\nu(\lambda/(1-r))e^{-r\lambda/(1-r)}\ge0$,
+the one-stage model with intensity $\tilde\nu$ gives the same law of the observed spectrum but smaller catalogue growth.
+\end{proposition}
+
+So no function of the spectrum estimates growth consistently over a model class that contains both models. The result is nonparametric. Shape assumptions on the spectrum carry weak information about $\Phi_1$ \citep{chiu2016}, and richness estimation without a reliable singleton count is essentially impossible \citep{willis2016}. In our data the estimator of \citet{chiu2016} gives singleton counts 2.07 (Alu), 2.28 (L1) and 2.94 (SVA) times lower than observed, and a power-law fit gives ratios of 2.10, 2.87 and 2.23. Neither tells us about $\pi$. It must be measured outside the spectrum.
+
+\paragraph{Loci from the assembly panel.} Loci in the assembly panel enter the catalogue whatever the cohort discovers. Their spectrum is a one-stage problem, and they add nothing to catalogue growth. Growth comes only from loci found by the cohort, and Proposition~\ref{prop:corr} applies to them with their own $\pi$ (Supplementary Proposition~S5). The 538 catalogued sites without a carrier in the 908 show that discovery also used genomes outside the cohort. These are the 59 related genomes and the 60 genomes of the discovery call set that were not genotyped (52 without short-read data and 8 excluded), so $E=119=1{,}027-908$. Setting $\pi(0)=0$ then over-states the yield by about $(1-\sigma)Z_0n/\{(n+E)\Phi_1^O\}$, where $Z_0$ is the number of such sites after merging into loci and $\Phi^O_1$ the number of singleton loci found by the cohort only. Here $\sigma$ is the power-law exponent fitted to $\Phi^O_2,\dots,\Phi^O_5$. The over-statement is 2.1\% for Alu ($Z_0=365$, $\Phi^O_1=7{,}811$, $\sigma=0.48$), 1.3\% for L1 (101; 2,179; $\sigma=0.68$) and 2.0\% for SVA (64; 1,303; $\sigma=0.53$). The sign is opposite to that of the $\pi(1)$ correction.
+
+\subsection{Estimating \texorpdfstring{$\pi$}{pi}}\label{sec:measure}
+
+\paragraph{Estimates from cohort assemblies.} For each truth genome $i$ and each heterozygous insertion allele in its assembly, we classify the pair into three cells. In cell A the locus is catalogued and genome $i$ is genotyped as a carrier. In cell B the locus is catalogued but $i$ is not a carrier. In cell C no catalogued locus matches. Let $K_{-i}$ be the number of carriers among the other genomes, $N$ the number of pairs, and $N_1[k]$ and $N_0[k]$ the A and B counts with $K_{-i}=k$. Under (A1), and if the assembly lists the true insertions and the genotype of $i$ is independent of the others,
+\[
+\E N_1[k]=Ngv(k)\pi(k+1),\qquad \E N_0[k]=N(1-g)v(k)\pi(k),
+\]
+where $v(k)$ is the share of pairs with $K_{-i}=k$. The unknown $v$ cancels in $\pi(k)/\pi(k+1)=g\,\E N_0[k]/\{(1-g)\E N_1[k]\}$. With $\pi(k)=1$ for $k\ge2$, $\pi(1)=\E N_1[0]/\{gN-\sum_{k\ge1}\E N_1[k]\}$. That assumption places all loss at $K_{-i}=0$, so the estimate is a lower bound on $\pi(1)$. We restrict truth pairs to alleles carried by one assembly haplotype in the consortium release. Assembly insertions are assigned to a family by a sequence classifier trained on catalogue sequences (held-out precision 0.980--0.990; Supplementary Table~S8). The panel split means that $\pi$ for loci found by the cohort is identified from pairs that match no panel allele. The distribution of $K_{-i}$ at panel loci is never used, so the tilt of panel loci toward common alleles does not enter.
+
+\paragraph{Allele-matching error.} An assembly allele can be catalogued and still fail to match, because of position, length or family-label differences. If a catalogued pair is declared matched with probability $1-m$, the unmatched share $\hat s$ has $\E\hat s=m+(1-m)u$, where $u$ is the share not catalogued. We estimate $m$ from pairs that are almost surely catalogued. These are pairs at loci with more than 20 assembly carriers ($m=0.098$, 0.183 and 0.160 for Alu, L1 and SVA), or from the precision of cohort singletons ($m=0.028$, 0.012 and 0.036). An error $\delta$ in $m$ moves $\hat\pi(1)$ by about $-\delta N_s/\{(1-m)N_0\}$ relative, where $N_s$ is the number of pairs and $N_0$ those with $K_{-i}=0$. For Alu ($N_s\approx2{,}000$, $N_0\approx350$) errors in $m$ are amplified about six-fold. The yield inherits this amplification through the leading term $2\{1-\pi(1)/\pi(2)\}\Phi_2/\Phi_1$ of the correction (Supplementary Proposition~S7). With $\Phi^O_2/\Phi^O_1=0.25$ for Alu, the leading term alone moves the relative yield by about $1.6\delta$ to $2.2\delta$ at $\pi(1)$ between 0.8 and 0.9. In simulation, an error $\delta=0.03$ for rare pairs gave a yield bias of $+7.9\%$, about $2.6\delta$, and the 95\% bootstrap interval covered the expected yield in only 3.5\% of replicates (Supplementary Table~S2). SVA alleles vary in length and internal structure, so SVA is matched at the locus level.
+
+\paragraph{Carrier counts from DELLY calls.} To place the C cells in $K_{-i}$, we looked for a DELLY carrier call of the truth genome at the cell. If one exists, the number of other DELLY carriers at that record gives a count that is independent of the catalogue. On A cells this count tracks the catalogue count closely. Two hypotheses predict different shares of C cells at count zero: 0.406 if loss does not depend on $k$, and 0.731 if all loss sits at $k=1$. The observed share gives $\pi(1)$ and $\pi(1)/\pi(2)$ between the two.
+
+\paragraph{Estimates from parents of assembled children.} For a heterozygous allele that one parent carries and no other genome carries, the child inherits it with probability one half. If inherited, the child's panel assembly contains it, so the locus is in the panel. If not, the locus enters only through cohort discovery, with probability $\pi(1)$. The ratio of loci found by the cohort only to panel loci among such parent alleles identifies $\pi(1)$, given the transmission fraction. We measure the transmission fraction from the child assemblies and correct it for alleles that the child received from a parent outside the cohort.
+
+\paragraph{Called alleles missing from the catalogue.} Raw DELLY or Sniffles calls at C cells show whether a truth allele was called but not catalogued. We estimate a count-independent site loss $s$ from C cells with raw-call support at loci with 2--20 assembly carriers. For C cells with a DELLY call we record the first stage without a record. The stages are: no graph record, genotyped with no carrier (removed by the zero-carrier filter), carriers but absent from the final release, or present in the final release with a different label.
+
+\paragraph{Coverage effect by carrier count.} If discovery loss were one-stage, low coverage would thin all carrier classes alike. Under count-dependent entry, a low-coverage genome loses its singleton loci at discovery as well as at genotyping, while loci with more carriers can be discovered in another genome. For each genome and class of $k$ (1, 2, 3--5, 6--20, more than 20) we fitted Poisson models of the number of carried loci. Covariates were coverage bin and group, and the fits were separate for loci found by the cohort only and loci in the panel. We report rate ratios against the plateau set.
+
+\paragraph{Yields corrected for \texorpdfstring{$\pi$}{pi}.} Two quantities use $\pi$. $Y_2$ is \eqref{eq:ypi} applied to loci found by the cohort, with $\pi(k)=1$ for $k\ge6$ and $\pi$ forced to be non-decreasing in $k$, plus $\Phi_1/n$ for panel loci. $Y_3$ is the latent number of new loci, carried or not, $\Phi^O_1/\{n(1-s)\pi(1)\}+\Phi^P_1/n$. It is computed only for plateau genomes, because $\pi(1)$ and $s$ were measured there. We report both as ranges over the measured designs for $\pi$. They are not confidence intervals.
+
+\subsection{Validation and confidence intervals}\label{sec:validation}
+
+\paragraph{Scope of split tests.} Let $X$ be the final genotype matrix of $N$ genomes. Predict the number of catalogued loci with a carrier from a random subset of rows. With Bernoulli row sampling, GT is exactly unbiased given $X$, with no model of detection or catalogue construction (Supplementary Proposition~S9). With a fixed subset size, the bias is $\sum_{j:A_j\ge2}\rho(A_j)$, where $A_j$ is the number of carriers of locus $j$ among the $N$ genomes and $\rho(2)=(N-n)/\{n(N-1)\}$, so that $\rho(2)=8.9\times10^{-3}$ at $n=100$. Because the catalogue is held fixed, subsampling cannot reveal ascertainment loss; that would need a catalogue rebuilt from each subset's own discovery calls. Our splits therefore test extrapolation of the genotype spectrum, which is what $Y_1$ predicts.
+
+\paragraph{Forward split designs.} We drew 200 random training sets of $n_0$ genomes and predicted the number of loci carried in a larger random set. Designs were 300 to 600 genomes (GT, $t=1$), 450 to 908 (SGT-b, $t=1.02$) and 300 to 900 ($t=2$, five estimators). A slope test predicts the increment from 600 to 900 genomes from the first 300 of a random set of 900 genomes, redrawn in each replicate. A second slope test predicts $Y_1$ at 908 from random sets of 454 genomes. For frequency classes we predicted, at $t=0.5$, the new loci by their carrier count among the added genomes. We used the linear exact-count formula and validated it on 606 to 908 splits.
+
+\paragraph{Jackknife and bootstrap intervals.} For $Y_1$ and its group and depth versions we use the delete-one-genome jackknife over the 908 genomes (point $\pm1.96$ SE). For predicted totals beyond the cohort we use a bootstrap of 70\% subsamples of genomes. This interval is approximate and was conservative at $t=1$. All intervals treat the 908 as a random draw from a population with the same group and depth mix.
+
+\subsection{Study design}\label{sec:design}
+
+\paragraph{Stopping rule.} \citet{colombi2026} base sequential stopping on the largest unseen probability; we use a simpler rule on the predicted marginal yield. The marginal yield at cohort size $n(1+t)$ is the slope of the predicted accumulation curve. We take chord slopes on a grid of $t$, force the slopes to be non-increasing in $t$ by a running minimum, and report the cohort size at which the yield falls below a threshold. We count crossings beyond $t=2$ as extrapolation.
+
+\paragraph{Allocation to continental groups.} \citet{raghunathan2017} treated unseen-variant estimation and sample allocation across populations, and \citet{ionitalaza2010} showed that combining populations raises the number of variants found. The yield of one more genome of group $p$ is the cohort yield of a group genome times a within-group shape, the within-group marginal-yield curve scaled to one at the current size. We allocate a budget greedily in blocks of five genomes. The rule ignores loci that future genomes of different groups share.
+
+\paragraph{Depth under a fixed budget.} \citet{ionitalaza2010} posed the choice between more individuals at lower coverage and fewer at higher coverage under a fixed cost, and \citet{masoero2022} optimised depth and sample size under a constant per-carrier detection probability. If the discovery rate $d(x)$ at coverage $x$ is the same for all loci, then for any spending on a population the best depth is $x^*=\arg\max d(x)/c(x)$, whatever the frequencies (Supplementary Proposition~S11, in the setting of \citealp{masoero2022}). With classes of loci that differ in $d_c(x)$, the optimum lies between the smallest and largest class optimum. We modelled the per-genome count of singleton loci found by the cohort as Poisson with mean $\mu_pf(x)$, where $\mu_p$ is a group plateau level and $f(x)=1-\exp\{-(x/\tau)^\kappa\}$. Cost per genome is $\rho+x$, so $\rho$ is the fixed cost in coverage units.
+
+\paragraph{Value of a more sensitive caller.} As in the depth and sample-size trade-off of \citet{masoero2022}, we express a gain in detection as a number of genomes. A caller that finds a fraction $\delta$ more new loci is worth the $\Delta$ extra genomes that give the same increase on the predicted accumulation curve. Under one-stage detection with rates $d_1<d_2$, $\Delta\ge n(d_2/d_1-1)$, with equality for rare loci.
+
+\section{Results}\label{sec:results}
+
+\subsection{Loci private to one genome}
+
+At the cohort's depth mix, a genome carries 8.94 (95\% CI 8.68--9.21) Alu, 2.47 (2.34--2.60) L1 and 1.41 (1.32--1.50) SVA catalogued loci that no other genome carries (Table~\ref{tab:yield}). These are the singleton counts 8,121, 2,247 and 1,278 divided by 908. For a plateau genome the values are 9.66 (9.26--10.05), 2.54 (2.36--2.73) and 1.50 (1.37--1.63). If $\pi$ rises with $k$ these are lower bounds on catalogue growth; discovery in genomes outside the cohort works the other way, by about $-2\%$ (Section~\ref{sec:pi}). Figure~\ref{fig:marginal} shows the observed marginal yield against cohort size together with the predictions up to 1,816 genomes. At 1,362 genomes the predicted marginal yield is 7.13 (6.80--7.44) Alu loci per added genome.
+
+The quality rule changes the yield little. Without the rule it is 9.01, 2.49 and 1.42, and with the stricter rule 8.92, 2.47 and 1.40, although the catalogue size changes (18,654 against 22,344 Alu loci). With alleles as the unit, the Alu yield is 8.98 from 22,414 observed alleles.
+
+The singletons are mostly real. Among Alu singleton loci found by the cohort only, 346 of 356 carrier cells in truth genomes match an assembly allele (0.972, 95\% CI 0.949--0.985). The ceiling set by matching at common loci is 0.971, so the point estimate is consistent with no false singletons. The lower limit 0.949 allows up to about 5\%. For L1 and SVA the counts are 83 of 84 and 53 of 55. Six complete trios have the child and both parents among the 967 genotyped genomes. In these, 45 of 88 heterozygous Alu alleles private to a parent were transmitted (0.51, 0.40--0.62), against 0.49 at common loci. In the two trio children that are among the 908, 27 of 29 singleton loci were carried by a parent. Of Alu singletons found by the cohort only, 99.5\% have a DELLY record and 98.6\% a DELLY carrier genotype.
+
+\begin{table}[t]
+\centering\small
+\caption{New catalogue loci per added genome. $Y_1$ with delete-one-genome jackknife 95\% intervals. $Y_2$ and $Y_3$ are ranges over measured designs for $\pi$, not intervals. Cohort mix: the depth mix of the 908 genomes. Plateau: 502 genomes at about 16.6x or more. $Y_2$ uses $\pi$ forced to be non-decreasing in $k$. $s$: count-independent site loss with 95\% interval.}\label{tab:yield}
+\begin{tabular}{lccc}
+\toprule
+ & Alu & L1 & SVA\\
+\midrule
+$Y_1$, cohort mix & 8.94 (8.68--9.21) & 2.47 (2.34--2.60) & 1.41 (1.32--1.50)\\
+$Y_1$, plateau & 9.66 (9.26--10.05) & 2.54 (2.36--2.73) & 1.50 (1.37--1.63)\\
+$Y_2$ over $Y_1$, cohort mix & $+3.0$ to $+16.7\%$ & $+2.7$ to $+16.9\%$ & $+0.6$ to $+8.0\%$\\
+$Y_2$, cohort mix & 9.21--10.43 & 2.54--2.89 & 1.42--1.52\\
+$Y_2$, plateau & 9.92--11.19 & 2.61--2.97 & 1.51--1.62\\
+$Y_3$, plateau, without $s$ & 10.84--14.56 & 2.82--4.23 & 1.54--1.97\\
+$Y_3$, plateau, with $s$ & 11.37--15.28 & 3.03--4.55 & 1.61--2.05\\
+$s$ & 0.049 (0.044--0.054) & 0.073 (0.054--0.091) & 0.041 (0.025--0.057)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_marginal_yield.pdf}
+\caption{Marginal yield against cohort size (log scales). Line: observed marginal yield from rarefaction of the 908 genomes. Filled symbol: $Y_1$ at 908 with its jackknife 95\% interval. Open symbols: predicted marginal yield at 1,362 and 1,816 genomes from GT (SGT-binomial) and from the linear-programming estimator of \citet{zou2016}, with 70\% subsample bootstrap intervals. Predicted slopes are forced to be non-increasing in cohort size; without this, the SVA chord slope at 1,816 (1.35) exceeds that at 1,362 (1.21).}\label{fig:marginal}
+\end{figure}
+
+\subsection{Accuracy on held-out genomes}
+
+Predictions of held-out counts were accurate up to a doubling (Table~\ref{tab:valid}, Figure~\ref{fig:valid}). From 300 to 600 genomes, the mean relative error of GT was $-0.07\%$ for Alu (2.5--97.5\% range $-1.9$ to $+1.9\%$), $+0.13\%$ for L1 and $-0.13\%$ for SVA. The bootstrap interval held the observed count in 99.5\%, 100\% and 99.5\% of splits. From 450 to 908 genomes, SGT-b erred by $-0.14\%$, $-0.05\%$ and $+0.23\%$.
+
+At $t=2$ the estimators spread. From 300 to 900 genomes, the mean error was $-0.88\%$ (Alu), $-1.20\%$ (L1) and $-1.53\%$ (SVA) for SGT-b, between $-0.65\%$ and $-1.85\%$ for the method of \citet{zou2016}, and between $-2.55\%$ and $-3.90\%$ for SGT-P. The lower and upper bounds of \citet{gravel2014} bracketed the mean ($-0.55\%$ to $+0.29\%$ for Alu). Their interval held the observed count in only 17.0\%, 12.5\% and 17.5\% of splits, so the bounds are not confidence intervals. In simulation, the bias at $t=2$ ranged from $-1.7$ to $-6.0\%$ for SGT-P and from $-1.9$ to $+1.5\%$ for the midpoint of the bounds. SGT-b was biased by $-0.1\%$ to $-3.1\%$ at $t=2$ and by $-7.7\%$ to $-16.3\%$ at $t=9$. In the real data, SGT-b from 100 genomes under-predicted Alu counts by 5.4\% at $t=4$ and 11.1\% at $t=8.08$ (Supplementary Table~S5).
+
+Slopes are harder than totals. The increment from 600 to 900 genomes (2,999 Alu, 814 L1 and 456 SVA loci) was under-predicted by 6.4\%, 6.4\% and 7.5\% (SGT-b), by 4.2--8.0\% (Zou) and by 18.9--21.5\% (SGT-P). Predicting $Y_1$ at 908 from 454 genomes gave 8.68, 2.42 and 1.36, errors of $-3.0\%$, $-2.3\%$ and $-3.1\%$.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Forward split validation, 200 random splits per design. Mean relative error of the predicted count of loci carried in the larger set, with the 2.5--97.5\% range for the main designs. ``Holds'': share of splits in which the interval contained the observed count. For the bounds of \citet{gravel2014}, ``holds'' is the share in which the observed count lay between them. Slope: increment from 600 to 900 genomes predicted from 300.}\label{tab:valid}
+\begin{tabular}{llccc}
+\toprule
+Design & Estimator & Alu & L1 & SVA\\
+\midrule
+300$\to$600, $t=1$ & GT & $-0.07\%$ ($-1.9$, $+1.9$) & $+0.13\%$ ($-3.1$, $+3.3$) & $-0.13\%$ ($-4.8$, $+3.3$)\\
+ & holds & 99.5\% & 100\% & 99.5\%\\
+450$\to$908, $t=1.02$ & SGT-b & $-0.14\%$ ($-1.7$, $+1.3$) & $-0.05\%$ & $+0.23\%$\\
+ & holds & 98.0\% & 98.0\% & 98.5\%\\
+300$\to$900, $t=2$ & SGT-b & $-0.88\%$ ($-2.8$, $+1.2$) & $-1.20\%$ ($-5.8$, $+2.8$) & $-1.53\%$ ($-7.4$, $+3.5$)\\
+ & holds & 97.0\% & 96.5\% & 97.0\%\\
+ & SGT-P & $-2.55\%$ & $-3.57\%$ & $-3.90\%$\\
+ & Zou & $-0.65\%$ & $-1.25\%$ & $-1.85\%$\\
+ & Gravel lower & $-0.55\%$ & $-0.66\%$ & $-0.89\%$\\
+ & Gravel upper & $+0.29\%$ & $+0.48\%$ & $+0.56\%$\\
+ & bounds hold & 17.0\% & 12.5\% & 17.5\%\\
+\midrule
+Slope 600$\to$900 & SGT-b & $-6.4\%$ & $-6.4\%$ & $-7.5\%$\\
+ & Zou & $-4.2\%$ & $-5.7\%$ & $-8.0\%$\\
+ & SGT-P & $-18.9\%$ & $-20.5\%$ & $-21.5\%$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_validation.pdf}
+\caption{Forward split validation. Left: mean relative error and 2.5--97.5\% range over 200 splits for three designs. Right: mean relative error of five estimators at $t=2$ (300 to 900 genomes).}\label{fig:valid}
+\end{figure}
+
+\subsection{Coverage and singleton loss}
+
+Yield rises steeply with coverage up to about 16.6x and is flat above (Figure~\ref{fig:depth}). An Alu genome at 4.5x adds 2.70 (1.67--3.74) loci, at 9.7x 7.10, at 13.4x 8.81 and at 18.3x 9.77. Above that the values are 9.58 and 9.38. L1 rises from 1.07 at 4.5x to 2.36--2.67 at 9.7x and above, and SVA from 0.81 to 1.20--1.53. The ratio of cohort-mix to plateau $Y_1$ (0.926, 0.973 and 0.937) agrees with the singleton shortfall from the Poisson model (complements 0.922, 0.973 and 0.946). The Alu shortfall is 7.8\% (5.5--10.1\%), or 660 loci. It depends on the choice of plateau: counted from 10--14 median support it is 3.8\%.
+
+The deficit is concentrated in singletons (Figure~\ref{fig:depthk}). For Alu loci found by the cohort only, genomes at 4.5x carry 0.27 (0.20--0.36) times as many singleton loci as plateau genomes. For loci with 2 carriers the ratio is 0.76, for 3--5 it is 0.67, and for 6--20 and more than 20 it is 0.76. At 9.7x the singleton ratio is 0.76 and the ratios for $k\ge3$ are 0.94--0.96. The singleton ratio at 4.5x is 0.36 for L1 and 0.52 for SVA. Panel loci, which enter whatever the cohort discovers, show no singleton depletion at 4.5x (0.99, 0.56--1.77), although the ratio at 9.7x is 0.50 (0.28--0.89); both rest on few loci. A model in which a locus with two carriers can also enter through the other carrier predicts a ratio of 0.78 at $k=2$ and 4.5x (observed 0.76), but 0.96 at 9.7x (observed 0.82, 0.69--0.95), so it is not exact. The step between $k=1$ and $k=2$ is the pattern of count-dependent entry; one-stage detection would thin all classes alike.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_yield_by_coverage.pdf}
+\caption{Leave-one-out yield by coverage bin (bin median coverage), with jackknife 95\% intervals. Dashed line: cohort mean $Y_1$.}\label{fig:depth}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_depth_by_k.pdf}
+\caption{Rate ratio of carried loci against plateau genomes, by carrier count $k$ among the 908 genomes and coverage bin. Top: loci found by the cohort only. Bottom: loci in the assembly panel. Ratios from Poisson models with group as a covariate, with 95\% intervals.}\label{fig:depthk}
+\end{figure}
+
+\subsection{Estimates of \texorpdfstring{$\pi$}{pi} and corrected yields}
+
+The designs give overlapping ranges for $\pi(1)$ (Table~\ref{tab:pi}). For Alu, the assembly design with all loss at $K_{-i}=0$ gives a lower bound of 0.650--0.810. The DELLY carrier count gives 0.712--0.838, and the parent design 0.858--0.885. The DELLY test places 36 of 66 Alu C cells at count zero (0.545, 0.426--0.660), against 0.414 for A cells (Fisher $p=0.047$). This lies between the predictions of loss independent of $k$ (0.406) and of all loss at $k=1$ (0.731). The C share of singleton truth alleles at about 11.1x or more is 0.216 (0.188--0.242) for Alu, 0.268 for L1 and 0.236 for SVA. For children with both parents in the cohort, the Alu C share is 0.047 (0.025--0.083), and 0.035 when a parent has a DELLY carrier call. Most of the C share in the other children is the correct absence of alleles inherited from a parent outside the cohort.
+
+$Y_2$ depends mainly on $\pi(1)$ relative to $\pi(2)$, and no design measures this ratio well. The assembly design does not identify it, so we set $\pi(2)$ to 1, 0.9 or 0.8. The parent design gives Alu ratios of 0.838--1.201 over its variants, with intervals that include 1. The DELLY design gives Alu point estimates of 0.765--0.900, with intervals that reach about 1. The SVA parent ratio rests on an unstable estimate of $\pi(2)$ and is not used. Over the assembly and parent designs, the point estimates raise the yield by $+3.0$ to $+16.7\%$ for Alu, $+2.7$ to $+16.9\%$ for L1 and $+0.6$ to $+8.0\%$ for SVA, and zero is not excluded. $Y_2$ ranges over 9.21--10.43 Alu loci for the cohort mix (Table~\ref{tab:yield}, Figure~\ref{fig:ranges}; each design in Supplementary Table~S3). Without the monotone constraint the lower end is 8.73. The DELLY carrier-count design, computed with the same estimator, gives $Y_2$ of 9.54--10.11 Alu ($+6.7$ to $+13.1\%$), 2.57--2.78 L1 ($+3.7$ to $+12.4\%$) and 1.43--1.48 SVA loci ($+1.8$ to $+5.5\%$) for the cohort mix. These lie inside the ranges above.
+
+Loss happens at several stages (Table~\ref{tab:pi}, lower part). Of 66 Alu C cells with a DELLY call in plateau truth genomes, 24 have no graph record and 20 were genotyped with no carrier and then removed by the zero-carrier filter. Four had carriers but are not in the final release, and 18 are in the release with a label other than Alu. The last group is label loss: these loci count against the family, not against the insertion catalogue. Of 50 Alu C cells without a DELLY call, 49 have no graph record. All A-cell controls are in the release. Among 129 singleton Alu C cells in child assemblies, 85 were genotyped with no carrier, which makes the zero-carrier filter the main loss for panel alleles. Raw calls exist at 0.523 of singleton Alu C cells, against 0.958 of A cells. At loci with more than one assembly carrier, a count-independent site loss $s$ remains (Table~\ref{tab:yield}). Including $s$ and $\pi(1)$, the latent yield $Y_3$ of a plateau genome is 10.84--14.56 Alu loci without $s$ and 11.37--15.28 with it.
+
+\begin{table}[t]
+\centering\small
+\caption{Top: measured catalogue-entry probabilities for loci found by the cohort only (point-estimate ranges over matching-error values and design variants; quality rule off). The assembly design with $\pi(k\ge2)=1$ gives a lower bound on $\pi(1)$. Bottom: first stage without a record for C cells with a DELLY carrier call in plateau truth genomes (Alu: 66 cells), and for Alu C cells without a call.}\label{tab:pi}
+\begin{tabular}{lccc}
+\toprule
+ & Alu & L1 & SVA\\
+\midrule
+$\pi(1)$, assembly design (lower bound) & 0.650--0.810 & 0.590--0.899 & 0.754--0.973\\
+$\pi(1)$, DELLY carrier count & 0.712--0.838 & 0.650--0.878 & 0.785--0.920\\
+$\pi(1)$, parent design & 0.858--0.885 & 0.701--0.788 & 0.763--0.921\\
+$\pi(1)/\pi(2)$, DELLY carrier count & 0.765--0.900 & 0.744--0.933 & 0.945--1.024\\
+$\pi(1)/\pi(2)$, parent design & 0.838--1.201 & 0.835--0.976 & not used\\
+Matching error $m$, common / rare & 0.098 / 0.028 & 0.183 / 0.012 & 0.160 / 0.036\\
+\midrule
+C cells with a DELLY call & 66 & 17 & 10\\
+\quad no graph record & 24 & 8 & 4\\
+\quad genotyped, no carrier & 20 & 5 & 5\\
+\quad carriers, not in release & 4 & 1 & 0\\
+\quad in release, other label & 18 & 3 & 1\\
+C cells without a call: no graph record & 49 of 50 & 8 of 10 & 3 of 3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig5_yield_ranges.pdf}
+\caption{$Y_1$ with jackknife 95\% intervals (symbols) and the ranges of $Y_2$ and $Y_3$ over measured designs for $\pi$ (bars). The bars are not confidence intervals.}\label{fig:ranges}
+\end{figure}
+
+\subsection{New loci by carrier count}
+
+Adding 454 genomes ($t=0.5$) yields 7.96 (7.63--8.30) new Alu loci per added genome (Table~\ref{tab:freq}). Of these, 7.14 are carried once among the added genomes and 0.82 two to five times. For loci with six or more carriers the prediction is near zero and cannot be estimated. On 606 to 908 splits the errors of the mean were below 0.6\% for every family and class shown, except SVA with 2--5 carriers ($-1.21\%$). The method of \citet{zou2016} at $t=1$ is in Supplementary Table~S6.
+
+\begin{table}[t]
+\centering\small
+\caption{New loci per added genome when 454 genomes are added to the 908 ($t=0.5$), by carrier count among the added genomes. Linear exact-count formula with jackknife 95\% intervals. Validation: mean error on 606 to 908 splits. Loci with six or more carriers among the added genomes: near zero, not estimable.}\label{tab:freq}
+\begin{tabular}{lccc}
+\toprule
+ & $k=1$ & $k=2$--5 & all new\\
+\midrule
+Alu & 7.14 (6.66--7.62) & 0.82 (0.57--1.06) & 7.96 (7.63--8.30)\\
+\quad validation & $+0.39\%$ & $+0.51\%$ & $+0.39\%$\\
+L1 & 2.05 (1.82--2.27) & 0.20 (0.09--0.30) & 2.24 (2.08--2.40)\\
+\quad validation & $+0.18\%$ & $-0.46\%$ & $+0.13\%$\\
+SVA & 1.21 (1.06--1.36) & 0.09 (0.02--0.16) & 1.30 (1.19--1.41)\\
+\quad validation & $+0.20\%$ & $-1.21\%$ & $+0.10\%$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Stopping sizes}
+
+With the predicted slopes forced to be non-increasing, the Alu yield falls below five new loci per genome at about 2,353 genomes (1,666--2,657; Zou 2,348). L1 falls below two at about 1,432 (1,255--1,765) and SVA below one at about 2,060 (1,632--2,644) (Table~\ref{tab:design}). Without the constraint, the SVA chord slope rises from 1.21 at 1,362 genomes to 1.35 at 1,816, and SVA crosses one at 2,113 genomes. The constraint moves this to 2,060 and leaves the Alu crossing unchanged. The L1 yield is already below five, and the SVA yield below five and two, at 908 genomes. Predicted slopes were 2--8\% below observed slopes in the split tests, so these sizes are likely lower bounds. Thresholds that are crossed only beyond $t=2$ are given as lower limits in Supplementary Section~S4.
+
+\subsection{Allocation across continental groups}
+
+Groups differ in what one genome adds. The cohort yield of an Alu genome is 13.49 (12.44--14.53) for AFR, 8.15 for EAS, 7.42 for SAS, 7.33 for AMR and 5.94 for EUR. Within-group yields at 150 genomes are 22.95 (22.26--23.64) for AFR and 21.42 (20.32--22.52) for AMR, against 12.31--13.24 for EAS, EUR and SAS. For L1 and SVA, the cohort yield of an EAS genome is the highest of the five groups (L1 3.42, 3.09--3.76; SVA 1.86). We report this excess as an observation. It persisted after adjustment for read length, depth and flowcell, and EAS singletons matched assembly alleles as often as those of other groups (L1: 24 of 25) (Supplementary Table~S7).
+
+A greedy allocation of 100 Alu genomes, all to AFR, gives 39.0\% (34.4--43.3\%) more new loci than allocation proportional to group size (Table~\ref{tab:design}). The gain falls to 13.1\% for 500 genomes and 6.3\% for 1,000. Summing the three families with each new locus counted once gives gains of 25.4\%, 9.4\% and 5.0\%. Alu makes up 77\%, 72\% and 70\% of that sum. At a budget of 100, L1 and SVA genomes go to EAS. The rule ignores loci that future genomes of different groups share, so the gains may be overstated, more so at larger budgets.
+
+\subsection{Sequencing depth}
+
+For new-locus discovery alone, moderate depth gives the most loci per unit cost (Figure~\ref{fig:depthnum}). With no fixed cost per genome, the best of 5x, 10x, 15x, 20x and 30x is 10x for Alu and 5x for L1 and SVA. With a fixed cost equal to 10x of sequencing, it is 15x for Alu and 10x for L1 and SVA. The fitted Weibull curves give continuous optima of 12.4x, 9.6x and 7.6x at that fixed cost (Supplementary Table~S10). Sequencing every genome at 30x then costs 1.5, 1.8 and 1.7 times as much per singleton. The Alu curve is uncertain at 5x (fraction of plateau yield 0.34, 0.28--0.39). These numbers ignore genotype quality and loci with more than one carrier, which depth also affects. Low-coverage genomes lose singletons at discovery (Figure~\ref{fig:depthk}), so the curve holds for a genome added to a cohort that is mostly deep.
+
+\subsection{Value of a more sensitive caller}
+
+A caller that finds 10\% more new loci is worth about 10.5 extra Alu genomes in a study that adds 100 genomes to the cohort. In a study that adds 908 genomes it is worth 109 (84--148) Alu, 99 (73--158) L1 and 176 (97--319) SVA genomes, against a linear limit of 90.8 (Supplementary Table~S9). These values compare predicted numbers of new loci from more than 908 added genomes, that is, beyond $t=1$. There GT does not apply, and the prediction depends on the extrapolation model: the estimator of \citet{zou2016} gives 114, 110 and 106 genomes. Callers aimed at insertions that standard callers miss, such as EviTEA \citep{evitea}, could be priced in this way.
+
+\begin{table}[t]
+\centering\small
+\caption{Stopping sizes and allocation gains. Top: cohort size at which the predicted marginal yield (SGT-binomial; Zou in brackets) falls below a threshold, with 70\% subsample bootstrap intervals. The marginal-yield curve was made non-increasing in cohort size by a running minimum. The sizes are likely lower bounds. Bottom: gain of a greedy allocation over allocation proportional to group size, with 95\% intervals. Summed: new loci of the three families counted once each.}\label{tab:design}
+\begin{tabular}{lccc}
+\toprule
+\multicolumn{4}{l}{Stopping size (genomes)}\\
+ & Alu, 5 per genome & L1, 2 per genome & SVA, 1 per genome\\
+\midrule
+ & 2,353 (1,666--2,657) [2,348] & 1,432 (1,255--1,765) [1,409] & 2,060 (1,632--2,644) [2,089]\\
+\midrule
+\multicolumn{4}{l}{Allocation gain}\\
+Budget & 100 & 500 & 1,000\\
+\midrule
+Alu & $+39.0\%$ (34.4--43.3) & $+13.1\%$ (6.7--21.6) & $+6.3\%$ (0.9--11.4)\\
+L1 & $+30.9\%$ & $+16.0\%$ & $+10.1\%$\\
+SVA & $+25.6\%$ & $+13.7\%$ & $+7.1\%$\\
+Summed & $+25.4\%$ (21.9--28.9) & $+9.4\%$ (7.1--13.7) & $+5.0\%$ (1.7--7.0)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig6_depth_vs_number.pdf}
+\caption{New singleton loci per unit cost against coverage per genome, relative to the best of five depths, for three fixed costs $\rho$ per genome in coverage units. Fraction of plateau yield from the fitted Weibull curve times plateau $Y_1$; bootstrap 95\% intervals.}\label{fig:depthnum}
+\end{figure}
+
+\section{Discussion}\label{sec:discussion}
+
+A long-read genome carries about nine Alu, two and a half L1 and one and a half SVA catalogued loci that no other genome of the cohort carries. This plain yield holds the catalogue fixed. It equals the growth of a rebuilt catalogue only if $\pi$ is flat for $k\ge1$, and is a lower bound if $\pi$ rises with $k$; discovery outside the cohort offsets about 2\%. Forward splits also hold the catalogue fixed, so they test extrapolation of the genotype spectrum and cannot see this gap. For the main estimator their mean errors were below 2\% up to a tripling of the cohort, but predicted slopes were 6--8\% low. The corrected and latent yields need $\pi$ and the site loss, which the spectrum cannot provide and the few truth genomes measure only loosely. The point estimates of $\pi$ raise the yield by $+3$ to $+17\%$ for Alu and L1 and by $+0.6$ to $+8.0\%$ for SVA, and zero is not excluded.
+
+The depth-by-carrier-count signature is the clearest evidence for count-dependent entry. Under one-stage detection, a low-coverage genome would lose loci in proportion across carrier classes. Instead, singletons fall to about a quarter at 4.5x while loci with two or more carriers fall to about three quarters. A simple discovery model predicts the $k=2$ ratio at 4.5x but not at 9.7x. The signature can be computed from any cohort with variable depth and needs no truth data.
+
+\citet{schloissnig2025} report a false discovery rate of 0.85--6.75\% against HGSVC multi-platform assemblies of overlapping samples. Against the same assemblies, their autosomal sensitivity for MEIs is 84.3--90.6\%. Our measurements are of a similar size: a count-independent site loss of 4--7\% and $\pi(1)$ between about 0.65 and 0.89. They measure different things, however. Sensitivity refers to calls, whereas $\pi$ refers to catalogue entry by carrier count. Only the dependence of loss on $k$ matters for extrapolation.
+
+Our approach relates to earlier work as follows. \citet{gravel2014} assume random sampling and model no detection error. In our splits their bounds bracketed the mean error but are not intervals for a single split. \citet{zou2016} validated their estimator by extrapolating from a random 10\% of the alleles to the whole cohort. In our data the method was close to SGT-b at $t=2$ and under-predicted slopes. \citet{masoero2022} treat detection as constant per carrier, and our one-stage result agrees with theirs. The two-stage case differs because the entry probability depends on the count.
+
+\paragraph{Limitations.} The released files have no per-sample discovery calls. With them, the yield would follow from a Horvitz--Thompson count of singleton discoveries, and an emulated split would test ascertainment loss directly. The $\pi$ ranges rest on 26 to 38 assembly genomes and 33 parents. Errors in the matching error $m$ are amplified about six-fold in $\hat\pi(1)$ and can bias the yield beyond the bootstrap interval (Section~\ref{sec:measure}). Among loci found by the cohort only, 109 singletons are homozygous (73 Alu, 21 L1, 15 SVA), and we cannot explain them. The site loss $s$ is measured on few cells per family. Label loss moves loci between families and the unlabelled class. Some loci found by the cohort only with more than five carriers have low assembly match rates at homozygous cells. For Alu these are 1,723 loci with 6--20 carriers and 302 with more than 20. Homozygous cells at these loci match an assembly allele at a rate of 0.145, against 0.859 for heterozygous cells. Accuracy beyond $t=2$ is poor. The panel assemblies shape which loci count as found by the cohort. The cohort's median coverage is about 17x, so the plateau rests on genomes near its lower edge.
+
+\paragraph{Conclusions.} For planning, the plain yield $Y_1$ is the number to start from. It is a lower bound on catalogue growth when entry rises with the carrier count, and it can be computed per group and per depth. Forward splits check extrapolation of the spectrum but not this bound. Corrections for count-dependent entry need truth data, and should be reported as ranges until the truth sets grow. Cohorts that release per-sample discovery calls would allow these corrections to be checked without truth genomes.
+
+\declaration{Acknowledgments} We used the 1KG-ONT data released by the Institute of Molecular Pathology. These data were generated at the Institute of Molecular Pathology (Vienna, Austria) with funds provided by Boehringer-Ingelheim. We thank the Human Pangenome Reference Consortium and the producers of the 1000 Genomes Oxford Nanopore data for making their data public.
+
+\declaration{Research ethics} Not applicable. The study used only publicly released, de-identified data.
+
+\declaration{Informed consent} Not applicable.
+
+\declaration{Author contributions} The author has accepted responsibility for the entire content of this manuscript and approved its submission.
+
+\declaration{Use of Large Language Models, AI and Machine Learning Tools} Claude (Anthropic) was used for literature search, language editing and checking for errors, and to write code.
+
+\declaration{Conflict of interest} The author states no conflict of interest.
+
+\declaration{Research funding} None declared.
+
+\declaration{Data availability} {\sloppy Data are from public buckets of the 1000 Genomes Oxford Nanopore project \citep{schloissnig2025} and other sources: \path{s3://1kg-ont-vienna} (release/v1.0: final-vcf, sniffles-unfiltered-hg38, annotation; release/v1.1: svan-annotation, giggles-genotyping, graph-augmentation, svim-asm-hg38, manifest); \path{s3://1000g-ont} (supplemental files of \citet{gustafson2024}; \path{PROCESSED_DATA/ALIGNED_TO_HG38} CRAMINO, \path{EEE_SV_CALLS} and \path{SNIFFLES_v2.6.2}); \path{s3://human-pangenomics} (\path{pangenomes/freeze/release2/minigraph-cactus}; T2T/CHM13 chain files); \path{s3://1000genomes} (release/20130502; \path{1000G_2504_high_coverage/additional_698_related}). Exact paths are listed in the data manifest and download script of the code repository. Code: \url{https://github.com/Taksir/Transposable-Elements-Unseen-Alleles}.\par}
+
+\bibliographystyle{sagmb}
+\bibliography{refs}
+
+\end{document}

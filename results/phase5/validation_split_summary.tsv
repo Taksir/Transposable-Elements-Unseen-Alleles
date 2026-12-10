@@ -1,0 +1,31 @@
+family	design	n0	n_target	t	estimator	observed_mean	predicted_mean	n_draws	rel_err_mean	rel_err_sd	rel_err_p2_5	rel_err_p97_5	rel_err_rmse	sub07_interval_holds_share	sub07_interval_rel_halfwidth	interval_note	note
+Alu	300to600	300	600	1.0	gt	19269.545	19256.615	200.0	-0.00067	0.00965	-0.01856	0.0186	0.00965	0.995	0.02737	sub0.7 genome bootstrap 95%; for t>1 it covers the estimator expectation, not the truth	
+Alu	300to900	300	900	2.0	sgt_b	22272.64	22076.02875	200.0	-0.00883	0.01112	-0.02836	0.01218	0.01418	0.97	0.03046	sub0.7 genome bootstrap 95%; for t>1 it covers the estimator expectation, not the truth	
+Alu	300to900	300	900	2.0	sgt_p	22272.64	21704.65229	200.0	-0.0255	0.01072	-0.04444	-0.00571	0.02765				
+Alu	300to900	300	900	2.0	zou	22272.64	22127.52867	200.0	-0.00651	0.01316	-0.03194	0.01659	0.01466				
+Alu	300to900	300	900	2.0	gravel_lo	22272.64	22149.81622	200.0	-0.00551	0.01802	-0.04004	0.02725	0.0188				lower bound; relative error of the bound itself
+Alu	300to900	300	900	2.0	gravel_hi	22272.64	22338.01866	200.0	0.00293	0.01797	-0.0335	0.03215	0.01817				upper bound; relative error of the bound itself
+Alu	300to900	300	900	2.0	gravel_bounds_hold_observed									0.17			share of draws with observed count inside [lower, upper] (unvalidated bounds)
+Alu	300to900	300	900	2.0	range_sgtb_zou_gravel_mid			200.0	-0.00554	0.01325	-0.03109	0.01871	0.01433				mean of SGT-b, Zou, Gravel midpoint (convenience only; report the range)
+Alu	450to908	450	908	1.018	sgt_b	22344.0	22311.65102	200.0	-0.00145	0.00762	-0.01723	0.01295	0.00774	0.98	0.01969	sub0.7 genome bootstrap 95%; for t>1 it covers the estimator expectation, not the truth	
+Alu	450to908	450	908	1.018	zou	22344.0	22286.04917	200.0	-0.00259	0.00756	-0.01803	0.01166	0.00797				
+L1	300to600	300	600	1.0	gt	3830.37	3835.295	200.0	0.00129	0.0161	-0.03143	0.0325	0.01611	1.0	0.04676	sub0.7 genome bootstrap 95%; for t>1 it covers the estimator expectation, not the truth	
+L1	300to900	300	900	2.0	sgt_b	4643.16	4587.53438	200.0	-0.01198	0.02265	-0.05811	0.02781	0.02557	0.965	0.05814	sub0.7 genome bootstrap 95%; for t>1 it covers the estimator expectation, not the truth	
+L1	300to900	300	900	2.0	sgt_p	4643.16	4477.54433	200.0	-0.03567	0.02208	-0.07827	0.00471	0.04192				
+L1	300to900	300	900	2.0	zou	4643.16	4584.94475	200.0	-0.01253	0.02342	-0.06154	0.02723	0.02651				
+L1	300to900	300	900	2.0	gravel_lo	4643.16	4612.72131	200.0	-0.00655	0.03334	-0.07955	0.05415	0.0339				lower bound; relative error of the bound itself
+L1	300to900	300	900	2.0	gravel_hi	4643.16	4665.44787	200.0	0.00481	0.03256	-0.06372	0.05907	0.03283				upper bound; relative error of the bound itself
+L1	300to900	300	900	2.0	gravel_bounds_hold_observed									0.125			share of draws with observed count inside [lower, upper] (unvalidated bounds)
+L1	300to900	300	900	2.0	range_sgtb_zou_gravel_mid			200.0	-0.00846	0.02557	-0.06374	0.03885	0.02687				mean of SGT-b, Zou, Gravel midpoint (convenience only; report the range)
+L1	450to908	450	908	1.018	sgt_b	4663.0	4660.7017	200.0	-0.00049	0.01426	-0.0303	0.02522	0.01424	0.98	0.03486	sub0.7 genome bootstrap 95%; for t>1 it covers the estimator expectation, not the truth	
+L1	450to908	450	908	1.018	zou	4663.0	4647.55597	200.0	-0.00331	0.01357	-0.03031	0.02204	0.01393				
+SVA	300to600	300	600	1.0	gt	2106.395	2103.755	200.0	-0.00127	0.02116	-0.04812	0.03348	0.02115	0.995	0.06151	sub0.7 genome bootstrap 95%; for t>1 it covers the estimator expectation, not the truth	
+SVA	300to900	300	900	2.0	sgt_b	2561.865	2522.70188	200.0	-0.01529	0.0288	-0.0737	0.0353	0.03255	0.97	0.07459	sub0.7 genome bootstrap 95%; for t>1 it covers the estimator expectation, not the truth	
+SVA	300to900	300	900	2.0	sgt_p	2561.865	2461.84154	200.0	-0.03905	0.02809	-0.0935	0.0094	0.04806				
+SVA	300to900	300	900	2.0	zou	2561.865	2514.49162	200.0	-0.01849	0.02872	-0.08257	0.03038	0.0341				
+SVA	300to900	300	900	2.0	gravel_lo	2561.865	2538.97292	200.0	-0.00894	0.03802	-0.08964	0.06603	0.03897				lower bound; relative error of the bound itself
+SVA	300to900	300	900	2.0	gravel_hi	2561.865	2576.09809	200.0	0.00555	0.03592	-0.06221	0.06868	0.03626				upper bound; relative error of the bound itself
+SVA	300to900	300	900	2.0	gravel_bounds_hold_observed									0.175			share of draws with observed count inside [lower, upper] (unvalidated bounds)
+SVA	300to900	300	900	2.0	range_sgtb_zou_gravel_mid			200.0	-0.01183	0.0306	-0.0727	0.04287	0.03273				mean of SGT-b, Zou, Gravel midpoint (convenience only; report the range)
+SVA	450to908	450	908	1.018	sgt_b	2573.0	2578.8985	200.0	0.00229	0.01679	-0.03197	0.03482	0.01691	0.985	0.04464	sub0.7 genome bootstrap 95%; for t>1 it covers the estimator expectation, not the truth	
+SVA	450to908	450	908	1.018	zou	2573.0	2565.01059	200.0	-0.00311	0.01542	-0.03253	0.02771	0.0157				

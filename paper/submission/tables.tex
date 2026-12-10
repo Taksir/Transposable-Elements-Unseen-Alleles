@@ -1,0 +1,130 @@
+\documentclass[USenglish]{article}
+\usepackage[utf8]{inputenc}
+% dgruyter.sty tests for the language ngerman; a current babel stops with an
+% error if that language is not installed. The next line registers a placeholder.
+\makeatletter\@ifundefined{l@ngerman}{\chardef\l@ngerman=254 }{}\makeatother
+\usepackage[big,online]{dgruyter}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[round,authoryear]{natbib}
+
+\theoremstyle{dgthm}
+\newtheorem{proposition}{Proposition}
+\newcommand{\E}{\mathrm{E}}
+\newcommand{\Pois}{\mathrm{Pois}}
+\newcommand{\Bin}{\mathrm{Bin}}
+\newcommand{\GT}{\mathrm{GT}}
+\newcommand{\declaration}[1]{\par\medskip\noindent\textbf{#1:} }
+
+\setcounter{secnumdepth}{2}
+
+\begin{document}
+\pagestyle{empty}
+\begin{table}[p]
+\centering\small
+\caption{New catalogue loci per added genome. $Y_1$ with delete-one-genome jackknife 95\% intervals. $Y_2$ and $Y_3$ are ranges over measured designs for $\pi$, not intervals. Cohort mix: the depth mix of the 908 genomes. Plateau: 502 genomes at about 16.6x or more. $Y_2$ uses $\pi$ forced to be non-decreasing in $k$. $s$: count-independent site loss with 95\% interval.}\label{tab:yield}
+\begin{tabular}{lccc}
+\toprule
+ & Alu & L1 & SVA\\
+\midrule
+$Y_1$, cohort mix & 8.94 (8.68--9.21) & 2.47 (2.34--2.60) & 1.41 (1.32--1.50)\\
+$Y_1$, plateau & 9.66 (9.26--10.05) & 2.54 (2.36--2.73) & 1.50 (1.37--1.63)\\
+$Y_2$ over $Y_1$, cohort mix & $+3.0$ to $+16.7\%$ & $+2.7$ to $+16.9\%$ & $+0.6$ to $+8.0\%$\\
+$Y_2$, cohort mix & 9.21--10.43 & 2.54--2.89 & 1.42--1.52\\
+$Y_2$, plateau & 9.92--11.19 & 2.61--2.97 & 1.51--1.62\\
+$Y_3$, plateau, without $s$ & 10.84--14.56 & 2.82--4.23 & 1.54--1.97\\
+$Y_3$, plateau, with $s$ & 11.37--15.28 & 3.03--4.55 & 1.61--2.05\\
+$s$ & 0.049 (0.044--0.054) & 0.073 (0.054--0.091) & 0.041 (0.025--0.057)\\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage
+\begin{table}[p]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Forward split validation, 200 random splits per design. Mean relative error of the predicted count of loci carried in the larger set, with the 2.5--97.5\% range for the main designs. ``Holds'': share of splits in which the interval contained the observed count. For the bounds of \citet{gravel2014}, ``holds'' is the share in which the observed count lay between them. Slope: increment from 600 to 900 genomes predicted from 300.}\label{tab:valid}
+\begin{tabular}{llccc}
+\toprule
+Design & Estimator & Alu & L1 & SVA\\
+\midrule
+300$\to$600, $t=1$ & GT & $-0.07\%$ ($-1.9$, $+1.9$) & $+0.13\%$ ($-3.1$, $+3.3$) & $-0.13\%$ ($-4.8$, $+3.3$)\\
+ & holds & 99.5\% & 100\% & 99.5\%\\
+450$\to$908, $t=1.02$ & SGT-b & $-0.14\%$ ($-1.7$, $+1.3$) & $-0.05\%$ & $+0.23\%$\\
+ & holds & 98.0\% & 98.0\% & 98.5\%\\
+300$\to$900, $t=2$ & SGT-b & $-0.88\%$ ($-2.8$, $+1.2$) & $-1.20\%$ ($-5.8$, $+2.8$) & $-1.53\%$ ($-7.4$, $+3.5$)\\
+ & holds & 97.0\% & 96.5\% & 97.0\%\\
+ & SGT-P & $-2.55\%$ & $-3.57\%$ & $-3.90\%$\\
+ & Zou & $-0.65\%$ & $-1.25\%$ & $-1.85\%$\\
+ & Gravel lower & $-0.55\%$ & $-0.66\%$ & $-0.89\%$\\
+ & Gravel upper & $+0.29\%$ & $+0.48\%$ & $+0.56\%$\\
+ & bounds hold & 17.0\% & 12.5\% & 17.5\%\\
+\midrule
+Slope 600$\to$900 & SGT-b & $-6.4\%$ & $-6.4\%$ & $-7.5\%$\\
+ & Zou & $-4.2\%$ & $-5.7\%$ & $-8.0\%$\\
+ & SGT-P & $-18.9\%$ & $-20.5\%$ & $-21.5\%$\\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage
+\begin{table}[p]
+\centering\small
+\caption{Top: measured catalogue-entry probabilities for loci found by the cohort only (point-estimate ranges over matching-error values and design variants; quality rule off). The assembly design with $\pi(k\ge2)=1$ gives a lower bound on $\pi(1)$. Bottom: first stage without a record for C cells with a DELLY carrier call in plateau truth genomes (Alu: 66 cells), and for Alu C cells without a call.}\label{tab:pi}
+\begin{tabular}{lccc}
+\toprule
+ & Alu & L1 & SVA\\
+\midrule
+$\pi(1)$, assembly design (lower bound) & 0.650--0.810 & 0.590--0.899 & 0.754--0.973\\
+$\pi(1)$, DELLY carrier count & 0.712--0.838 & 0.650--0.878 & 0.785--0.920\\
+$\pi(1)$, parent design & 0.858--0.885 & 0.701--0.788 & 0.763--0.921\\
+$\pi(1)/\pi(2)$, DELLY carrier count & 0.765--0.900 & 0.744--0.933 & 0.945--1.024\\
+$\pi(1)/\pi(2)$, parent design & 0.838--1.201 & 0.835--0.976 & not used\\
+Matching error $m$, common / rare & 0.098 / 0.028 & 0.183 / 0.012 & 0.160 / 0.036\\
+\midrule
+C cells with a DELLY call & 66 & 17 & 10\\
+\quad no graph record & 24 & 8 & 4\\
+\quad genotyped, no carrier & 20 & 5 & 5\\
+\quad carriers, not in release & 4 & 1 & 0\\
+\quad in release, other label & 18 & 3 & 1\\
+C cells without a call: no graph record & 49 of 50 & 8 of 10 & 3 of 3\\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage
+\begin{table}[p]
+\centering\small
+\caption{New loci per added genome when 454 genomes are added to the 908 ($t=0.5$), by carrier count among the added genomes. Linear exact-count formula with jackknife 95\% intervals. Validation: mean error on 606 to 908 splits. Loci with six or more carriers among the added genomes: near zero, not estimable.}\label{tab:freq}
+\begin{tabular}{lccc}
+\toprule
+ & $k=1$ & $k=2$--5 & all new\\
+\midrule
+Alu & 7.14 (6.66--7.62) & 0.82 (0.57--1.06) & 7.96 (7.63--8.30)\\
+\quad validation & $+0.39\%$ & $+0.51\%$ & $+0.39\%$\\
+L1 & 2.05 (1.82--2.27) & 0.20 (0.09--0.30) & 2.24 (2.08--2.40)\\
+\quad validation & $+0.18\%$ & $-0.46\%$ & $+0.13\%$\\
+SVA & 1.21 (1.06--1.36) & 0.09 (0.02--0.16) & 1.30 (1.19--1.41)\\
+\quad validation & $+0.20\%$ & $-1.21\%$ & $+0.10\%$\\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage
+\begin{table}[p]
+\centering\small
+\caption{Stopping sizes and allocation gains. Top: cohort size at which the predicted marginal yield (SGT-binomial; Zou in brackets) falls below a threshold, with 70\% subsample bootstrap intervals. The marginal-yield curve was made non-increasing in cohort size by a running minimum. The sizes are likely lower bounds. Bottom: gain of a greedy allocation over allocation proportional to group size, with 95\% intervals. Summed: new loci of the three families counted once each.}\label{tab:design}
+\begin{tabular}{lccc}
+\toprule
+\multicolumn{4}{l}{Stopping size (genomes)}\\
+ & Alu, 5 per genome & L1, 2 per genome & SVA, 1 per genome\\
+\midrule
+ & 2,353 (1,666--2,657) [2,348] & 1,432 (1,255--1,765) [1,409] & 2,060 (1,632--2,644) [2,089]\\
+\midrule
+\multicolumn{4}{l}{Allocation gain}\\
+Budget & 100 & 500 & 1,000\\
+\midrule
+Alu & $+39.0\%$ (34.4--43.3) & $+13.1\%$ (6.7--21.6) & $+6.3\%$ (0.9--11.4)\\
+L1 & $+30.9\%$ & $+16.0\%$ & $+10.1\%$\\
+SVA & $+25.6\%$ & $+13.7\%$ & $+7.1\%$\\
+Summed & $+25.4\%$ (21.9--28.9) & $+9.4\%$ (7.1--13.7) & $+5.0\%$ (1.7--7.0)\\
+\bottomrule
+\end{tabular}
+\end{table}
+\clearpage\input{tables.bbl}
+\end{document}

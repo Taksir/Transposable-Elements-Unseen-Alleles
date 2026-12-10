@@ -1,0 +1,6 @@
+boto3==1.44.22
+cyvcf2==0.35.1
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1

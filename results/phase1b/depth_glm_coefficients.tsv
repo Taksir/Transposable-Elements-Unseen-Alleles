@@ -1,0 +1,145 @@
+family	class	model	fit	term	coef_log_scale	se	p	nb_alpha	n_samples	loglik	rate_ratio
+Alu	het	A_bins	NB_ML	Intercept	7.1756	0.0079445	0	0.0017968	908	-4890.1	1307.2
+Alu	het	A_bins	NB_ML	C(group)[T.AMR]	-0.36161	0.0054202	0	0.0017968	908	-4890.1	0.69655
+Alu	het	A_bins	NB_ML	C(group)[T.EAS]	-0.4409	0.0051927	0	0.0017968	908	-4890.1	0.64346
+Alu	het	A_bins	NB_ML	C(group)[T.EUR]	-0.39533	0.0054869	0	0.0017968	908	-4890.1	0.67346
+Alu	het	A_bins	NB_ML	C(group)[T.SAS]	-0.3766	0.0052258	0	0.0017968	908	-4890.1	0.68619
+Alu	het	A_bins	NB_ML	C(depth_bin)[T.20-29]	0.018167	0.0084348	0.031252	0.0017968	908	-4890.1	1.0183
+Alu	het	A_bins	NB_ML	C(depth_bin)[T.15-19]	0.013045	0.0082124	0.1122	0.0017968	908	-4890.1	1.0131
+Alu	het	A_bins	NB_ML	C(depth_bin)[T.10-14]	0.011888	0.0081282	0.14358	0.0017968	908	-4890.1	1.012
+Alu	het	A_bins	NB_ML	C(depth_bin)[T.6-9]	-0.0078678	0.0095956	0.41225	0.0017968	908	-4890.1	0.99216
+Alu	het	A_bins	NB_ML	C(depth_bin)[T.1-5]	-0.14962	0.013066	2.3172e-30	0.0017968	908	-4890.1	0.86103
+Alu	het	B_logdepth	NB_ML	Intercept	7.0619	0.011647	0	0.0021218	908	-4938.2	1166.6
+Alu	het	B_logdepth	NB_ML	C(group)[T.AMR]	-0.36606	0.0056899	0	0.0021218	908	-4938.2	0.69346
+Alu	het	B_logdepth	NB_ML	C(group)[T.EAS]	-0.4443	0.0054694	0	0.0021218	908	-4938.2	0.64127
+Alu	het	B_logdepth	NB_ML	C(group)[T.EUR]	-0.39881	0.0057915	0	0.0021218	908	-4938.2	0.67112
+Alu	het	B_logdepth	NB_ML	C(group)[T.SAS]	-0.37591	0.0055098	0	0.0021218	908	-4938.2	0.68666
+Alu	het	B_logdepth	NB_ML	ld	0.045097	0.0041039	4.3272e-28	0.0021218	908	-4938.2	1.0461
+Alu	hom	A_bins	NB_ML	Intercept	5.8978	0.0094852	0	0.0010922	908	-4084.8	364.23
+Alu	hom	A_bins	NB_ML	C(group)[T.AMR]	-0.071347	0.0065878	2.4786e-27	0.0010922	908	-4084.8	0.93114
+Alu	hom	A_bins	NB_ML	C(group)[T.EAS]	0.050996	0.006104	6.5689e-17	0.0010922	908	-4084.8	1.0523
+Alu	hom	A_bins	NB_ML	C(group)[T.EUR]	-0.10196	0.0066813	1.4061e-52	0.0010922	908	-4084.8	0.90307
+Alu	hom	A_bins	NB_ML	C(group)[T.SAS]	-0.094399	0.0063863	1.926e-49	0.0010922	908	-4084.8	0.90992
+Alu	hom	A_bins	NB_ML	C(depth_bin)[T.20-29]	-0.015798	0.0099904	0.1138	0.0010922	908	-4084.8	0.98433
+Alu	hom	A_bins	NB_ML	C(depth_bin)[T.15-19]	-0.019466	0.0097257	0.045343	0.0010922	908	-4084.8	0.98072
+Alu	hom	A_bins	NB_ML	C(depth_bin)[T.10-14]	-0.048124	0.0096487	6.112e-07	0.0010922	908	-4084.8	0.95302
+Alu	hom	A_bins	NB_ML	C(depth_bin)[T.6-9]	-0.07874	0.011483	7.0383e-12	0.0010922	908	-4084.8	0.92428
+Alu	hom	A_bins	NB_ML	C(depth_bin)[T.1-5]	-0.32903	0.016368	7.0922e-90	0.0010922	908	-4084.8	0.71962
+Alu	hom	B_logdepth	NB_ML	Intercept	5.5888	0.014222	0	0.0016459	908	-4141.4	267.42
+Alu	hom	B_logdepth	NB_ML	C(group)[T.AMR]	-0.077446	0.0069775	1.2639e-28	0.0016459	908	-4141.4	0.92548
+Alu	hom	B_logdepth	NB_ML	C(group)[T.EAS]	0.046558	0.0065075	8.3963e-13	0.0016459	908	-4141.4	1.0477
+Alu	hom	B_logdepth	NB_ML	C(group)[T.EUR]	-0.10751	0.0071096	1.174e-51	0.0016459	908	-4141.4	0.89807
+Alu	hom	B_logdepth	NB_ML	C(group)[T.SAS]	-0.094793	0.0067844	2.3028e-44	0.0016459	908	-4141.4	0.90956
+Alu	hom	B_logdepth	NB_ML	ld	0.099962	0.0049901	2.8895e-89	0.0016459	908	-4141.4	1.1051
+Alu	singleton	A_bins	NB_ML	Intercept	2.6501	0.055204	0	0.032055	908	-2345.7	14.155
+Alu	singleton	A_bins	NB_ML	C(group)[T.AMR]	-0.59925	0.039028	3.3042e-53	0.032055	908	-2345.7	0.54922
+Alu	singleton	A_bins	NB_ML	C(group)[T.EAS]	-0.50596	0.03585	3.1364e-45	0.032055	908	-2345.7	0.60292
+Alu	singleton	A_bins	NB_ML	C(group)[T.EUR]	-0.81914	0.041821	2.0089e-85	0.032055	908	-2345.7	0.44081
+Alu	singleton	A_bins	NB_ML	C(group)[T.SAS]	-0.569	0.037274	1.3014e-52	0.032055	908	-2345.7	0.56609
+Alu	singleton	A_bins	NB_ML	C(depth_bin)[T.20-29]	0.06011	0.059405	0.3116	0.032055	908	-2345.7	1.062
+Alu	singleton	A_bins	NB_ML	C(depth_bin)[T.15-19]	0.043285	0.057786	0.45382	0.032055	908	-2345.7	1.0442
+Alu	singleton	A_bins	NB_ML	C(depth_bin)[T.10-14]	-0.078124	0.057523	0.17442	0.032055	908	-2345.7	0.92485
+Alu	singleton	A_bins	NB_ML	C(depth_bin)[T.6-9]	-0.24768	0.070435	0.0004373	0.032055	908	-2345.7	0.78061
+Alu	singleton	A_bins	NB_ML	C(depth_bin)[T.1-5]	-1.1451	0.13152	3.1267e-18	0.032055	908	-2345.7	0.31819
+Alu	singleton	B_logdepth	NB_ML	Intercept	1.7452	0.085491	1.2541e-92	0.038077	908	-2368.5	5.7272
+Alu	singleton	B_logdepth	NB_ML	C(group)[T.AMR]	-0.61209	0.039589	6.3571e-54	0.038077	908	-2368.5	0.54222
+Alu	singleton	B_logdepth	NB_ML	C(group)[T.EAS]	-0.51455	0.03654	4.8995e-45	0.038077	908	-2368.5	0.59777
+Alu	singleton	B_logdepth	NB_ML	C(group)[T.EUR]	-0.8368	0.042613	7.48e-86	0.038077	908	-2368.5	0.4331
+Alu	singleton	B_logdepth	NB_ML	C(group)[T.SAS]	-0.57223	0.037962	2.4119e-51	0.038077	908	-2368.5	0.56427
+Alu	singleton	B_logdepth	NB_ML	ld	0.31857	0.03021	5.3459e-26	0.038077	908	-2368.5	1.3752
+L1	het	A_bins	Poisson_robust (alpha at boundary (1.2e-08): Poisson)	Intercept	5.2388	0.01165	0		908	-3542.5	188.44
+L1	het	A_bins	Poisson_robust (alpha at boundary (1.2e-08): Poisson)	C(group)[T.AMR]	-0.27662	0.010067	3.2283e-166		908	-3542.5	0.75834
+L1	het	A_bins	Poisson_robust (alpha at boundary (1.2e-08): Poisson)	C(group)[T.EAS]	-0.33072	0.0074053	0		908	-3542.5	0.71841
+L1	het	A_bins	Poisson_robust (alpha at boundary (1.2e-08): Poisson)	C(group)[T.EUR]	-0.32164	0.007231	0		908	-3542.5	0.72496
+L1	het	A_bins	Poisson_robust (alpha at boundary (1.2e-08): Poisson)	C(group)[T.SAS]	-0.28953	0.0071367	0		908	-3542.5	0.74861
+L1	het	A_bins	Poisson_robust (alpha at boundary (1.2e-08): Poisson)	C(depth_bin)[T.20-29]	-0.0085275	0.012515	0.49563		908	-3542.5	0.99151
+L1	het	A_bins	Poisson_robust (alpha at boundary (1.2e-08): Poisson)	C(depth_bin)[T.15-19]	-0.012269	0.01261	0.33058		908	-3542.5	0.98781
+L1	het	A_bins	Poisson_robust (alpha at boundary (1.2e-08): Poisson)	C(depth_bin)[T.10-14]	-0.019299	0.012287	0.11626		908	-3542.5	0.98089
+L1	het	A_bins	Poisson_robust (alpha at boundary (1.2e-08): Poisson)	C(depth_bin)[T.6-9]	-0.056613	0.013914	4.7252e-05		908	-3542.5	0.94496
+L1	het	A_bins	Poisson_robust (alpha at boundary (1.2e-08): Poisson)	C(depth_bin)[T.1-5]	-0.24913	0.032045	7.5872e-15		908	-3542.5	0.77948
+L1	het	B_logdepth	NB_ML	Intercept	5.0237	0.017052	0	7.8998e-05	908	-3568.7	151.98
+L1	het	B_logdepth	NB_ML	C(group)[T.AMR]	-0.28291	0.0083103	5.143e-254	7.8998e-05	908	-3568.7	0.75359
+L1	het	B_logdepth	NB_ML	C(group)[T.EAS]	-0.33497	0.0080271	0	7.8998e-05	908	-3568.7	0.71536
+L1	het	B_logdepth	NB_ML	C(group)[T.EUR]	-0.32649	0.008544	0	7.8998e-05	908	-3568.7	0.72145
+L1	het	B_logdepth	NB_ML	C(group)[T.SAS]	-0.28946	0.0080501	3.7957e-283	7.8998e-05	908	-3568.7	0.74866
+L1	het	B_logdepth	NB_ML	ld	0.071604	0.0060139	1.0973e-32	7.8998e-05	908	-3568.7	1.0742
+L1	hom	A_bins	Poisson_robust (alpha at boundary (2.5e-08): Poisson)	Intercept	4.1089	0.018949	0		908	-2953.6	60.877
+L1	hom	A_bins	Poisson_robust (alpha at boundary (2.5e-08): Poisson)	C(group)[T.AMR]	-0.17216	0.012832	4.8624e-41		908	-2953.6	0.84185
+L1	hom	A_bins	Poisson_robust (alpha at boundary (2.5e-08): Poisson)	C(group)[T.EAS]	-0.045073	0.010847	3.2469e-05		908	-2953.6	0.95593
+L1	hom	A_bins	Poisson_robust (alpha at boundary (2.5e-08): Poisson)	C(group)[T.EUR]	-0.22465	0.012583	2.7287e-71		908	-2953.6	0.7988
+L1	hom	A_bins	Poisson_robust (alpha at boundary (2.5e-08): Poisson)	C(group)[T.SAS]	-0.17957	0.011055	2.5204e-59		908	-2953.6	0.83563
+L1	hom	A_bins	Poisson_robust (alpha at boundary (2.5e-08): Poisson)	C(depth_bin)[T.20-29]	-0.010035	0.019854	0.61324		908	-2953.6	0.99002
+L1	hom	A_bins	Poisson_robust (alpha at boundary (2.5e-08): Poisson)	C(depth_bin)[T.15-19]	-0.017951	0.019265	0.35143		908	-2953.6	0.98221
+L1	hom	A_bins	Poisson_robust (alpha at boundary (2.5e-08): Poisson)	C(depth_bin)[T.10-14]	-0.039047	0.019278	0.042822		908	-2953.6	0.96171
+L1	hom	A_bins	Poisson_robust (alpha at boundary (2.5e-08): Poisson)	C(depth_bin)[T.6-9]	-0.10714	0.022637	2.213e-06		908	-2953.6	0.8984
+L1	hom	A_bins	Poisson_robust (alpha at boundary (2.5e-08): Poisson)	C(depth_bin)[T.1-5]	-0.31869	0.038399	1.0452e-16		908	-2953.6	0.7271
+L1	hom	B_logdepth	Poisson_robust (alpha at boundary (2.9e-08): Poisson)	Intercept	3.8007	0.031147	0		908	-2967.1	44.731
+L1	hom	B_logdepth	Poisson_robust (alpha at boundary (2.9e-08): Poisson)	C(group)[T.AMR]	-0.17867	0.012976	3.9463e-43		908	-2967.1	0.83639
+L1	hom	B_logdepth	Poisson_robust (alpha at boundary (2.9e-08): Poisson)	C(group)[T.EAS]	-0.048833	0.010983	8.732e-06		908	-2967.1	0.95234
+L1	hom	B_logdepth	Poisson_robust (alpha at boundary (2.9e-08): Poisson)	C(group)[T.EUR]	-0.23042	0.012916	3.4619e-71		908	-2967.1	0.7942
+L1	hom	B_logdepth	Poisson_robust (alpha at boundary (2.9e-08): Poisson)	C(group)[T.SAS]	-0.18051	0.011168	9.2007e-59		908	-2967.1	0.83484
+L1	hom	B_logdepth	Poisson_robust (alpha at boundary (2.9e-08): Poisson)	ld	0.10061	0.011395	1.0524e-18		908	-2967.1	1.1058
+L1	singleton	A_bins	NB_ML	Intercept	1.0161	0.093832	2.5047e-27	0.0065834	908	-1646.4	2.7625
+L1	singleton	A_bins	NB_ML	C(group)[T.AMR]	-0.26902	0.07086	0.00014679	0.0065834	908	-1646.4	0.76413
+L1	singleton	A_bins	NB_ML	C(group)[T.EAS]	0.30672	0.057014	7.4562e-08	0.0065834	908	-1646.4	1.359
+L1	singleton	A_bins	NB_ML	C(group)[T.EUR]	-0.45296	0.07581	2.3011e-09	0.0065834	908	-1646.4	0.63574
+L1	singleton	A_bins	NB_ML	C(group)[T.SAS]	0.058289	0.06178	0.34543	0.0065834	908	-1646.4	1.06
+L1	singleton	A_bins	NB_ML	C(depth_bin)[T.20-29]	-0.10496	0.099752	0.29272	0.0065834	908	-1646.4	0.90036
+L1	singleton	A_bins	NB_ML	C(depth_bin)[T.15-19]	-0.012168	0.095993	0.89913	0.0065834	908	-1646.4	0.98791
+L1	singleton	A_bins	NB_ML	C(depth_bin)[T.10-14]	-0.075316	0.095483	0.43023	0.0065834	908	-1646.4	0.92745
+L1	singleton	A_bins	NB_ML	C(depth_bin)[T.6-9]	-0.10012	0.11413	0.38036	0.0065834	908	-1646.4	0.90473
+L1	singleton	A_bins	NB_ML	C(depth_bin)[T.1-5]	-0.95479	0.20655	3.7891e-06	0.0065834	908	-1646.4	0.38489
+L1	singleton	B_logdepth	NB_ML	Intercept	0.44785	0.13737	0.0011135	0.011909	908	-1655.8	1.5649
+L1	singleton	B_logdepth	NB_ML	C(group)[T.AMR]	-0.28898	0.070928	4.6154e-05	0.011909	908	-1655.8	0.74903
+L1	singleton	B_logdepth	NB_ML	C(group)[T.EAS]	0.29257	0.057295	3.2839e-07	0.011909	908	-1655.8	1.3399
+L1	singleton	B_logdepth	NB_ML	C(group)[T.EUR]	-0.47049	0.076147	6.4646e-10	0.011909	908	-1655.8	0.6247
+L1	singleton	B_logdepth	NB_ML	C(group)[T.SAS]	0.054801	0.062053	0.37717	0.011909	908	-1655.8	1.0563
+L1	singleton	B_logdepth	NB_ML	ld	0.18328	0.04787	0.00012885	0.011909	908	-1655.8	1.2011
+SVA	het	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	Intercept	4.8315	0.012371	0		908	-3313.7	125.4
+SVA	het	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(group)[T.AMR]	-0.34836	0.01043	1.4002e-244		908	-3313.7	0.70584
+SVA	het	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(group)[T.EAS]	-0.39921	0.0089495	0		908	-3313.7	0.67085
+SVA	het	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(group)[T.EUR]	-0.40259	0.0097482	0		908	-3313.7	0.66859
+SVA	het	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(group)[T.SAS]	-0.3266	0.0090212	5.3044e-287		908	-3313.7	0.72137
+SVA	het	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(depth_bin)[T.20-29]	0.017928	0.013465	0.18303		908	-3313.7	1.0181
+SVA	het	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(depth_bin)[T.15-19]	0.028089	0.013194	0.033255		908	-3313.7	1.0285
+SVA	het	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(depth_bin)[T.10-14]	0.0026067	0.012965	0.84066		908	-3313.7	1.0026
+SVA	het	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(depth_bin)[T.6-9]	-0.037615	0.016429	0.02205		908	-3313.7	0.96308
+SVA	het	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(depth_bin)[T.1-5]	-0.20645	0.033697	8.9749e-10		908	-3313.7	0.81347
+SVA	het	B_logdepth	Poisson_robust (alpha at boundary (1.4e-08): Poisson)	Intercept	4.655	0.028023	0		908	-3335.8	105.11
+SVA	het	B_logdepth	Poisson_robust (alpha at boundary (1.4e-08): Poisson)	C(group)[T.AMR]	-0.35253	0.010797	8.1101e-234		908	-3335.8	0.70291
+SVA	het	B_logdepth	Poisson_robust (alpha at boundary (1.4e-08): Poisson)	C(group)[T.EAS]	-0.4018	0.0090916	0		908	-3335.8	0.66911
+SVA	het	B_logdepth	Poisson_robust (alpha at boundary (1.4e-08): Poisson)	C(group)[T.EUR]	-0.4077	0.010242	0		908	-3335.8	0.66518
+SVA	het	B_logdepth	Poisson_robust (alpha at boundary (1.4e-08): Poisson)	C(group)[T.SAS]	-0.32775	0.0091787	2.9579e-279		908	-3335.8	0.72054
+SVA	het	B_logdepth	Poisson_robust (alpha at boundary (1.4e-08): Poisson)	ld	0.067325	0.0099532	1.3404e-11		908	-3335.8	1.0696
+SVA	hom	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	Intercept	3.8717	0.0186	0		908	-2839.3	48.024
+SVA	hom	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(group)[T.AMR]	-0.16382	0.013241	3.6861e-35		908	-2839.3	0.84889
+SVA	hom	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(group)[T.EAS]	-0.015771	0.011738	0.1791		908	-2839.3	0.98435
+SVA	hom	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(group)[T.EUR]	-0.17443	0.013201	7.3448e-40		908	-2839.3	0.83994
+SVA	hom	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(group)[T.SAS]	-0.18739	0.012678	1.951e-49		908	-2839.3	0.82912
+SVA	hom	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(depth_bin)[T.20-29]	0.023657	0.018827	0.20893		908	-2839.3	1.0239
+SVA	hom	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(depth_bin)[T.15-19]	-3.8735e-05	0.017956	0.99828		908	-2839.3	0.99996
+SVA	hom	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(depth_bin)[T.10-14]	-0.024315	0.018076	0.17856		908	-2839.3	0.97598
+SVA	hom	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(depth_bin)[T.6-9]	-0.060462	0.022092	0.0062027		908	-2839.3	0.94133
+SVA	hom	A_bins	Poisson_robust (alpha at boundary (1.1e-07): Poisson)	C(depth_bin)[T.1-5]	-0.28831	0.046902	7.8927e-10		908	-2839.3	0.74953
+SVA	hom	B_logdepth	Poisson_robust (alpha at boundary (1.8e-08): Poisson)	Intercept	3.5943	0.032242	0		908	-2848.3	36.392
+SVA	hom	B_logdepth	Poisson_robust (alpha at boundary (1.8e-08): Poisson)	C(group)[T.AMR]	-0.16785	0.013247	8.5922e-37		908	-2848.3	0.84548
+SVA	hom	B_logdepth	Poisson_robust (alpha at boundary (1.8e-08): Poisson)	C(group)[T.EAS]	-0.018916	0.011786	0.10851		908	-2848.3	0.98126
+SVA	hom	B_logdepth	Poisson_robust (alpha at boundary (1.8e-08): Poisson)	C(group)[T.EUR]	-0.17886	0.0133	3.144e-41		908	-2848.3	0.83622
+SVA	hom	B_logdepth	Poisson_robust (alpha at boundary (1.8e-08): Poisson)	C(group)[T.SAS]	-0.18648	0.012748	1.8575e-48		908	-2848.3	0.82987
+SVA	hom	B_logdepth	Poisson_robust (alpha at boundary (1.8e-08): Poisson)	ld	0.096977	0.011378	1.5562e-17		908	-2848.3	1.1018
+SVA	singleton	A_bins	NB_ML	Intercept	0.41106	0.12709	0.0012188	0.0062513	908	-1384.8	1.5084
+SVA	singleton	A_bins	NB_ML	C(group)[T.AMR]	-0.16022	0.086646	0.064444	0.0062513	908	-1384.8	0.85196
+SVA	singleton	A_bins	NB_ML	C(group)[T.EAS]	0.2162	0.073921	0.003448	0.0062513	908	-1384.8	1.2413
+SVA	singleton	A_bins	NB_ML	C(group)[T.EUR]	-0.45252	0.096292	2.6086e-06	0.0062513	908	-1384.8	0.63602
+SVA	singleton	A_bins	NB_ML	C(group)[T.SAS]	-0.069583	0.081556	0.39355	0.0062513	908	-1384.8	0.93278
+SVA	singleton	A_bins	NB_ML	C(depth_bin)[T.20-29]	0.11045	0.13343	0.4078	0.0062513	908	-1384.8	1.1168
+SVA	singleton	A_bins	NB_ML	C(depth_bin)[T.15-19]	0.12082	0.1299	0.35232	0.0062513	908	-1384.8	1.1284
+SVA	singleton	A_bins	NB_ML	C(depth_bin)[T.10-14]	0.019976	0.1297	0.8776	0.0062513	908	-1384.8	1.0202
+SVA	singleton	A_bins	NB_ML	C(depth_bin)[T.6-9]	-0.1103	0.15653	0.48101	0.0062513	908	-1384.8	0.89556
+SVA	singleton	A_bins	NB_ML	C(depth_bin)[T.1-5]	-0.59232	0.24586	0.015989	0.0062513	908	-1384.8	0.55305
+SVA	singleton	B_logdepth	NB_ML	Intercept	-0.065706	0.17617	0.70917	0.010745	908	-1388.5	0.93641
+SVA	singleton	B_logdepth	NB_ML	C(group)[T.AMR]	-0.16545	0.086462	0.055671	0.010745	908	-1388.5	0.84751
+SVA	singleton	B_logdepth	NB_ML	C(group)[T.EAS]	0.21375	0.073995	0.0038686	0.010745	908	-1388.5	1.2383
+SVA	singleton	B_logdepth	NB_ML	C(group)[T.EUR]	-0.46482	0.09648	1.4516e-06	0.010745	908	-1388.5	0.62825
+SVA	singleton	B_logdepth	NB_ML	C(group)[T.SAS]	-0.073443	0.081655	0.36842	0.010745	908	-1388.5	0.92919
+SVA	singleton	B_logdepth	NB_ML	ld	0.19256	0.061379	0.0017058	0.010745	908	-1388.5	1.2123

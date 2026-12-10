@@ -1,0 +1,13 @@
+family	budget	greedy_total_new_loci	greedy_total_lo	greedy_total_hi	proportional_total	gain_over_proportional_pct	gain_over_proportional_lo	gain_over_proportional_hi	alloc_AFR	alloc_AMR	alloc_EAS	alloc_EUR	alloc_SAS	family_weights
+Alu	100	1193.893	1143.115	1241.246	858.87	39.007	34.371	43.302	100	0	0	0	0	single family
+Alu	500	4365.438	4073.774	4733.161	3858.734	13.131	6.74	21.551	385	15	85	0	15	single family
+Alu	1000	7395.795	6654.264	7813.604	6957.952	6.293	0.948	11.419	540	75	205	10	170	single family
+L1	100	312.455	283.286	337.205	238.608	30.949	21.577	39.792	0	0	100	0	0	single family
+L1	500	1253.71	1127.8	1337.068	1080.403	16.041	7.954	23.108	70	0	265	0	165	single family
+L1	1000	2156.213	1871.646	2287.853	1957.588	10.146	4.828	18.679	200	20	510	5	265	single family
+SVA	100	170.737	153.437	195.973	135.961	25.578	13.767	39.412	0	0	100	0	0	single family
+SVA	500	706.075	643.789	782.746	621.264	13.651	6.309	20.597	120	15	280	0	85	single family
+SVA	1000	1229.585	1090.481	1352.625	1148.225	7.086	2.739	18.443	305	125	325	10	235	single family
+Alu+L1+SVA	100	1547.032	1495.337	1596.123	1233.439	25.424	21.856	28.882	100	0	0	0	0	raw yields: each family counts in new loci, so Alu (cohort yield 8.94 vs L1 2.48, SVA 1.41 per genome) dominates the sum
+Alu+L1+SVA	500	6081.959	5872.849	6331.81	5560.401	9.38	7.065	13.657	265	15	155	0	65	raw yields: each family counts in new loci, so Alu (cohort yield 8.94 vs L1 2.48, SVA 1.41 per genome) dominates the sum
+Alu+L1+SVA	1000	10571.647	9717.599	10817.994	10063.765	5.047	1.723	7.017	440	75	275	10	200	raw yields: each family counts in new loci, so Alu (cohort yield 8.94 vs L1 2.48, SVA 1.41 per genome) dominates the sum

@@ -1,0 +1,249 @@
+\begin{thebibliography}{32}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Burnham and Overton(1978)]{burnhamoverton1978}
+Burnham, K.~P. and Overton, W.~S. (1978).
+\newblock Estimation of the size of a closed population when capture
+  probabilities vary among animals.
+\newblock Biometrika 65: 625--633.
+\newblock \doi{10.1093/biomet/65.3.625}.
+
+\bibitem[Byrska-Bishop et~al.(2022)Byrska-Bishop, Evani, Zhao, Basile, Abel,
+  Regier, Corvelo, Clarke, Musunuri, Nagulapalli, et~al.]{byrskabishop2022}
+Byrska-Bishop, M., Evani, U.~S., Zhao, X., Basile, A.~O., Abel, H.~J., Regier,
+  A.~A., Corvelo, A., Clarke, W.~E., Musunuri, R., Nagulapalli, K., et~al.
+  (2022).
+\newblock {High-coverage whole-genome sequencing of the expanded 1000 Genomes
+  Project cohort including 602 trios}.
+\newblock Cell 185: 3426--3440.e19.
+\newblock \doi{10.1016/j.cell.2022.08.004}.
+
+\bibitem[Chao(1984)]{chao1984}
+Chao, A. (1984).
+\newblock Nonparametric estimation of the number of classes in a population.
+\newblock Scand. J. Stat. 11: 265--270.
+
+\bibitem[Chiu and Chao(2016)]{chiu2016}
+Chiu, C.-H. and Chao, A. (2016).
+\newblock {Estimating and comparing microbial diversity in the presence of
+  sequencing errors}.
+\newblock PeerJ 4: e1634.
+\newblock \doi{10.7717/peerj.1634}.
+
+\bibitem[Clark et~al.(2005)Clark, Hubisz, Bustamante, Williamson, and
+  Nielsen]{clark2005}
+Clark, A.~G., Hubisz, M.~J., Bustamante, C.~D., Williamson, S.~H., and Nielsen,
+  R. (2005).
+\newblock {Ascertainment bias in studies of human genome-wide polymorphism}.
+\newblock Genome Res. 15: 1496--1502.
+\newblock \doi{10.1101/gr.4107905}.
+
+\bibitem[Colombi et~al.(2026)Colombi, Beraha, Painsky, and Favaro]{colombi2026}
+Colombi, A., Beraha, M., Painsky, A., and Favaro, S. (2026).
+\newblock Confidence intervals for maximum unseen probabilities, with
+  application to sequential sampling design.
+\newblock arXiv preprint arXiv:2601.20320.
+
+\bibitem[Efron and Thisted(1976)]{efronthisted1976}
+Efron, B. and Thisted, R. (1976).
+\newblock Estimating the number of unseen species: How many words did
+  {Shakespeare} know?
+\newblock Biometrika 63: 435--447.
+\newblock \doi{10.1093/biomet/63.3.435}.
+
+\bibitem[Good and Toulmin(1956)]{goodtoulmin1956}
+Good, I.~J. and Toulmin, G.~H. (1956).
+\newblock The number of new species, and the increase in population coverage,
+  when a sample is increased.
+\newblock Biometrika 43: 45--63.
+\newblock \doi{10.1093/biomet/43.1-2.45}.
+
+\bibitem[Gravel and {National Heart, Lung, and Blood Institute (NHLBI) GO Exome
+  Sequencing Project}(2014)]{gravel2014}
+Gravel, S. and {National Heart, Lung, and Blood Institute (NHLBI) GO Exome
+  Sequencing Project} (2014).
+\newblock {Predicting discovery rates of genomic features}.
+\newblock Genetics 197: 601--610.
+\newblock \doi{10.1534/genetics.114.162149}.
+
+\bibitem[Gustafson et~al.(2024)Gustafson, Gibson, Damaraju, Zalusky, Hoekzema,
+  Twesigomwe, Yang, Snead, Richmond, De~Coster, et~al.]{gustafson2024}
+Gustafson, J.~A., Gibson, S.~B., Damaraju, N., Zalusky, M. P.~G., Hoekzema, K.,
+  Twesigomwe, D., Yang, L., Snead, A.~A., Richmond, P.~A., De~Coster, W.,
+  et~al. (2024).
+\newblock {High-coverage nanopore sequencing of samples from the 1000 Genomes
+  Project to build a comprehensive catalog of human genetic variation}.
+\newblock Genome Res. 34: 2061--2073.
+\newblock \doi{10.1101/gr.279273.124}.
+
+\bibitem[Han et~al.(2014)Han, Sinsheimer, and Novembre]{han2014}
+Han, E., Sinsheimer, J.~S., and Novembre, J. (2014).
+\newblock {Characterizing bias in population genetic inferences from
+  low-coverage sequencing data}.
+\newblock Mol. Biol. Evol. 31: 723--735.
+\newblock \doi{10.1093/molbev/mst229}.
+
+\bibitem[Ionita-Laza and Laird(2010)]{ionitalaza2010}
+Ionita-Laza, I. and Laird, N.~M. (2010).
+\newblock {On the optimal design of genetic variant discovery studies}.
+\newblock Stat. Appl. Genet. Mol. Biol. 9: Article33.
+\newblock \doi{10.2202/1544-6115.1581}.
+
+\bibitem[Ionita-Laza et~al.(2009)Ionita-Laza, Lange, and Laird]{ionitalaza2009}
+Ionita-Laza, I., Lange, C., and Laird, N.~M. (2009).
+\newblock {Estimating the number of unseen variants in the human genome}.
+\newblock Proc. Natl. Acad. Sci. U. S. A. 106: 5008--5013.
+\newblock \doi{10.1073/pnas.0807815106}.
+
+\bibitem[Lin et~al.(2026)Lin, Gustafson, Wertz, Sui, Yoo, Porubsky, Luo, Wong,
+  Garimella, Li, et~al.]{lin2026}
+Lin, J., Gustafson, J.~A., Wertz, J., Sui, Y., Yoo, D., Porubsky, D., Luo, C.,
+  Wong, I., Garimella, K.~V., Li, Q., et~al. (2026).
+\newblock {A high-resolution human pangenome structural variant resource for
+  improved disease association}.
+\newblock medRxiv.
+\newblock \doi{10.64898/2026.08.21.26361050}.
+
+\bibitem[Lucas et~al.(2026)Lucas, Hebbar, Liao, Macias-Velasco, Novak, Asri,
+  Balacco, Blair, Bolognini, Ebler, et~al.]{hprc2_2026}
+Lucas, J.~K., Hebbar, P., Liao, W.-W., Macias-Velasco, J.~F., Novak, A.~M.,
+  Asri, M., Balacco, J.~R., Blair, A.~P., Bolognini, D., Ebler, J., et~al.
+  (2026).
+\newblock {HPRC2: A human pangenome reference with near-complete coverage of
+  common genetic variation}.
+\newblock bioRxiv.
+\newblock \doi{10.64898/2026.07.21.739710}.
+
+\bibitem[Majumder(2026)]{evitea}
+Majumder, M. T.~H. (2026).
+\newblock {EviTEA}: calling transposable element insertions from short reads
+  when the {TE} library is incomplete.
+\newblock Software, \url{https://github.com/Taksir/eviTEA}.
+
+\bibitem[Masoero et~al.(2022)Masoero, Camerlenghi, Favaro, and
+  Broderick]{masoero2022}
+Masoero, L., Camerlenghi, F., Favaro, S., and Broderick, T. (2022).
+\newblock More for less: Predicting and maximizing genomic variant discovery
+  via {B}ayesian nonparametrics.
+\newblock Biometrika 109: 17--32.
+\newblock \doi{10.1093/biomet/asab012}.
+
+\bibitem[Nielsen et~al.(2004)Nielsen, Hubisz, and Clark]{nielsen2004}
+Nielsen, R., Hubisz, M.~J., and Clark, A.~G. (2004).
+\newblock {Reconstituting the frequency spectrum of ascertained
+  single-nucleotide polymorphism data}.
+\newblock Genetics 168: 2373--2382.
+\newblock \doi{10.1534/genetics.104.031039}.
+
+\bibitem[Nurk et~al.(2022)Nurk, Koren, Rhie, Rautiainen, Bzikadze, Mikheenko,
+  Vollger, Altemose, Uralsky, Gershman, et~al.]{nurk2022}
+Nurk, S., Koren, S., Rhie, A., Rautiainen, M., Bzikadze, A.~V., Mikheenko, A.,
+  Vollger, M.~R., Altemose, N., Uralsky, L., Gershman, A., et~al. (2022).
+\newblock {The complete sequence of a human genome}.
+\newblock Science 376: 44--53.
+\newblock \doi{10.1126/science.abj6987}.
+
+\bibitem[Orlitsky et~al.(2016)Orlitsky, Suresh, and Wu]{orlitsky2016}
+Orlitsky, A., Suresh, A.~T., and Wu, Y. (2016).
+\newblock {Optimal prediction of the number of unseen species}.
+\newblock Proc. Natl. Acad. Sci. U. S. A. 113: 13283--13288.
+\newblock \doi{10.1073/pnas.1607774113}.
+
+\bibitem[Pani(2024)]{pani2024giggles}
+Pani, S. (2024).
+\newblock Giggles: genome-wide genotyping from long reads and a pangenome
+  reference.
+\newblock \url{https://github.com/samarendra-pani/giggles}.
+
+\bibitem[Paulin et~al.(2023)Paulin, Raveendran, Harris, Rogers, von Haeseler,
+  and Sedlazeck]{paulin2023}
+Paulin, L.~F., Raveendran, M., Harris, R.~A., Rogers, J., von Haeseler, A., and
+  Sedlazeck, F.~J. (2023).
+\newblock {SVhound: detection of regions that harbor yet undetected structural
+  variation}.
+\newblock BMC Bioinform. 24: 23.
+\newblock \doi{10.1186/s12859-022-05046-6}.
+
+\bibitem[Raghunathan et~al.(2017)Raghunathan, Valiant, and
+  Zou]{raghunathan2017}
+Raghunathan, A., Valiant, G., and Zou, J. (2017).
+\newblock Estimating the unseen from multiple populations.
+\newblock In \emph{Proceedings of the 34th International Conference on Machine
+  Learning}, volume~70 of \emph{Proceedings of Machine Learning Research}.
+
+\bibitem[Rausch et~al.(2012)Rausch, Zichner, Schlattl, Stütz, Benes, and
+  Korbel]{rausch2012}
+Rausch, T., Zichner, T., Schlattl, A., Stütz, A.~M., Benes, V., and Korbel,
+  J.~O. (2012).
+\newblock {DELLY: structural variant discovery by integrated paired-end and
+  split-read analysis}.
+\newblock Bioinformatics 28: i333--i339.
+\newblock \doi{10.1093/bioinformatics/bts378}.
+
+\bibitem[Rech et~al.(2022)Rech, Radío, Guirao-Rico, Aguilera, Horvath, Green,
+  Lindstadt, Jamilloux, Quesneville, and González]{rech2022}
+Rech, G.~E., Radío, S., Guirao-Rico, S., Aguilera, L., Horvath, V., Green, L.,
+  Lindstadt, H., Jamilloux, V., Quesneville, H., and González, J. (2022).
+\newblock {Population-scale long-read sequencing uncovers transposable elements
+  associated with gene expression variation and adaptive signatures in
+  Drosophila}.
+\newblock Nat. Commun. 13: 1948.
+\newblock \doi{10.1038/s41467-022-29518-8}.
+
+\bibitem[{REPBIO-LAB}(n.d.)]{svan}
+{REPBIO-LAB} (n.d.).
+\newblock {SVAN}: Structural variants {AN}notator.
+\newblock \url{https://github.com/REPBIO-LAB/SVAN}.
+
+\bibitem[Schloissnig et~al.(2025)Schloissnig, Pani, Ebler, Hain, Tsapalou,
+  Söylev, Hüther, Ashraf, Prodanov, Asparuhova, et~al.]{schloissnig2025}
+Schloissnig, S., Pani, S., Ebler, J., Hain, C., Tsapalou, V., Söylev, A.,
+  Hüther, P., Ashraf, H., Prodanov, T., Asparuhova, M., et~al. (2025).
+\newblock {Structural variation in 1,019 diverse humans based on long-read
+  sequencing}.
+\newblock Nature 644: 442--452.
+\newblock \doi{10.1038/s41586-025-09290-7}.
+
+\bibitem[Shen et~al.(2024)Shen, Masoero, Schraiber, and Broderick]{shen2024}
+Shen, Y., Masoero, L., Schraiber, J.~G., and Broderick, T. (2024).
+\newblock Double trouble: Predicting new variant counts across two
+  heterogeneous populations.
+
+\bibitem[Smolka et~al.(2024)Smolka, Paulin, Grochowski, Horner, Mahmoud,
+  Behera, Kalef-Ezra, Gandhi, Hong, Pehlivan, Scholz, Carvalho, Proukakis, and
+  Sedlazeck]{smolka2024}
+Smolka, M., Paulin, L.~F., Grochowski, C.~M., Horner, D.~W., Mahmoud, M.,
+  Behera, S., Kalef-Ezra, E., Gandhi, M., Hong, K., Pehlivan, D., Scholz,
+  S.~W., Carvalho, C. M.~B., Proukakis, C., and Sedlazeck, F.~J. (2024).
+\newblock {Detection of mosaic and population-level structural variants with
+  Sniffles2}.
+\newblock Nat. Biotechnol. 42: 1571--1580.
+\newblock \doi{10.1038/s41587-023-02024-y}.
+
+\bibitem[Soylev et~al.(2024)Soylev, Ebler, Pani, Rausch, Korbel, and
+  Marschall]{soylev2024}
+Soylev, A., Ebler, J., Pani, S., Rausch, T., Korbel, J., and Marschall, T.
+  (2024).
+\newblock {SVarp}: pangenome-based structural variant discovery.
+\newblock bioRxiv.
+
+\bibitem[Willis(2016)]{willis2016}
+Willis, A. (2016).
+\newblock Species richness estimation with high diversity but spurious
+  singletons.
+\newblock arXiv preprint arXiv:1604.02598.
+
+\bibitem[Zou et~al.(2016)Zou, Valiant, Valiant, Karczewski, Chan, Samocha, Lek,
+  Sunyaev, Daly, and MacArthur]{zou2016}
+Zou, J., Valiant, G., Valiant, P., Karczewski, K., Chan, S.~O., Samocha, K.,
+  Lek, M., Sunyaev, S., Daly, M., and MacArthur, D.~G. (2016).
+\newblock {Quantifying unobserved protein-coding variants in human populations
+  provides a roadmap for large-scale sequencing projects}.
+\newblock Nat. Commun. 7: 13293.
+\newblock \doi{10.1038/ncomms13293}.
+
+\end{thebibliography}
